@@ -1,0 +1,720 @@
+Playlists
+Rechercher
+Chercher titres, albums, playlists
+Aucune lecture en cours
+Choisis une playlist
+Personnaliser
+Explorer
+Mot
+Paroles
+Plein écran
+Mini-lecteur (M)
+Dans l'ordre
+Aléatoire
+Aléatoire intelligent
+Répéter : non
+Tout répéter
+Répéter ce titre
+Tout
+Paroles seules
+Mot seul
+Pochette
+Vinyle
+Story
+Anneau
+Fond seul
+En plein écran
+Comment la playlist est faite
+Seulement les titres de la playlist, mélangés
+Intelligent
+Mélange et ajoute des titres similaires
+Lecture dans l'appli Spotify. Lecture, suivant, volume et paroles marchent d'ici.
+Ouvrir Spotify
+Revenir à Spotifast
+J'ai ouvert Spotify sur le DJ. S'il ne démarre pas seul, appuie sur lecture là-bas : dès qu'il joue, tu le vois ici.
+Rouvrir Spotify
+Laisse tomber
+Le DJ de Spotify ne marche que dans son appli. Ouvre-la : le DJ démarre là-bas et tu le contrôles d'ici.
+Ouvrir Spotify et lancer le DJ
+Ou le DJ de Nexsfly
+Je prépare la sélection…
+Lancer ici, sans ouvrir Spotify
+En ce moment : {}
+Changer d'ambiance
+Refaire
+Éteindre
+Parle entre deux séries
+Ici avec moi
+À distance
+Tes amis sur le même Wi-Fi scannent un code et ajoutent des titres à la file d'attente. La musique sort de ton PC, pas besoin de Spotify pour eux.
+Lancer la Jam
+Scannez le code avec le téléphone, sur le même Wi-Fi.
+Copier le lien
+Fermer la Jam
+Écoutez ensemble, chacun sur son PC. Il faut Premium et Nexsfly pour tous.
+Ton nom
+Invité
+Créer un salon
+Ou rejoins avec un code
+Rejoindre
+Connecté
+Connexion…
+Connexion perdue, nouvel essai…
+le salon suit ce que tu écoutes
+suivre la musique du salon
+Copier le code
+Code copié : envoie-le à tes amis
+Dans le salon
+Fermer le salon
+Quitter le salon
+Rien
+Plus petit (molette)
+Plus grand (molette)
+Quoi afficher
+Quitter (Esc)
+Thèmes
+Fond
+Textes
+Écran
+Son
+Plus
+Surprends-moi
+Prêts
+Les tiens
+Supprimer
+Enregistrer le style actuel
+Mon style {}
+Couleurs
+Prendre les couleurs de la pochette
+Couleur choisie par toi
+Verre
+Transparence
+Flou
+Image
+Photo de l'artiste
+Ma photo ou vidéo
+Modifier
+Utiliser
+Retirer
+Charger photo, GIF ou vidéo
+Assombrir
+Animations
+Vitesse
+Quantité
+Toutes
+Favorites
+Touche l'étoile d'une animation pour la retrouver ici.
+Performances
+Fluidité maximale
+Ralentir quand j'utilise un autre logiciel
+Arrêter quand la musique est en pause
+Légère
+Moyenne
+Nette
+Style
+Comme Spotify
+Fond uni à la couleur du titre et grandes lignes, comme dans l'appli Spotify.
+Taille
+Police
+Utiliser ma police (.ttf, .otf)
+La mienne : {}
+Polices
+Apparence
+Blanc
+De la pochette
+Halo
+Tout en majuscules
+Lignes estompées
+Au centre
+Ligne entière
+Mot par mot
+Estomper au loin
+Passer chœurs et bruitages entre parenthèses
+Entrée
+Monter
+Fondu
+Rebond
+Lettres
+Vague
+Chute
+Écrire
+Aucune
+Synchro
+Ça se synchronise tout seul. Si un titre est décalé, corrige ici.
+Avancer
+Retarder
+Réinitialiser
+Modifier l'écran
+Déplace, élargis ou masque chaque élément. Ctrl Z annule.
+Barre de lecture
+Commandes au centre
+Commandes à gauche
+Aléatoire et répétition
+Colonnes
+File d'attente
+Inverser les côtés
+Obliques
+Droites
+Sans fond
+Inclinaison
+La largeur se change dans Modifier l'écran. Ctrl et molette pour agrandir les lignes.
+Étagère des playlists
+Coin
+Comportement
+Tout masquer si la souris ne bouge pas
+Réduire les animations
+Ouvrir le mini-lecteur
+Forme
+Barre
+Pilule
+Carte
+Carré
+Disque seul
+Petit
+Moyen
+Grand
+Sombre
+Transparent
+Ma couleur
+Arrondi
+Artiste
+Progression
+Barres animées
+Lecture sur
+Actualiser la liste
+Sur ton compte
+Volume
+Ne pas répéter
+Répéter le titre
+Ouvre Spotifast au moins une fois pour changer la qualité et l'égaliseur.
+Qualité
+Basse
+Normale
+Très élevée
+Même volume pour tous les titres
+Titres enchaînés sans pause
+Continuer avec des titres similaires à la fin
+Audio mono
+Balance
+Égaliseur
+Activé
+Préampli
+Redémarrage de Spotifast…
+Appliquer
+La musique s'arrête quelques secondes : Spotifast redémarre tout seul.
+Langue
+Comme Windows
+Espace
+lecture et pause
+mini-lecteur
+plein écran
+modifier l'écran
+tout masquer
+style au hasard
+Général
+Aperçu avec des titres inventés
+Spotifast connecté : contrôle direct du PC
+Spotifast ne répond pas : serveurs Spotify, plus lents
+Revenir au style de départ
+Connecter Spotify
+Se déconnecter de Spotify
+Photos, GIF et vidéos
+Ce fichier ne convient pas : utilise JPG, PNG, GIF ou MP4
+Original
+Cinéma
+Nuit
+Noir et blanc
+Vif
+Délavé
+Rêve
+Couleurs du titre
+Glisse pour déplacer, molette pour zoomer
+Terminé
+Annuler
+Lumière
+Contraste
+Couleur
+Teinte du titre
+Flouter
+Bords sombres
+Miroir
+Recommencer
+Fond enregistré
+Spotify ne répond pas pour l'instant
+Réessayer
+Ajouter à une playlist
+Ajouter aux Titres likés
+Lire ensuite
+Ajouter à la file
+Minuteur de veille actif
+Minuteur de veille
+Retirer des Titres likés
+Accéder à la radio du titre
+Voir l'artiste
+Voir l'album
+Copier les détails
+Ouvrir dans Spotify
+Lien copié
+5 minutes
+15 minutes
+30 minutes
+45 minutes
+1 heure
+2 heures
+Fin du titre
+Arrêter le minuteur
+Nom du titre
+Artiste et titre
+Copié
+Chercher ou créer une playlist
+Créer "{}"
+Forme et taille
+Revenir en grand
+Impossible d'ouvrir ce fichier : essaie JPG, PNG, GIF ou MP4
+Ouvre Spotifast : la musique sort de là
+Connecter
+Voir l'aperçu
+Centre
+Recherche
+Choix de la vue
+{} : masqué
+Annuler (Ctrl Z)
+Rétablir (Ctrl Y)
+Tout remettre
+Visible
+Taille des lignes
+Largeur
+Angles
+Disposition
+Minutes
+Remettre celui-ci
+Glisse pour déplacer, clique pour les options
+Recherches récentes
+Titres
+Albums
+{} · {} titres
+Lecture
+Albums et singles
+Albums et playlists
+Chargement…
+{} dans la bibliothèque
+En file d'attente
+Ensuite : {}
+Rien d'autre dans la file
+Élargir
+Rétrécir
+Plus grand (Ctrl et molette)
+Plus petit
+Chargement des playlists…
+Session expirée : reconnecte Spotify.
+Spotifast introuvable dans les appareils : ouvre-le et réessaie
+Spotify ne permet pas ça pour l'instant
+Spotify demande d'attendre un instant
+Pas de connexion à Spotify
+Commande échouée, réessaie
+Dans le salon, la file est choisie par son créateur
+Recherche des paroles…
+Le service de paroles ne répond pas
+Pas de paroles synchronisées pour ce titre
+Demandé au salon : {}
+Dans le salon, tu peux ajouter des titres un par un
+Tu n'as pas encore de titres enregistrés
+{} a ajouté {}
+Ajouté à la file : {}
+Titres likés
+Tes favoris
+Impossible de lire les playlists
+L'aperçu n'a que des faux titres : essaie "neve"
+Aucun résultat
+Spotify n'affiche pas les titres de cette playlist, mais tu peux appuyer sur Lecture.
+Chargement impossible, réessaie
+Confirme la nouvelle autorisation dans le navigateur, puis réessaie
+C'est le prochain
+En file, après {} autres titres
+Ajouté aux Titres likés
+Retiré des Titres likés
+Ajouté à {}
+Artiste introuvable
+Je prépare la radio…
+Aucun titre similaire trouvé
+Minuteur actif
+Minuteur arrêté
+Son mis à jour
+Impossible de changer les réglages de Spotifast
+Tes artistes
+Nouveautés
+Genres et ambiances
+Tendances
+Écoutés récemment
+De tes artistes
+Albums enregistrés
+Dans le salon, l'ordre est choisi par son créateur
+Dans l'ordre dès la prochaine playlist lancée
+Aléatoire intelligent : je cherche des titres proches des tiens…
+Playlist illisible : aléatoire normal
+Lance d'abord une playlist
+Spotify a refusé la sélection : aléatoire normal
+Aléatoire intelligent : nouveaux titres ajoutés aux tiens
+Aléatoire : aucun nouveau titre à ajouter
+DJ lancé : tu le contrôles aussi d'ici
+Confirme la connexion dans le navigateur…
+Saisis le code du salon
+{} est dans le salon
+{} a quitté le salon
+Le salon a été fermé
+Dans le salon, la musique est gérée par son créateur
+tes favoris du moment
+un retour dans le passé
+tes classiques de toujours
+un titre que tu avais enregistré
+ce que tu écoutes ces temps-ci
+Pas assez d'écoutes pour le DJ : like quelques titres
+Single
+Compilation
+Rap italien
+Latino
+Années 2000
+Sport
+Chill
+Gaming
+En voiture
+Soirée
+Concentration
+Connecte le PC au Wi-Fi de la maison pour faire une Jam
+Impossible de lancer la Jam
+Le Client ID compte 32 lettres et chiffres : recopie-le depuis le dashboard.
+Le port 8990 est occupé : ferme l'ancien Nexsfly et réessaie.
+Connexion annulée, réessaie.
+Spotify a refusé la connexion : vérifie Client ID et Redirect URI.
+C'est fait ! Tu peux fermer cet onglet et revenir à Nexsfly.
+Connexion échouée : reviens sur Nexsfly et réessaie.
+Temps écoulé : appuie de nouveau sur Connecter.
+Neutre
+Plus de basses
+Plus de voix
+Plus d'aigus
+Électronique
+Plein
+Léger
+Étroit
+Massif
+Élégant
+Code
+Doux
+Classique
+Épuré
+Noir
+BD
+Manuscrit
+Cursive
+Stylo
+Livre
+Journal
+Aurore
+Lave
+Soie
+Tunnel
+Hyperespace
+Grille néon
+Vagues
+Galaxie
+Kaléidoscope
+Nébuleuse
+Encre
+Hexagones
+Blocs
+Gouttes
+Pluie
+Neige
+Lucioles
+Braises
+Étoiles filantes
+Bulles
+Confettis
+Brouillard
+Pétales
+Rayons de lumière
+Barres
+Mer de nuit
+Mer de nuages
+Montagnes et brume
+Cheminée
+Fond marin
+Dunes du désert
+Forêt
+Lac calme
+Orage
+Pré au vent
+Rivage vu d'en haut
+Glace
+Magma
+Nuit étoilée
+Planète à anneaux
+Trou noir
+Éclipse
+Orbites
+Amas d'étoiles
+Géante gazeuse
+Distorsion
+Comète
+Aube orbitale
+Dégradé mesh
+Rubans de soie
+Verre liquide
+Sphères fondues
+Satin
+Huile sur eau
+Fils de lumière
+Dunes
+Corolle
+Lumière de prisme
+Cubes isométriques
+Tunnel de triangles
+Mosaïque de verre
+Courbes de niveau
+Vague de points
+Couloir néon
+Coucher de soleil synth
+Oscilloscope
+Ville pixel
+Tube cathodique
+Enseigne à LED
+Espace arcade
+Projecteurs de scène
+Onde sonore 3D
+Anneau EQ
+Mer de barres
+Sillons de vinyle
+Lasers doux
+Boule à facettes
+Enceinte
+Foule en concert
+Ruban de lumière
+Grain argentique
+Lueurs chaudes
+Reflets d'objectif
+Poussière dans la lumière
+Gouttes sur la vitre
+Feuilles d'automne
+Plumes
+Étincelles
+Fumée qui monte
+Notes envolées
+Cœurs doux
+Poussière d'étoiles
+Cassette VHS
+Vagues sur les bords
+Concert
+Ville néon
+Tempête
+Hiver
+Cerisiers
+chercher
+Nature
+Abstrait
+Géométrique
+Rétro
+Musique
+Effets
+Télécharger Spotifast
+Spotifast est prêt
+L'appli Spotify marche aussi, mais les commandes sont plus lentes.
+Suivant
+Retour
+Démarrer avec le PC
+Touches
+Appareils
+Position
+Gauche
+Droite
+Lignes visibles
+Réinitialiser
+Réinitialiser {}
+Seule cette section revient comme au début.
+Tout revient comme au début. Les photos, vidéos et styles enregistrés restent.
+Il faudra ensuite te reconnecter.
+Titre suivant
+Titre précédent
+Avancer de 10 secondes
+Reculer de 10 secondes
+Monter le volume
+Baisser le volume
+Muet
+Volume avec une molette
+Accueil
+Appuie…
+Clique sur une case et appuie sur une touche. Échap annule.
+Branche une manette ou un clavier MIDI : il apparaît ici tout seul.
+Aussi quand j'utilise un autre programme
+En arrière-plan, il faut des combinaisons avec Ctrl ou Alt, des touches F ou multimédia.
+Elle servait à : {}
+Ils s'ajoutent par-dessus le fond choisi.
+Animations et effets aussi sur l'accueil
+Vrais temps, mot par mot
+Temps estimés : seules les lignes existent
+Fond en verre
+Titre
+Commandes
+Sortie audio de Windows
+Comment ça marche
+Molette pour faire défiler les pochettes, clic pour ouvrir.
+Tes artistes, les nouveautés et les genres.
+Écris en haut. Clic droit sur un titre pour les options.
+La maison en haut ouvre et ferme cet écran.
+Appuie sur Créer un salon : les autres verront ton nom Spotify.
+Envoie le code à tes amis : ils le collent ici et entrent.
+Vous entendez le même titre au même instant, chacun depuis son Spotify.
+Tout le monde peut changer de titre, remplir la file et lancer ses playlists. La personne qui a créé le salon décide de ce qui est permis, dans Paramètres.
+Si son créateur part, le salon se ferme.
+Tout fermer
+La musique s'arrête, Nexsfly et Spotifast se ferment.
+Spotify demande d'attendre encore {}. Je réessaie tout seul.
+Spotify demande d'attendre encore {}. En attendant, tu peux appuyer sur Lecture.
+Playlist Spotify
+Pause
+Renommer
+Actif dès la prochaine chanson
+Statistiques
+Semaine
+Mois
+Année
+Total
+Cette semaine
+Semaine dernière
+Cette année
+Depuis toujours
+Minutes écoutées
+À la une
+Tes titres
+Afficher plus
+Lettres latines
+Sous les paroles
+Retirer de la file
+Version
+Style de cette playlist
+Aucun
+Rechercher des mises à jour
+Passer à la {}
+{} jours d'affilée
+Charger le fichier
+titres
+artistes
+La version {} est sortie : mets-la à jour depuis Personnaliser
+Tu as déjà la dernière version
+Impossible de vérifier : réessaie bientôt
+Ce titre ne peut pas être lancé d'ici
+Retiré de la file : {}
+Depuis le {}
+Copier en image
+Ajoute tout ton passé
+Nexsfly compte depuis que tu l'utilises. Demande à Spotify ton historique complet (il arrive par e-mail en quelques jours) et charge le fichier zip ici.
+Demander à Spotify
+Écoutes ajoutées : {}
+Je ne trouve pas l'historique Spotify dans ce fichier
+par rapport à avant
+{} min
+Ta découverte : {} écoutes dès la première fois
+En boucle : {} fois en un seul jour
+Vrai fan : {}% de ton temps lui revient
+Pas un jour sans musique
+Classement Spotify
+Spotify classe artistes et titres ; je compte les minutes depuis que tu utilises Nexsfly.
+C'est parti
+Écoute quelques titres : découvertes et records s'affichent ici.
+Encore rien ici
+Image copiée et enregistrée dans Images : colle-la où tu veux
+Image copiée : colle-la où tu veux
+Il s'applique au lancement ; ensuite le tien revient.
+Celui que tu vois
+C'est fait : cette playlist a son style
+Style ajouté : {}
+Pas de code Nexsfly dans le presse-papiers : copie-le et réessaie
+Sur batterie : fond et effets allégés
+Téléchargement… {}%
+Échec du téléchargement : réessaie bientôt
+Elle se ferme, se met à jour et se rouvre seule.
+Copier le code à envoyer
+Code du style copié : colle-le dans un message
+Coller le code d'un ami
+Économiser sur batterie
+Choisis l'aspect de l'app avec cette playlist
+4 dernières semaines
+dernière année
+Le genre que tu écoutes le plus
+Options
+Dispositions prêtes
+Animation
+Un mot à la fois
+Une phrase à la fois
+Choisis la couleur
+Pour les titres dans d'autres alphabets. Pas disponible pour l'arabe, l'hébreu, le thaï et les kanjis japonais.
+À moi
+Bienvenue dans Nexsfly
+Crée ton app Spotify
+Installe Spotifast
+Connecte Nexsfly
+Les commandes
+Tes données
+Ton Spotify, comme tu l'aimes
+Contrôle la musique, suis les paroles et change chaque partie de l'écran.
+Il faut Spotify Premium
+Spotify ne laisse les autres apps contrôler la musique qu'avec Premium.
+Un projet indépendant
+Nexsfly est gratuit et n'est ni affilié à Spotify ni approuvé par Spotify.
+On se connecte une seule fois
+Tu crées ton app Spotify, tu installes Spotifast et tu colles un code.
+Connecte-toi avec ton compte et clique sur Create app.
+Ouvrir la dashboard
+Écris le nom et la description que tu veux.
+Dans Redirect URI, ajoute ces deux adresses :
+Coche Web API, accepte les conditions et clique sur Save.
+Copie le Client ID. Le Client secret ne sert pas : ne le donne à personne.
+La musique sort d'ici
+Spotifast est un autre programme, gratuit et ouvert (licence MIT). Il n'est pas de Spotify non plus.
+Télécharge-le et installe-le.
+Colle le même Client ID et clique sur Sign in with Spotify.
+Dans le menu des appareils, en bas, clique sur Set up playback here.
+J'attends Spotifast…
+Colle le Client ID
+Ce sont 32 lettres et chiffres : ils sont sur la dashboard, dans ton app.
+Connecté à Spotify
+Pas encore connecté
+Tu as écrit {} caractères sur 32.
+Clic droit sur un titre
+File d'attente, playlists, radio et toutes les autres options.
+Fonds, textes, couleurs et touches. Dans Plus, tu rouvres ce guide.
+Elles restent sur ton PC
+Réglages, écoutes et ton accès à Spotify, enregistré chiffré.
+Elles sortent juste pour fonctionner
+Spotify reçoit les commandes. LRCLIB reçoit titre, artiste, album et durée pour trouver les paroles.
+Salons et Jam
+Ils démarrent seulement si tu les ouvres. Les messages des salons sont chiffrés.
+Pas de pub
+Pas de compte Nexsfly et aucune donnée collectée par nous.
+Commencer
+Rouvrir le guide
+Le créateur du salon ne répond pas : j'attends son retour
+La personne qui a créé le salon ne le permet pas
+La personne qui a créé le salon t'a retiré
+Le salon est plein (8 personnes maximum)
+{} a choisi la musique
+Les autres te voient comme {}
+Personnes
+Paramètres
+{} (toi)
+A créé le salon
+Peut seulement écouter
+Peut utiliser les commandes
+Expulser
+Envoie le code à tes amis : dès qu'ils entrent, tu les vois ici.
+Ce que les autres peuvent faire
+Ce que tu peux faire dans ce salon
+Lancer ses propres playlists
+Ajouter des titres à la file
+Lancer les titres de la file
+Changer de titre
+Se déplacer dans le titre
+Mettre en pause et reprendre
+Comment veux-tu voir les paroles ?
+Un mot à la fois, énorme
+Toutes les lignes, qui défilent

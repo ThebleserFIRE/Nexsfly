@@ -1,0 +1,720 @@
+Plejliste
+Pretraga
+Traži pjesme, albume, plejliste
+Ništa ne svira
+Izaberi plejlistu
+Prilagodi
+Istraži
+Riječ
+Tekst
+Cijeli ekran
+Mini plejer (M)
+Po redu
+Nasumično
+Pametno miješanje
+Ponavljanje: isklj.
+Ponavljaj sve
+Ponavljaj ovu pjesmu
+Sve
+Samo tekst
+Samo riječ
+Omot
+Vinil
+Priča
+Prsten
+Samo pozadina
+Preko cijelog ekrana
+Kako je na plejlisti
+Samo pjesme s plejliste, izmiješane
+Pametno
+Miješa i dodaje nove slične pjesme
+Svira u aplikaciji Spotify. Puštanje, naprijed, jačina i tekst rade odavde.
+Otvori Spotify
+Nazad na Spotifast
+Otvorio sam Spotify na DJ-u. Ako ne krene sam, pritisni play tamo: čim zasvira, vidjet ćeš ga ovdje.
+Otvori Spotify ponovo
+Pusti to
+Spotify DJ radi samo u njihovoj aplikaciji. Otvori je: DJ kreće tamo, a ti njime upravljaš odavde.
+Otvori Spotify i pokreni DJ
+Ili DJ iz Nexsfly
+Spremam listu…
+Pokreni ovdje, bez otvaranja Spotify
+Sada: {}
+Promijeni vajb
+Ponovo
+Ugasi
+Priča između blokova
+Ovdje sa mnom
+Na daljinu
+Prijatelji na istoj Wi-Fi mreži skeniraju kod i dodaju pjesme u red. Muzika ide s tvog PC, njima ne treba Spotify.
+Otvori Jam
+Skenirajte kod telefonom, na istoj Wi-Fi mreži.
+Kopiraj link
+Zatvori Jam
+Slušajte zajedno, svako sa svog PC. Svima treba Premium i Nexsfly.
+Tvoje ime
+Gost
+Napravi sobu
+Ili uđi pomoću koda
+Uđi
+Povezano
+Povezujem se…
+Veza je pukla, pokušavam opet…
+soba prati ono što ti slušaš
+pratiš muziku sobe
+Kopiraj kod
+Kod je kopiran: pošalji ga prijateljima
+U sobi
+Zatvori sobu
+Izađi iz sobe
+Ništa
+Manje (točkić)
+Veće (točkić)
+Šta prikazati
+Izađi (Esc)
+Teme
+Pozadina
+Natpisi
+Ekran
+Zvuk
+Ostalo
+Iznenadi me
+Gotove
+Tvoje
+Izbriši
+Sačuvaj trenutni stil
+Moj {}
+Boje
+Uzmi boje s omota
+Boja po tvom izboru
+Staklo
+Prozirnost
+Zamućenje
+Slika
+Fotka izvođača
+Moja fotka ili video
+Uredi
+Koristi
+Ukloni
+Učitaj fotku, GIF ili video
+Zatamni
+Animacije
+Brzina
+Količina
+Sve
+Omiljene
+Pritisni zvjezdicu na animaciji da je nađeš ovdje.
+Performanse
+Maksimalna glatkoća
+Uspori kad koristim drugi program
+Zaustavi kad je muzika pauzirana
+Lagana
+Srednja
+Oštra
+Stil
+Kao Spotify
+Puna pozadina u boji pjesme i krupni redovi, kao u aplikaciji Spotify.
+Veličina
+Font
+Moj font (.ttf, .otf)
+Moj: {}
+Fontovi
+Izgled
+Bijelo
+S omota
+Sjaj
+Sve velikim slovima
+Neaktivni redovi
+U sredini
+Cijeli red
+Riječ po riječ
+Blijedi u daljini
+Preskoči prateće vokale i zvukove u zagradama
+Ulaz
+Izdizanje
+Izranjanje
+Odskok
+Slova
+Talas
+Padanje
+Kucanje
+Bez
+Tajming
+Sam se sinhronizuje. Ako neka pjesma kasni ili žuri, popravi ovdje.
+Ranije
+Kasnije
+Resetuj
+Uredi ekran
+Pomjeri, proširi ili sakrij svaki dio. Ctrl Z poništava.
+Traka za reprodukciju
+Kontrole u sredini
+Kontrole lijevo
+Miješanje i ponavljanje
+Kolone
+Red
+Zamijeni strane
+Kose
+Ravne
+Bez pozadine
+Nagib
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Polica s plejlistama
+Ugao
+Ponašanje
+Sakrij sve ako ne mičem miša
+Smanji pokrete
+Otvori mini plejer
+Oblik
+Traka
+Pilula
+Kartica
+Kvadrat
+Samo disk
+Mali
+Srednji
+Veliki
+Tamno
+Prozirno
+Moja boja
+Zaobljenost
+Izvođač
+Napredak
+Animirane crtice
+Gdje svira
+Osvježi listu
+Na tvom računu
+Jačina
+Ne ponavljaj
+Ponavljaj pjesmu
+Otvori Spotifast barem jednom da bi mijenjao kvalitet i ekvilajzer.
+Kvalitet
+Nizak
+Normalan
+Veoma visok
+Ista jačina za sve pjesme
+Pjesme bez pauza
+Slične pjesme na kraju
+Mono zvuk
+Balans
+Ekvilajzer
+Uključen
+Pretpojačanje
+Ponovo pokrećem Spotifast…
+Primijeni
+Muzika staje na nekoliko sekundi: Spotifast se sam ponovo pokreće.
+Jezik
+Kao Windows
+Razmak
+play i pauza
+mini plejer
+cijeli ekran
+uredi ekran
+sakrij sve
+nasumičan stil
+Općenito
+Pregled s izmišljenim pjesmama
+Spotifast povezan: direktne komande s PC
+Spotifast ne odgovara: koristim Spotify servere, sporije je
+Vrati početni stil
+Poveži Spotify
+Odjavi se sa Spotify
+Fotke, GIF i video
+Ovaj fajl ne valja: koristi JPG, PNG, GIF ili MP4
+Original
+Kino
+Noć
+Crno-bijelo
+Živo
+Izblijedjelo
+San
+Boje pjesme
+Prevuci za pomjeranje, točkić za uvećanje
+Gotovo
+Otkaži
+Svjetlo
+Kontrast
+Boja
+Nijansa pjesme
+Zamuti
+Tamni rubovi
+Preslikaj
+Kreni ispočetka
+Pozadina sačuvana
+Spotify trenutno ne odgovara
+Pokušaj ponovo
+Dodaj na plejlistu
+Sačuvaj u Pjesme koje ti se sviđaju
+Pusti kao sljedeću
+Dodaj u red
+Tajmer za spavanje uključen
+Tajmer za spavanje
+Ukloni iz Pjesama koje ti se sviđaju
+Idi na radio pjesme
+Idi na izvođača
+Idi na album
+Kopiraj detalje
+Otvori u Spotify
+Link kopiran
+5 minuta
+15 minuta
+30 minuta
+45 minuta
+1 sat
+2 sata
+Na kraju pjesme
+Ugasi tajmer
+Naziv pjesme
+Izvođač i naziv
+Kopirano
+Potraži ili napravi plejlistu
+Napravi „{}“
+Oblik i veličina
+Vrati veliki
+Ne mogu otvoriti fajl: probaj JPG, PNG, GIF ili MP4
+Otvori Spotifast: muzika ide odatle
+Poveži
+Pogledaj pregled
+Centar
+Pretraga
+Izbor prikaza
+{}: sakriveno
+Poništi (Ctrl Z)
+Ponovi (Ctrl Y)
+Vrati sve na mjesto
+Vidljivo
+Veličina redova
+Širina
+Uglovi
+Raspored
+Minute
+Vrati ovo na mjesto
+Prevuci za pomjeranje, klikni za opcije
+Nedavne pretrage
+Pjesme
+Albumi
+{} · {} pjesama
+Pusti
+Albumi i singlovi
+Albumi i plejliste
+Učitavanje…
+{} u biblioteci
+U redu
+Slijedi: {}
+Nema ničeg više u redu
+Proširi
+Suzi
+Veće (Ctrl i točkić)
+Manje
+Učitavam plejliste…
+Pristup je istekao: ponovo poveži Spotify.
+Ne nalazim Spotifast među uređajima: otvori ga i probaj opet
+Spotify sada ne dozvoljava ovu komandu
+Spotify traži da sačekaš trenutak
+Nema veze sa Spotify
+Komanda nije uspjela, probaj opet
+U sobi red bira onaj ko ju je napravio
+Tražim tekst…
+Servis za tekstove ne odgovara
+Za ovu pjesmu nema sinhronizovanog teksta
+Zatraženo od sobe: {}
+U sobi možeš dodavati pojedinačne pjesme
+Još nemaš sačuvanih pjesama
+{} dodaje {}
+Dodano u red: {}
+Pjesme koje ti se sviđaju
+Tvoji favoriti
+Ne mogu pročitati plejliste
+U pregledu su samo izmišljene pjesme: probaj „neve“
+Nema rezultata
+Spotify ne prikazuje pjesme ove plejliste, ali možeš pritisnuti Pusti.
+Ne mogu učitati, probaj opet
+Potvrdi novu dozvolu u pregledniku, pa probaj opet
+Ona je sljedeća
+U redu, nakon još {} pjesama
+Sačuvano u Pjesme koje ti se sviđaju
+Uklonjeno iz Pjesama koje ti se sviđaju
+Dodano na {}
+Ne nalazim ovog izvođača
+Spremam radio…
+Ne nalazim slične pjesme
+Tajmer uključen
+Tajmer isključen
+Zvuk ažuriran
+Ne mogu promijeniti postavke Spotifast
+Tvoji izvođači
+Nova izdanja
+Žanrovi i raspoloženja
+U trendu
+Nedavno slušano
+Od tvojih izvođača
+Sačuvani albumi
+U sobi redoslijed određuje onaj ko ju je napravio
+Po redu od sljedeće plejliste koju pustiš
+Pametno miješanje: tražim nove pjesme slične tvojima…
+Ne mogu pročitati plejlistu: koristim obično miješanje
+Prvo pusti plejlistu
+Spotify nije prihvatio listu: koristim obično miješanje
+Pametno miješanje: dodao sam nove pjesme među tvoje
+Miješanje: nisam našao nove pjesme za dodavanje
+DJ je krenuo: upravljaš njime i odavde
+Potvrdi pristup u pregledniku…
+Upiši kod sobe
+{} je u sobi
+{} izlazi iz sobe
+Soba je zatvorena
+U sobi muziku vodi onaj ko ju je napravio
+tvoji trenutni favoriti
+skok u prošlost
+tvoji vječni klasici
+nešto što ti je sačuvano
+ono što vrtiš u posljednje vrijeme
+Nemam dovoljno slušanja za DJ: sačuvaj neku pjesmu u omiljene
+Singl
+Kompilacija
+Italijanski rep
+Latino
+Dvehiljadite
+Trening
+Chill
+Gaming
+U autu
+Žurka
+Učenje
+Poveži PC na kućni Wi-Fi da napraviš Jam
+Ne mogu otvoriti Jam
+Client ID ima 32 slova i broja: ponovo ga kopiraj iz dashboard.
+Port 8990 je zauzet: zatvori stari Nexsfly i probaj opet.
+Pristup otkazan, probaj opet.
+Spotify nije prihvatio pristup: provjeri Client ID i Redirect URI.
+Gotovo! Možeš zatvoriti ovu karticu i vratiti se u Nexsfly.
+Pristup nije uspio: vrati se u Nexsfly i probaj opet.
+Vrijeme je isteklo: ponovo pritisni Poveži.
+Ravno
+Više basa
+Više glasa
+Više visokih
+Elektronika
+Pun
+Lagan
+Uzak
+Masivan
+Elegantan
+Kod
+Mek
+Klasičan
+Čist
+Crn
+Strip
+Rukopis
+Kurziv
+Pero
+Knjiga
+Novine
+Aurora
+Lava
+Svila
+Tunel
+Hiperprostor
+Neonska mreža
+Talasi
+Galaksija
+Kaleidoskop
+Maglina
+Tinta
+Šesterouglovi
+Blokovi
+Kapi
+Kiša
+Snijeg
+Svici
+Žar
+Zvijezde padalice
+Mjehurići
+Konfete
+Izmaglica
+Latice
+Zraci svjetla
+Pruge
+Noćno more
+More oblaka
+Planine i magla
+Kamin
+Morsko dno
+Pustinjske dine
+Šuma
+Mirno jezero
+Oluja s grmljavinom
+Livada na vjetru
+Obala odozgo
+Led
+Magma
+Zvjezdana noć
+Planeta i prstenovi
+Crna rupa
+Pomračenje
+Orbite
+Zvjezdano jato
+Plinoviti div
+Zakrivljenje
+Kometa
+Orbitalna zora
+Mesh gradijent
+Svilene trake
+Tečno staklo
+Stopljene sfere
+Saten
+Ulje na vodi
+Niti svjetla
+Dine
+Vjenčić
+Svjetlo prizme
+Izometrijske kocke
+Tunel od trouglova
+Stakleni mozaik
+Izohipse
+Talas tačaka
+Neonski hodnik
+Synth zalazak
+Osciloskop
+Piksel grad
+Katodna cijev
+LED reklama
+Arkadni svemir
+Reflektori na bini
+Zvučni talas 3D
+EQ prsten
+More stubića
+Brazde vinila
+Meki laseri
+Disko kugla
+Zvučnik
+Publika na svirci
+Traka svjetla
+Filmsko zrno
+Topli odsjaji
+Odsjaji objektiva
+Prašina u svjetlu
+Kapi na staklu
+Jesenje lišće
+Perje
+Varnice
+Dim koji se diže
+Note u letu
+Nježna srca
+Zvjezdana prašina
+VHS traka
+Talasi po rubovima
+Koncert
+Neonski grad
+Nevrijeme
+Zima
+Trešnjin cvijet
+traži
+Priroda
+Apstraktno
+Geometrijsko
+Retro
+Muzika
+Efekti
+Preuzmi Spotifast
+Spotifast je spreman
+Može i aplikacija Spotify, ali su kontrole sporije.
+Dalje
+Nazad
+Pokreni s računarom
+Tipke
+Uređaji
+Položaj
+Lijevo
+Desno
+Vidljivi redovi
+Vrati
+Vrati: {}
+Samo se ovaj dio vraća na početno.
+Sve se vraća na početno. Slike, videi i sačuvani stilovi ostaju.
+Morat ćeš se ponovo prijaviti.
+Sljedeća pjesma
+Prethodna pjesma
+Naprijed 10 sekundi
+Nazad 10 sekundi
+Pojačaj
+Stišaj
+Bez zvuka
+Jačina okretnim dugmetom
+Početna
+Pritisni…
+Klikni polje i pritisni tipku. Esc otkazuje.
+Spoji kontroler ili MIDI klavijaturu: pojavi se ovdje sama.
+I dok koristim drugi program
+U pozadini trebaju kombinacije s Ctrl ili Alt, F tipke ili medijske tipke.
+Prije je bila za: {}
+Dodaju se preko izabrane pozadine.
+Animacije i efekti i na početnoj
+Prava vremena, riječ po riječ
+Procijenjena vremena: postoje samo redovi
+Staklena pozadina
+Pjesma
+Kontrole
+Windows audio izlaz
+Kako radi
+Točkić okreće omote, klik otvara.
+Tvoji izvođači, novosti i žanrovi.
+Piši gore. Desni klik na pjesmu za opcije.
+Kućica gore otvara i zatvara ovaj ekran.
+Pritisni Napravi sobu: drugi će vidjeti tvoje Spotify ime.
+Pošalji kod prijateljima: zalijepe ga ovdje i uđu.
+Čujete istu pjesmu u istom trenutku, svako sa svog Spotifyja.
+Svi mogu mijenjati pjesme, puniti red i puštati svoje plejliste. Ko je napravio sobu, u Postavkama odlučuje šta je dozvoljeno.
+Ako izađe onaj ko ju je napravio, soba se zatvara.
+Zatvori sve
+Muzika staje, a Nexsfly i Spotifast se zatvaraju.
+Spotify traži da sačekaš još {}. Sam ću pokušati ponovo.
+Spotify traži da sačekaš još {}. U međuvremenu možeš pritisnuti Pusti.
+Spotify plejlista
+Pauza
+Preimenuj
+Počinje od sljedeće pjesme
+Statistika
+Sedmica
+Mjesec
+Godina
+Ukupno
+Ove sedmice
+Prošle sedmice
+Ove godine
+Oduvijek
+Minuta slušanja
+Izdvojeno
+Tvoje pjesme
+Prikaži više
+Latinica
+Ispod teksta
+Ukloni iz reda
+Verzija
+Stil ove playliste
+Nijedan
+Provjeri ažuriranja
+Ažuriraj na {}
+{} dana zaredom
+Učitaj datoteku
+pjesme
+izvođači
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+posljednje 4 sedmice
+posljednja godina
+Žanr koji najviše slušaš
+Opcije
+Gotovi rasporedi
+Animation
+One word at a time
+One phrase at a time
+Pick the color
+For songs in other alphabets. Not available for Arabic, Hebrew, Thai and Japanese kanji.
+Mine
+Welcome to Nexsfly
+Create your Spotify app
+Install Spotifast
+Connect Nexsfly
+Controls
+Your data
+Your Spotify, the way you like it
+Control the music, follow the lyrics and change every part of the screen.
+You need Spotify Premium
+Spotify lets other apps control music only for people with Premium.
+An independent project
+Nexsfly is free and is not affiliated with or endorsed by Spotify.
+You connect only once
+Create your Spotify app, install Spotifast and paste a code.
+Sign in with your account and press Create app.
+Open the dashboard
+Write any name and description.
+In Redirect URI add both of these addresses:
+Tick Web API, accept the terms and press Save.
+Copy the Client ID. You don't need the Client secret: don't give it to anyone.
+The music plays from here
+Spotifast is a separate program, free and open (MIT license). It isn't made by Spotify either.
+Download it and install it.
+Paste the same Client ID and press Sign in with Spotify.
+In the devices menu, at the bottom, press Set up playback here.
+Waiting for Spotifast…
+Paste the Client ID
+It's 32 letters and numbers: you find it on the dashboard, in your app.
+Connected to Spotify
+Not connected yet
+You typed {} of 32 characters.
+Right-click a song
+Queue, playlists, radio and all the other options.
+Backgrounds, text, colors and keys. Reopen this guide from More.
+They stay on your PC
+Settings, listening history and your Spotify login, which is saved encrypted.
+They leave only to make it work
+Spotify gets the commands. LRCLIB gets title, artist, album and length to find the lyrics.
+Rooms and Jam
+They start only if you open them. Room messages are encrypted.
+No ads
+No Nexsfly account and no data collected by us.
+Start
+Reopen the guide
+The room's creator isn't responding: waiting for them to come back
+Ko je napravio sobu, to ne dozvoljava
+Uklonio te onaj ko je napravio sobu
+Soba je puna (najviše 8 osoba)
+{} bira muziku
+Drugi te vide kao {}
+Ljudi
+Postavke
+{} (ti)
+Napravio/la sobu
+Može samo slušati
+Može koristiti komande
+Izbaci
+Pošalji kod prijateljima: čim uđu, vidjet ćeš ih ovdje.
+Šta drugi mogu
+Šta možeš u ovoj sobi
+Puštati svoje plejliste
+Dodavati pjesme u red
+Puštati pjesme iz reda
+Mijenjati pjesmu
+Premotavati pjesmu
+Pauzirati i nastaviti
+Kako želiš vidjeti tekst?
+Riječ po riječ, ogromno
+Svi redovi, koji se pomjeraju

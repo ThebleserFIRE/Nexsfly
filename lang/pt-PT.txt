@@ -1,0 +1,720 @@
+Playlists
+Pesquisar
+Pesquisa músicas, álbuns, playlists
+Nada a tocar
+Escolhe uma playlist
+Personalizar
+Explorar
+Palavra
+Letra
+Ecrã inteiro
+Miniplayer (M)
+Em ordem
+Aleatório
+Aleatório inteligente
+Repetir: não
+Repetir tudo
+Repetir esta música
+Tudo
+Só letra
+Só palavra
+Capa
+Vinil
+Story
+Anel
+Só fundo
+Em ecrã inteiro
+Como a playlist é feita
+Só as músicas da playlist, misturadas
+Inteligente
+Mistura e adiciona músicas novas parecidas
+A tocar na app do Spotify. Play, avançar, volume e letra funcionam a partir daqui.
+Abrir Spotify
+Voltar ao Spotifast
+Abri o Spotify no DJ. Se não começar sozinho, carrega em play lá: assim que tocar, vês aqui.
+Reabrir Spotify
+Deixa estar
+O DJ do Spotify só funciona na app dele. Abre-a: o DJ começa lá e tu controlas daqui.
+Abrir Spotify e iniciar o DJ
+Ou o DJ do Nexsfly
+A preparar a seleção…
+Iniciar aqui, sem abrir o Spotify
+Agora: {}
+Mudar de ambiente
+Refazer
+Desligar
+Fala entre os blocos
+Aqui comigo
+À distância
+Os amigos no mesmo Wi-Fi leem um código e adicionam músicas à fila. O som sai do teu PC, eles não precisam de Spotify.
+Abrir a Jam
+Leiam o código com o telemóvel, na mesma rede Wi-Fi.
+Copiar ligação
+Terminar a Jam
+Ouçam juntos, cada um no seu PC. Todos precisam de Premium e Nexsfly.
+O teu nome
+Convidado
+Criar uma sala
+Ou entra com um código
+Entrar
+Ligado
+A ligar…
+Ligação perdida, a tentar de novo…
+a sala segue o que tu ouves
+seguir a música da sala
+Copiar o código
+Código copiado: envia-o aos amigos
+Na sala
+Fechar a sala
+Sair da sala
+Nada
+Menor (roda)
+Maior (roda)
+O que mostrar
+Sair (Esc)
+Temas
+Fundo
+Textos
+Ecrã
+Som
+Mais
+Surpreende-me
+Prontos
+Os teus
+Eliminar
+Guardar o estilo atual
+Meu {}
+Cores
+Usar as cores da capa
+Cor escolhida por ti
+Vidro
+Transparência
+Desfoque
+Imagem
+Foto do artista
+Minha foto ou vídeo
+Editar
+Usar
+Remover
+Carregar foto, GIF ou vídeo
+Escurecer
+Animações
+Velocidade
+Quantidade
+Todas
+Favoritas
+Toca na estrela de uma animação para a encontrares aqui.
+Desempenho
+Fluidez máxima
+Reduzir quando uso outro programa
+Parar quando a música está em pausa
+Leve
+Média
+Nítida
+Estilo
+Como o Spotify
+Fundo liso na cor da música e linhas grandes, como na app do Spotify.
+Tamanho
+Tipo de letra
+Usar o meu tipo de letra (.ttf, .otf)
+Meu: {}
+Tipos de letra
+Aparência
+Branco
+Da capa
+Brilho
+Tudo em maiúsculas
+Linhas apagadas
+Centralizado
+Linha inteira
+Palavra por palavra
+Esmaecer ao longe
+Pular coros e sons entre parênteses
+Entrada
+Subir
+Surgir
+Saltar
+Letras
+Onda
+Cair
+Escrever
+Nenhuma
+Tempo
+Sincroniza sozinho. Se uma música estiver dessincronizada, corrige aqui.
+Antes
+Depois
+Repor
+Editar o ecrã
+Move, alarga ou esconde cada peça. Ctrl Z anula.
+Barra de reprodução
+Controles no centro
+Controles à esquerda
+Aleatório e repetir
+Colunas
+Fila
+Trocar os lados
+Inclinadas
+Retas
+Sem fundo
+Inclinação
+A largura muda em Editar a tela. Ctrl e roda para aumentar as linhas.
+Estante de playlists
+Canto
+Comportamento
+Esconder tudo se o rato estiver parado
+Reduzir movimentos
+Abrir o miniplayer
+Forma
+Barra
+Pílula
+Cartão
+Quadrado
+Só o disco
+Pequeno
+Médio
+Grande
+Escuro
+Transparente
+Minha cor
+Arredondamento
+Artista
+Progresso
+Barrinhas animadas
+Onde toca
+Atualizar a lista
+Na tua conta
+Volume
+Não repetir
+Repetir a música
+Abre o Spotifast pelo menos uma vez para mudar a qualidade e o equalizador.
+Qualidade
+Baixa
+Normal
+Muito alta
+Mesmo volume em todas as músicas
+Músicas sem pausas
+Continuar com músicas parecidas no fim
+Áudio mono
+Balanço
+Equalizador
+Ligado
+Ganho
+A reiniciar o Spotifast…
+Aplicar
+A música para por alguns segundos: o Spotifast reinicia sozinho.
+Idioma
+Igual ao Windows
+Espaço
+play e pausa
+miniplayer
+ecrã inteiro
+editar o ecrã
+esconder tudo
+estilo aleatório
+Geral
+Pré-visualização com músicas inventadas
+Spotifast ligado: controlo direto pelo PC
+O Spotifast não responde: a usar os servidores do Spotify, mais lentos
+Voltar ao estilo inicial
+Ligar Spotify
+Terminar sessão no Spotify
+Fotos, GIFs e vídeos
+Este ficheiro não serve: usa JPG, PNG, GIF ou MP4
+Original
+Cinema
+Noite
+Preto e branco
+Vivo
+Desbotado
+Sonho
+Cores da música
+Arrasta para mover, roda para ampliar
+Pronto
+Cancelar
+Luz
+Contraste
+Cor
+Tom da música
+Desfocar
+Bordas escuras
+Espelhar
+Recomeçar
+Fundo salvo
+O Spotify não está a responder
+Tentar de novo
+Adicionar à playlist
+Guardar em Músicas de que gostaste
+Reproduzir a seguir
+Adicionar à fila
+Temporizador ativo
+Temporizador
+Remover de Músicas de que gostaste
+Ir para a rádio da música
+Ir para o artista
+Ir para o álbum
+Copiar detalhes
+Abrir no Spotify
+Ligação copiada
+5 minutos
+15 minutos
+30 minutos
+45 minutos
+1 hora
+2 horas
+No fim da música
+Desligar o temporizador
+Título da música
+Artista e título
+Copiado
+Pesquisa ou cria uma playlist
+Criar "{}"
+Forma e tamanho
+Voltar ao grande
+Não consigo abrir este ficheiro: tenta JPG, PNG, GIF ou MP4
+Abre o Spotifast: o som sai por lá
+Ligar
+Ver a pré-visualização
+Centro
+Pesquisa
+Seletor de vista
+{}: oculto
+Anular (Ctrl Z)
+Refazer (Ctrl Y)
+Repor tudo
+Visível
+Tamanho das linhas
+Largura
+Cantos
+Disposição
+Minutos
+Repor este
+Arrasta para mover, clica para opções
+Pesquisas recentes
+Músicas
+Álbuns
+{} · {} músicas
+Reproduzir
+Álbuns e singles
+Álbuns e playlists
+A carregar…
+{} na biblioteca
+Na fila
+A seguir: {}
+Nada mais na fila
+Alargar
+Estreitar
+Maior (Ctrl e roda)
+Menor
+A carregar playlists…
+Sessão expirada: liga o Spotify de novo.
+Não encontro o Spotifast nos dispositivos: abre-o e tenta de novo
+O Spotify não permite isso agora
+O Spotify pede para esperares um momento
+Sem ligação ao Spotify
+O comando falhou, tenta de novo
+Na sala, a fila é escolhida por quem criou
+A procurar a letra…
+O serviço de letras não responde
+Não há letra sincronizada para esta música
+Pedido à sala: {}
+Na sala podes adicionar músicas soltas
+Ainda não tens músicas guardadas
+{} adicionou {}
+Adicionada à fila: {}
+Músicas de que gostaste
+As tuas favoritas
+Não consigo ler as playlists
+A pré-visualização só tem músicas falsas: tenta "neve"
+Nenhum resultado
+O Spotify não mostra as músicas desta playlist, mas podes carregar em Reproduzir.
+Não foi possível carregar, tenta de novo
+Confirma a nova permissão no navegador e tenta de novo
+É a próxima
+Na fila, depois de mais {} músicas
+Guardada em Músicas de que gostaste
+Removida de Músicas de que gostaste
+Adicionada a {}
+Não encontro este artista
+A preparar a rádio…
+Não encontrei músicas parecidas
+Temporizador ativo
+Temporizador desligado
+Som atualizado
+Não consigo mudar as definições do Spotifast
+Os teus artistas
+Lançamentos
+Gêneros e momentos
+Em alta
+Ouvidas recentemente
+Dos teus artistas
+Álbuns guardados
+Na sala, a ordem é decidida por quem criou
+Por ordem a partir da próxima playlist que reproduzires
+Aleatório inteligente: a procurar músicas novas parecidas com as tuas…
+Não consigo ler a playlist: uso o aleatório normal
+Reproduz uma playlist primeiro
+O Spotify recusou a seleção: uso o aleatório normal
+Aleatório inteligente: adicionei músicas novas entre as tuas
+Aleatório: não encontrei músicas novas para adicionar
+O DJ começou: também o controlas aqui
+Confirma o acesso no navegador…
+Escreve o código da sala
+{} está na sala
+{} saiu da sala
+A sala foi fechada
+Na sala, a música é controlada por quem a criou
+as tuas favoritas do momento
+um regresso ao passado
+os teus clássicos de sempre
+algo que tinhas guardado
+o que tens ouvido ultimamente
+Poucas reproduções para o DJ: guarda algumas músicas de que gostes
+Single
+Coletânea
+Rap italiano
+Latina
+Anos 2000
+Treino
+Chill
+Gaming
+No carro
+Festa
+Estudo
+Liga o PC ao Wi-Fi de casa para fazer uma Jam
+Não consigo abrir a Jam
+O Client ID tem 32 letras e números: copia-o de novo do dashboard.
+A porta 8990 está ocupada: fecha o Nexsfly antigo e tenta de novo.
+Acesso cancelado, tenta de novo.
+O Spotify recusou o acesso: verifica o Client ID e o Redirect URI.
+Feito! Podes fechar este separador e voltar ao Nexsfly.
+Falha no acesso: volta ao Nexsfly e tenta de novo.
+Tempo esgotado: carrega em Ligar de novo.
+Plano
+Mais graves
+Mais voz
+Mais agudos
+Eletrónica
+Cheio
+Leve
+Estreito
+Robusto
+Elegante
+Código
+Suave
+Clássico
+Limpo
+Preto
+BD
+À mão
+Cursiva
+Caneta
+Livro
+Jornal
+Aurora
+Lava
+Seda
+Túnel
+Hiperespaço
+Grelha néon
+Ondas
+Galáxia
+Caleidoscópio
+Nebulosa
+Tinta
+Hexágonos
+Blocos
+Gotas
+Chuva
+Neve
+Pirilampos
+Brasas
+Estrelas cadentes
+Bolhas
+Confetes
+Nevoeiro
+Pétalas
+Raios de luz
+Barras
+Mar à noite
+Mar de nuvens
+Montes e névoa
+Lareira
+Fundo do mar
+Dunas do deserto
+Floresta
+Lago calmo
+Temporal
+Campo ao vento
+Costa vista de cima
+Gelo
+Magma
+Noite estrelada
+Planeta e anéis
+Buraco negro
+Eclipse
+Órbitas
+Aglomerado estelar
+Gigante gasoso
+Dobra espacial
+Cometa
+Aurora orbital
+Gradiente mesh
+Fitas de seda
+Vidro líquido
+Esferas fundidas
+Cetim
+Óleo na água
+Fios de luz
+Dunas
+Corola
+Luz de prisma
+Cubos isométricos
+Túnel de triângulos
+Mosaico de vidro
+Curvas de nível
+Onda de pontos
+Corredor néon
+Pôr do sol synth
+Osciloscópio
+Cidade pixel
+Tubo de imagem
+Letreiro de LED
+Espaço arcade
+Luzes de palco
+Onda sonora 3D
+Anel EQ
+Mar de barras
+Sulcos de vinil
+Lasers suaves
+Globo espelhado
+Altifalante
+Público ao vivo
+Fita de luz
+Grão de filme
+Brilhos quentes
+Reflexos de lente
+Poeira na luz
+Gotas no vidro
+Folhas de outono
+Penas
+Faíscas
+Fumaça subindo
+Notas voando
+Corações suaves
+Poeira estelar
+Fita VHS
+Ondas nas bordas
+Show
+Cidade néon
+Tempestade
+Inverno
+Cerejeiras
+buscar
+Natureza
+Abstrato
+Geométrico
+Retrô
+Música
+Efeitos
+Transferir Spotifast
+Spotifast está pronto
+A app do Spotify também serve, mas os comandos são mais lentos.
+Seguinte
+Voltar
+Iniciar com o PC
+Teclas
+Dispositivos
+Posição
+Esquerda
+Direita
+Linhas visíveis
+Repor
+Repor {}
+Só esta secção volta a ser como no início.
+Tudo volta a ser como no início. Fotos, vídeos e estilos guardados ficam.
+Depois terás de iniciar sessão outra vez.
+Música seguinte
+Música anterior
+Avançar 10 segundos
+Recuar 10 segundos
+Aumentar volume
+Diminuir volume
+Silenciar
+Volume com um botão rotativo
+Início
+Prime…
+Clica numa caixa e prime uma tecla. Esc cancela.
+Liga um comando ou um teclado MIDI: aparece aqui sozinho.
+Também quando uso outro programa
+Em segundo plano são precisas combinações com Ctrl ou Alt, teclas F ou multimédia.
+Antes era de: {}
+Ficam por cima do fundo escolhido.
+Animações e efeitos também no início
+Tempos reais, palavra a palavra
+Tempos estimados: só existem as linhas
+Fundo de vidro
+Música
+Controlos
+Saída de áudio do Windows
+Como funciona
+Roda para passar as capas, clica para abrir.
+Os teus artistas, as novidades e os géneros.
+Escreve em cima. Clica com o botão direito numa música para ver as opções.
+A casa em cima abre e fecha este ecrã.
+Carrega em Criar uma sala: os outros verão o teu nome do Spotify.
+Envia o código aos amigos: colam-no aqui e entram.
+Ouvem a mesma música no mesmo instante, cada um no seu Spotify.
+Todos podem mudar de música, encher a fila e reproduzir as próprias playlists. Quem criou a sala decide o que é permitido, em Definições.
+Se quem a criou sair, a sala fecha.
+Fechar tudo
+A música para e o Nexsfly e o Spotifast fecham.
+O Spotify pede para esperar mais {}. Volto a tentar sozinho.
+O Spotify pede para esperar mais {}. Entretanto, podes carregar em Reproduzir.
+Playlist do Spotify
+Pausa
+Mudar o nome
+Ativo a partir da próxima música
+Estatísticas
+Semana
+Mês
+Ano
+Total
+Esta semana
+Semana passada
+Este ano
+Desde sempre
+Minutos ouvidos
+Destaque
+As tuas músicas
+Mostrar mais
+Letras latinas
+Por baixo da letra
+Remover da fila
+Versão
+Estilo desta playlist
+Nenhum
+Procurar atualizações
+Atualizar para {}
+{} dias seguidos
+Carregar o ficheiro
+músicas
+artistas
+Saiu a versão {}: atualize em Personalizar
+Você já tem a versão mais recente
+Não consigo verificar: tente daqui a pouco
+Esta música não pode ser iniciada daqui
+Removida da fila: {}
+Desde {}
+Copiar como imagem
+Adicione todo o seu passado
+O Nexsfly conta desde que você o usa. Peça ao Spotify o histórico completo (chega por e-mail em alguns dias) e carregue aqui o arquivo zip.
+Pedir ao Spotify
+Reproduções adicionadas: {}
+Não encontro o histórico do Spotify neste arquivo
+em relação a antes
+{} min
+Sua descoberta: {} reproduções logo na primeira vez
+No repeat: {} vezes em um só dia
+Fã de verdade: {}% do seu tempo é dele
+Você não pulou um dia de música
+Ranking do Spotify
+O Spotify ordena artistas e músicas; os minutos eu conto desde que você usa o Nexsfly.
+Vamos começar
+Ouça algumas músicas: descobertas e recordes aparecem aqui.
+Nada aqui ainda
+Imagem copiada e salva em Imagens: cole onde quiser
+Imagem copiada: cole onde quiser
+Entra sozinho quando começa; depois volta o seu.
+O que você vê agora
+Pronto: esta playlist tem seu estilo
+Estilo adicionado: {}
+Não há código do Nexsfly na área de transferência: copie e tente de novo
+Na bateria: fundo e efeitos mais leves
+Baixando… {}%
+O download falhou: tente daqui a pouco
+Fecha, atualiza e abre de novo sozinho.
+Copiar o código para enviar
+Código do estilo copiado: cole em uma mensagem
+Colar o código de um amigo
+Economizar na bateria
+Escolha como o app fica com esta playlist
+últimas 4 semanas
+último ano
+O género que mais ouves
+Opções
+Disposições prontas
+Animação
+Uma palavra de cada vez
+Uma frase de cada vez
+Escolhe a cor
+Para músicas noutros alfabetos. Não disponível para árabe, hebraico, tailandês e kanji japonês.
+Meu
+Boas-vindas ao Nexsfly
+Cria a tua app do Spotify
+Instala o Spotifast
+Liga o Nexsfly
+Os controlos
+Os teus dados
+O teu Spotify, à tua maneira
+Controla a música, segue a letra e muda cada parte do ecrã.
+Precisas do Spotify Premium
+O Spotify só deixa outras apps controlar a música a quem tem Premium.
+Um projeto independente
+O Nexsfly é grátis e não é afiliado ao Spotify nem aprovado por ele.
+Ligas uma vez só
+Crias a tua app do Spotify, instalas o Spotifast e colas um código.
+Entra com a tua conta e carrega em Create app.
+Abrir a dashboard
+Escreve o nome e a descrição que quiseres.
+Em Redirect URI, adiciona estes dois endereços:
+Marca Web API, aceita os termos e carrega em Save.
+Copia o Client ID. O Client secret não é preciso: não o dês a ninguém.
+A música sai daqui
+O Spotifast é outro programa, grátis e aberto (licença MIT). Também não é do Spotify.
+Descarrega-o e instala-o.
+Cola o mesmo Client ID e carrega em Sign in with Spotify.
+No menu de dispositivos, em baixo, carrega em Set up playback here.
+À espera do Spotifast…
+Cola o Client ID
+São 32 letras e números: estão na dashboard, na tua app.
+Ligado ao Spotify
+Ainda não ligado
+Escreveste {} de 32 caracteres.
+Clique direito numa música
+Fila, playlists, rádio e todas as outras opções.
+Fundos, textos, cores e teclas. Em Mais voltas a abrir este guia.
+Ficam no teu PC
+Definições, audições e o teu acesso ao Spotify, guardado cifrado.
+Saem só para funcionar
+O Spotify recebe os comandos. O LRCLIB recebe título, artista, álbum e duração para encontrar a letra.
+Salas e Jam
+Só começam se as abrires. As mensagens das salas são cifradas.
+Sem publicidade
+Sem conta Nexsfly e sem dados recolhidos por nós.
+Começar
+Reabrir o guia
+Quem criou a sala não responde: à espera que volte
+Quem criou a sala não o permite
+Quem criou a sala removeu-te
+A sala está cheia (máximo de 8 pessoas)
+{} escolheu a música
+Os outros veem-te como {}
+Pessoas
+Definições
+{} (tu)
+Criou a sala
+Só pode ouvir
+Pode usar os controlos
+Expulsar
+Envia o código aos amigos: assim que entrarem, aparecem aqui.
+O que os outros podem fazer
+O que podes fazer nesta sala
+Reproduzir as próprias playlists
+Adicionar músicas à fila
+Reproduzir músicas da fila
+Mudar de música
+Avançar e recuar na música
+Pausar e retomar
+Como queres ver a letra?
+Uma palavra de cada vez, enorme
+Todas as linhas, a deslizar

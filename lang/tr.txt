@@ -1,0 +1,720 @@
+Çalma listeleri
+Ara
+Şarkı, albüm, çalma listesi ara
+Hiçbir şey çalmıyor
+Bir çalma listesi seç
+Kişiselleştir
+Keşfet
+Kelime
+Şarkı sözleri
+Tam ekran
+Mini oynatıcı (M)
+Sırayla
+Karışık
+Akıllı karıştırma
+Tekrar: kapalı
+Tümünü tekrarla
+Bu şarkıyı tekrarla
+Tümü
+Yalnızca sözler
+Yalnızca kelime
+Kapak
+Plak
+Hikaye
+Halka
+Yalnızca arka plan
+Tam ekran göster
+Çalma listesi nasıl çalsın
+Yalnızca listedeki şarkılar, karışık
+Akıllı
+Karıştırır ve benzer yeni şarkılar ekler
+Spotify uygulamasında çalıyor. Oynat, sonraki, ses ve sözler buradan çalışır.
+Spotify'ı aç
+Spotifast'e dön
+Spotify'da DJ'i açtım. Kendiliğinden başlamazsa orada oynata bas: çalmaya başlayınca burada görürsün.
+Spotify'ı yeniden aç
+Boş ver
+Spotify'ın DJ özelliği yalnızca kendi uygulamasında çalışır. Aç: DJ orada başlar, sen buradan yönetirsin.
+Spotify'ı aç ve DJ'i başlat
+Ya da Nexsfly'in DJ'i
+Liste hazırlanıyor…
+Spotify'ı açmadan burada başlat
+Şimdi: {}
+Havayı değiştir
+Yeniden yap
+Kapat
+Bloklar arasında konuş
+Yanımda
+Uzaktan
+Aynı Wi-Fi'daki arkadaşların kodu okutup sıraya şarkı ekler. Müzik senin PC'nden çalar, onlara Spotify gerekmez.
+Jam aç
+Aynı Wi-Fi'da telefonla kodu okutun.
+Bağlantıyı kopyala
+Jam'i kapat
+Herkes kendi PC'sinden birlikte dinler. Herkese Premium ve Nexsfly gerekir.
+Adın
+Misafir
+Oda oluştur
+Ya da kodla katıl
+Katıl
+Bağlandı
+Bağlanıyor…
+Bağlantı koptu, yeniden deneniyor…
+oda senin dinlediğini takip ediyor
+odanın müziğini takip et
+Kodu kopyala
+Kod kopyalandı: arkadaşlarına gönder
+Odada
+Odayı kapat
+Odadan çık
+Hiçbiri
+Küçült (tekerlek)
+Büyüt (tekerlek)
+Ne gösterilsin
+Çık (Esc)
+Temalar
+Arka plan
+Yazılar
+Ekran
+Ses
+Diğer
+Şaşırt beni
+Hazır
+Seninkiler
+Sil
+Şu anki stili kaydet
+Benim {}
+Renkler
+Renkleri kapaktan al
+Senin seçtiğin renk
+Cam
+Saydamlık
+Bulanıklık
+Görsel
+Sanatçı fotoğrafı
+Kendi fotoğrafım veya videom
+Düzenle
+Kullan
+Kaldır
+Fotoğraf, GIF veya video yükle
+Karart
+Animasyonlar
+Hız
+Miktar
+Tümü
+Favoriler
+Bir animasyonun yıldızına bas, burada bul.
+Performans
+En yüksek akıcılık
+Başka program kullanırken yavaşlat
+Müzik duraklayınca durdur
+Hafif
+Orta
+Net
+Stil
+Spotify gibi
+Spotify uygulamasındaki gibi şarkı renginde düz arka plan ve büyük satırlar.
+Boyut
+Yazı tipi
+Kendi yazı tipimi kullan (.ttf, .otf)
+Benim: {}
+Yazı tipleri
+Görünüm
+Beyaz
+Kapaktan
+Parıltı
+Tümü büyük harf
+Sönük satırlar
+Ortada
+Tüm satır
+Kelime kelime
+Uzakta solsun
+Parantezdeki geri vokal ve sesleri atla
+Giriş efekti
+Yüksel
+Belir
+Zıpla
+Harfler
+Dalga
+Düşsün
+Yazılsın
+Yok
+Zamanlama
+Kendiliğinden eşitlenir. Bir şarkı kaymışsa buradan düzelt.
+Erken
+Geç
+Sıfırla
+Ekranı düzenle
+Her parçayı taşı, genişlet veya gizle. Ctrl Z geri alır.
+Oynatma çubuğu
+Kontroller ortada
+Kontroller solda
+Karıştır ve tekrarla
+Sütunlar
+Sıra
+Tarafları değiştir
+Eğik
+Düz
+Arka plansız
+Eğim
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Çalma listesi rafı
+Köşe
+Davranış
+Fareyi oynatmazsam her şeyi gizle
+Hareketi azalt
+Mini oynatıcıyı aç
+Şekil
+Çubuk
+Hap
+Kart
+Kare
+Yalnızca disk
+Küçük
+Orta
+Büyük
+Koyu
+Saydam
+Kendi rengim
+Yuvarlaklık
+Sanatçı
+İlerleme
+Hareketli çubuklar
+Nerede çalıyor
+Listeyi yenile
+Hesabında
+Ses düzeyi
+Tekrarlama
+Şarkıyı tekrarla
+Kaliteyi ve ekolayzeri değiştirmek için Spotifast'i en az bir kez aç.
+Kalite
+Düşük
+Normal
+Çok yüksek
+Tüm şarkılarda aynı ses düzeyi
+Şarkılar arasız, kesintisiz
+Bitince benzer şarkılarla devam et
+Mono ses
+Denge
+Ekolayzer
+Açık
+Ön yükseltme
+Spotifast yeniden başlatılıyor…
+Uygula
+Müzik birkaç saniye durur: Spotifast kendisi yeniden başlar.
+Dil
+Windows ile aynı
+Boşluk
+oynat ve duraklat
+mini oynatıcı
+tam ekran
+ekranı düzenle
+her şeyi gizle
+rastgele stil
+Genel
+Uydurma şarkılarla önizleme
+Spotifast bağlı: PC'den doğrudan kontrol
+Spotifast yanıt vermiyor: Spotify sunucuları kullanılıyor, daha yavaş
+İlk stile dön
+Spotify'ı bağla
+Spotify'dan çıkış yap
+Fotoğraf, GIF ve video
+Bu dosya olmuyor: JPG, PNG, GIF veya MP4 kullan
+Orijinal
+Sinema
+Gece
+Siyah beyaz
+Canlı
+Soluk
+Rüya
+Şarkının renkleri
+Taşımak için sürükle, büyütmek için tekerlek
+Tamam
+İptal
+Parlaklık
+Kontrast
+Renk
+Şarkı tonu
+Bulanıklaştır
+Koyu kenarlar
+Aynala
+Baştan başla
+Arka plan kaydedildi
+Spotify şu an yanıt vermiyor
+Tekrar dene
+Çalma listesine ekle
+Beğenilen Şarkılar'a kaydet
+Sıradaki olarak çal
+Sıraya ekle
+Uyku zamanlayıcısı açık
+Uyku zamanlayıcısı
+Beğenilen Şarkılar'dan kaldır
+Şarkı radyosuna git
+Sanatçıya git
+Albüme git
+Ayrıntıları kopyala
+Spotify'da aç
+Bağlantı kopyalandı
+5 dakika
+15 dakika
+30 dakika
+45 dakika
+1 saat
+2 saat
+Şarkı bitince
+Zamanlayıcıyı kapat
+Şarkı adı
+Sanatçı ve şarkı adı
+Kopyalandı
+Çalma listesi ara veya oluştur
+"{}" oluştur
+Şekil ve boyut
+Yine büyüt
+Bu dosya açılamıyor: JPG, PNG, GIF veya MP4 dene
+Spotifast'i aç: müzik oradan çalar
+Bağla
+Önizlemeye bak
+Orta
+Arama kutusu
+Görünüm seçimi
+{}: gizli
+Geri al (Ctrl Z)
+Yinele (Ctrl Y)
+Eski yerine koy
+Görünür
+Satır boyutu
+Genişlik
+Köşeler
+Düzen
+Dakika
+Bunu eski yerine koy
+Taşımak için sürükle, seçenekler için tıkla
+Son aramalar
+Şarkılar
+Albüm
+{} · {} şarkı
+Çal
+Albümler ve single'lar
+Albümler ve çalma listeleri
+Yükleniyor…
+Kitaplıkta {}
+Sırada
+Sonraki: {}
+Sırada başka şarkı yok
+Genişlet
+Daralt
+Büyüt (Ctrl ve tekerlek)
+Küçült
+Çalma listeleri yükleniyor…
+Oturum süresi doldu: Spotify'ı yeniden bağla.
+Cihazlar arasında Spotifast yok: aç ve tekrar dene
+Spotify şu an bu komuta izin vermiyor
+Spotify biraz beklemeni istiyor
+Spotify bağlantısı yok
+Komut başarısız, tekrar dene
+Odada sırayı odayı kuran seçer
+Sözler aranıyor…
+Şarkı sözü servisi yanıt vermiyor
+Bu şarkının zamanlı sözleri yok
+Odadan istendi: {}
+Odada şarkıları tek tek ekleyebilirsin
+Henüz kayıtlı şarkın yok
+{}, {} ekledi
+Sıraya eklendi: {}
+Beğenilen Şarkılar
+Favorilerin
+Çalma listeleri okunamıyor
+Önizlemede yalnızca uydurma şarkılar var: "neve" dene
+Sonuç yok
+Spotify bu listenin şarkılarını göstermiyor ama Çal'a basabilirsin.
+Yüklenemiyor, tekrar dene
+Tarayıcıda yeni izni onayla, sonra tekrar dene
+Sıradaki bu
+Sıraya alındı, {} şarkı sonra
+Beğenilen Şarkılar'a kaydedildi
+Beğenilen Şarkılar'dan kaldırıldı
+{} listesine eklendi
+Bu sanatçı bulunamadı
+Radyo hazırlanıyor…
+Benzer şarkı bulunamadı
+Zamanlayıcı açık
+Zamanlayıcı kapalı
+Ses güncellendi
+Spotifast ayarları değiştirilemiyor
+Sanatçıların
+Yeni çıkanlar
+Türler ve ruh halleri
+Trendler
+Son çalınanlar
+Sanatçılarından
+Kayıtlı albümler
+Odada sırayı odayı kuran belirler
+Başlatacağın sonraki listeden itibaren sırayla
+Akıllı karıştırma: zevkine benzer yeni şarkılar aranıyor…
+Çalma listesi okunamıyor: normal karıştırma kullanılıyor
+Önce bir çalma listesi başlat
+Spotify listeyi kabul etmedi: normal karıştırma kullanılıyor
+Akıllı karıştırma: araya yeni şarkılar ekledim
+Karıştırma: eklenecek yeni şarkı bulamadım
+DJ başladı: buradan da yönetebilirsin
+Girişi tarayıcıda onayla…
+Oda kodunu yaz
+{} odada
+{} odadan çıktı
+Oda kapatıldı
+Odada müziği odayı kuran yönetir
+şu sıralar favorilerin
+geçmişe bir yolculuk
+her zamanki klasiklerin
+eskiden kaydettiğin bir şey
+son zamanlarda çevirdiklerin
+DJ için yeterli dinlemen yok: favorilerine birkaç şarkı kaydet
+Single
+Derleme
+İtalyan rap'i
+Latin
+2000'ler
+Antrenman
+Chill
+Oyun
+Arabada
+Parti
+Ders
+Jam yapmak için PC'yi ev Wi-Fi'ına bağla
+Jam açılamıyor
+Client ID 32 harf ve rakamdan oluşur: dashboard'dan yeniden kopyala.
+8990 portu dolu: eski Nexsfly'i kapat ve tekrar dene.
+Giriş iptal edildi, tekrar dene.
+Spotify girişi kabul etmedi: Client ID ve Redirect URI'yi kontrol et.
+Tamam! Bu sekmeyi kapatıp Nexsfly'e dönebilirsin.
+Giriş başarısız: Nexsfly'e dön ve tekrar dene.
+Süre doldu: Bağla'ya yeniden bas.
+Düz
+Daha çok bas
+Daha çok vokal
+Daha çok tiz
+Elektronik
+Dolgun
+İnce
+Dar
+Heybetli
+Zarif
+Kod
+Yumuşak
+Klasik
+Sade
+Siyah
+Çizgi roman
+El yazısı
+İtalik yazı
+Kalem
+Kitap
+Gazete
+Kutup ışığı
+Lav
+İpek
+Tünel
+Hiperuzay
+Neon ızgara
+Dalgalar
+Galaksi
+Kaleydoskop
+Bulutsu
+Mürekkep
+Altıgenler
+Bloklar
+Damlalar
+Yağmur
+Kar
+Ateş böcekleri
+Korlar
+Kayan yıldızlar
+Baloncuklar
+Konfeti
+Sis
+Taç yaprakları
+Işık huzmeleri
+Çubuklar
+Gece denizi
+Bulut denizi
+Dağlar ve sis
+Şömine
+Deniz dibi
+Çöl kumulları
+Orman
+Durgun göl
+Fırtına
+Rüzgarlı çayır
+Yukarıdan kıyı
+Buz
+Magma
+Yıldızlı gece
+Gezegen ve halkalar
+Kara delik
+Tutulma
+Yörüngeler
+Yıldız kümesi
+Gaz devi
+Warp
+Kuyruklu yıldız
+Yörüngede şafak
+Mesh gradyan
+İpek şeritler
+Sıvı cam
+Kaynaşan küreler
+Saten
+Su üstünde yağ
+Işık telleri
+Kumullar
+Taç çiçek
+Prizma ışığı
+İzometrik küpler
+Üçgen tünel
+Cam mozaik
+Eş yükselti çizgileri
+Nokta dalgası
+Neon koridor
+Synth gün batımı
+Osiloskop
+Piksel şehir
+Tüplü ekran
+LED tabela
+Arcade uzayı
+Sahne ışıkları
+3D ses dalgası
+EQ halkası
+Çubuk denizi
+Plak olukları
+Yumuşak lazerler
+Disko topu
+Hoparlör
+Konser kalabalığı
+Işık şeridi
+Film greni
+Sıcak parıltılar
+Lens yansımaları
+Işıkta toz
+Camda damlalar
+Sonbahar yaprakları
+Tüyler
+Kıvılcımlar
+Yükselen duman
+Uçuşan notalar
+Yumuşak kalpler
+Yıldız tozu
+VHS bandı
+Kenar dalgaları
+Konser
+Neon şehir
+Bora
+Kış
+Kiraz çiçekleri
+ara
+Doğa
+Soyut
+Geometrik
+Retro
+Müzik
+Efektler
+Spotifast'i indir
+Spotifast hazır
+Spotify uygulaması da olur ama kontroller daha yavaştır.
+İleri
+Geri
+Bilgisayarla birlikte başlat
+Tuşlar
+Cihazlar
+Konum
+Sol
+Sağ
+Görünen satırlar
+Sıfırla
+Sıfırla: {}
+Yalnızca bu bölüm baştaki haline döner.
+Her şey baştaki haline döner. Fotoğraflar, videolar ve kayıtlı stiller kalır.
+Sonra yeniden giriş yapman gerekecek.
+Sonraki şarkı
+Önceki şarkı
+10 saniye ileri
+10 saniye geri
+Sesi aç
+Sesi kıs
+Sessiz
+Düğmeyle ses ayarı
+Ana sayfa
+Bas…
+Bir kutuya tıkla ve bir tuşa bas. Esc iptal eder.
+Bir oyun kolu veya MIDI klavye bağla: burada kendiliğinden görünür.
+Başka bir program kullanırken de
+Arka planda Ctrl veya Alt'lı kombinasyonlar, F tuşları ya da medya tuşları gerekir.
+Önceden şunundu: {}
+Seçilen arka planın üzerine eklenir.
+Animasyonlar ve efektler ana sayfada da
+Gerçek zamanlama, kelime kelime
+Tahmini zamanlama: yalnızca satırlar var
+Cam arka plan
+Şarkı
+Kontroller
+Windows ses çıkışı
+Nasıl çalışır
+Kapaklar arasında kaydır, açmak için tıkla.
+Sanatçıların, yeni çıkanlar ve türler.
+Yukarıya yaz. Seçenekler için şarkıya sağ tıkla.
+Yukarıdaki ev bu ekranı açar ve kapatır.
+Oda oluştur'a bas: diğerleri Spotify adını görür.
+Kodu arkadaşlarına gönder: buraya yapıştırıp katılırlar.
+Aynı şarkıyı aynı anda, herkes kendi Spotify'ından duyar.
+Herkes şarkı değiştirebilir, sırayı doldurabilir ve kendi çalma listelerini çalabilir. Neye izin verileceğine Ayarlar'da odayı oluşturan karar verir.
+Odayı kuran çıkarsa oda kapanır.
+Her şeyi kapat
+Müzik durur, Nexsfly ve Spotifast kapanır.
+Spotify {} daha beklemeni istiyor. Kendim tekrar deneyeceğim.
+Spotify {} daha beklemeni istiyor. Bu arada Çal düğmesine basabilirsin.
+Spotify çalma listesi
+Duraklat
+Yeniden adlandır
+Sonraki şarkıdan itibaren etkin
+İstatistikler
+Hafta
+Ay
+Yıl
+Toplam
+Bu hafta
+Geçen hafta
+Bu yıl
+Tüm zamanlar
+Dinlenen dakika
+Öne çıkan
+Şarkıların
+Daha fazla göster
+Latin harfleri
+Sözlerin altında
+Sıradan çıkar
+Sürüm
+Bu listenin stili
+Yok
+Güncellemeleri denetle
+{} sürümüne güncelle
+Üst üste {} gün
+Dosyayı yükle
+şarkı
+sanatçı
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+son 4 hafta
+son bir yıl
+En çok dinlediğin tür
+Seçenekler
+Hazır düzenler
+Animasyon
+Her seferinde bir kelime
+Her seferinde bir cümle
+Rengi seç
+Diğer alfabelerdeki şarkılar için. Arapça, İbranice, Tayca ve Japonca kanji için yok.
+Benim
+Nexsfly'a hoş geldin
+Spotify uygulamanı oluştur
+Spotifast'ı kur
+Nexsfly'ı bağla
+Kontroller
+Verilerin
+Spotify'ın, sevdiğin gibi
+Müziği yönet, sözleri takip et ve ekranın her parçasını değiştir.
+Spotify Premium gerekli
+Spotify, diğer uygulamaların müziği yönetmesine yalnızca Premium ile izin verir.
+Bağımsız bir proje
+Nexsfly ücretsizdir; Spotify ile bağlantılı değildir ve Spotify tarafından onaylanmamıştır.
+Yalnızca bir kez bağlanırsın
+Spotify uygulamanı oluştur, Spotifast'ı kur ve bir kod yapıştır.
+Hesabınla gir ve Create app'e bas.
+Dashboard'u aç
+İstediğin adı ve açıklamayı yaz.
+Redirect URI kısmına bu iki adresi de ekle:
+Web API'yi işaretle, koşulları kabul et ve Save'e bas.
+Client ID'yi kopyala. Client secret gerekmez: kimseye verme.
+Müzik buradan çıkar
+Spotifast ayrı bir programdır, ücretsiz ve açıktır (MIT lisansı). O da Spotify'ın değildir.
+İndir ve kur.
+Aynı Client ID'yi yapıştır ve Sign in with Spotify'a bas.
+Cihazlar menüsünde, altta, Set up playback here'e bas.
+Spotifast bekleniyor…
+Client ID'yi yapıştır
+32 harf ve rakamdır: dashboard'da, uygulamanın içinde bulursun.
+Spotify'a bağlı
+Henüz bağlı değil
+32 karakterden {} tanesini yazdın.
+Bir şarkıya sağ tıkla
+Sıra, çalma listeleri, radyo ve diğer tüm seçenekler.
+Arka planlar, yazılar, renkler ve tuşlar. Bu rehberi Daha fazla bölümünden yeniden açarsın.
+Bilgisayarında kalır
+Ayarlar, dinlemeler ve şifreli saklanan Spotify girişin.
+Yalnızca çalışması için gider
+Spotify komutları alır. LRCLIB sözleri bulmak için ad, sanatçı, albüm ve süreyi alır.
+Odalar ve Jam
+Yalnızca sen açarsan başlar. Oda mesajları şifrelidir.
+Reklam yok
+Nexsfly hesabı yok ve biz veri toplamayız.
+Başla
+Rehberi yeniden aç
+Odayı kuran yanıt vermiyor: dönmesini bekliyorum
+Odayı oluşturan buna izin vermiyor
+Odayı oluşturan seni çıkardı
+Oda dolu (en fazla 8 kişi)
+Müziği {} seçti
+Diğerleri seni {} olarak görüyor
+Kişiler
+Ayarlar
+{} (sen)
+Odayı oluşturdu
+Yalnızca dinleyebilir
+Kontrolleri kullanabilir
+At
+Kodu arkadaşlarına gönder: katıldıkları anda burada görürsün.
+Diğerleri neler yapabilir
+Bu odada neler yapabilirsin
+Kendi çalma listelerini çalmak
+Sıraya şarkı eklemek
+Sıradaki şarkıları çalmak
+Şarkı değiştirmek
+Şarkıda ileri geri gitmek
+Duraklatmak ve sürdürmek
+Şarkı sözlerini nasıl görmek istersin?
+Her seferinde tek kelime, kocaman
+Tüm satırlar, kayarak

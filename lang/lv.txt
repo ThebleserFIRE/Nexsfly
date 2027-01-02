@@ -1,0 +1,720 @@
+Atskaņošanas saraksti
+Meklēt
+Meklē dziesmas, albumus, sarakstus
+Nekas netiek atskaņots
+Izvēlies sarakstu
+Pielāgot
+Pārlūkot
+Vārds
+Dziesmas vārdi
+Pilnekrāns
+Mini atskaņotājs (M)
+Pēc kārtas
+Jauktā secībā
+Viedā jaukšana
+Atkārtot: izslēgts
+Atkārtot visu
+Atkārtot šo dziesmu
+Viss
+Tikai teksts
+Tikai vārds
+Vāciņš
+Vinils
+Stāsts
+Gredzens
+Tikai fons
+Pa visu ekrānu
+Kā saraksts ir veidots
+Tikai saraksta dziesmas, sajauktas
+Vieda
+Sajauc un pievieno jaunas līdzīgas dziesmas
+Skan Spotify lietotnē. Atskaņošana, nākamā, skaļums un teksts darbojas no šejienes.
+Atvērt Spotify
+Atpakaļ uz Spotifast
+Atvēru Spotify pie DJ. Ja tas nesākas pats, nospied tur atskaņot: tiklīdz skanēs, redzēsi to šeit.
+Atvērt Spotify vēlreiz
+Lai paliek
+Spotify DJ darbojas tikai savā lietotnē. Atver to: DJ sāksies tur, un tu to vadīsi no šejienes.
+Atvērt Spotify un palaist DJ
+Vai arī Nexsfly DJ
+Gatavoju izlasi…
+Palaist šeit, neatverot Spotify
+Tagad: {}
+Mainīt noskaņu
+Veidot no jauna
+Izslēgt
+Runā starp blokiem
+Tepat ar mani
+No attāluma
+Draugi tajā pašā Wi-Fi noskenē kodu un pievieno dziesmas rindai. Mūzika skan no tava datora, viņiem Spotify nevajag.
+Atvērt Jam
+Noskenējiet kodu ar tālruni tajā pašā Wi-Fi.
+Kopēt saiti
+Aizvērt Jam
+Klausieties kopā, katrs no sava datora. Visiem vajag Premium un Nexsfly.
+Tavs vārds
+Viesis
+Izveidot istabu
+Vai pievienojies ar kodu
+Pievienoties
+Savienots
+Savienojos…
+Savienojums zudis, mēģinu vēlreiz…
+istaba seko tam, ko klausies tu
+seko istabas mūzikai
+Kopēt kodu
+Kods nokopēts: nosūti draugiem
+Istabā
+Aizvērt istabu
+Iziet no istabas
+Nekas
+Mazāks (ritenītis)
+Lielāks (ritenītis)
+Ko rādīt
+Iziet (Esc)
+Motīvi
+Fons
+Teksti
+Ekrāns
+Skaņa
+Cits
+Pārsteidz mani
+Gatavie
+Tavējie
+Dzēst
+Saglabāt pašreizējo stilu
+Mans {}
+Krāsas
+Ņemt krāsas no vāciņa
+Tevis izvēlēta krāsa
+Stikls
+Caurspīdīgums
+Izplūdums
+Attēls
+Mākslinieka foto
+Mans foto vai video
+Rediģēt
+Lietot
+Noņemt
+Augšupielādēt foto, GIF vai video
+Aptumšot
+Animācijas
+Ātrums
+Daudzums
+Visas
+Iecienītās
+Nospied zvaigznīti pie animācijas, lai to atrastu šeit.
+Veiktspēja
+Maksimāls plūdums
+Palēnināt, kad lietoju citu programmu
+Apturēt, kad mūzika ir pauzēta
+Viegla
+Vidēja
+Asa
+Stils
+Kā Spotify
+Pilns fons dziesmas krāsā un lielas rindas, kā Spotify lietotnē.
+Izmērs
+Fonts
+Izmantot manu fontu (.ttf, .otf)
+Mans: {}
+Fonti
+Izskats
+Balts
+No vāciņa
+Mirdzums
+Visi lielie burti
+Neaktīvās rindas
+Centrā
+Visa rinda
+Vārds pa vārdam
+Izbalināt tālumā
+Izlaist piedziedājumus un skaņas iekavās
+Parādīšanās
+Pacelšanās
+Izgaismošanās
+Atlēciens
+Burti
+Vilnis
+Krišana
+Rakstīšana
+Nav
+Laiks
+Sinhronizējas pats. Ja kāda dziesma nesakrīt, izlabo šeit.
+Agrāk
+Vēlāk
+Atiestatīt
+Rediģēt ekrānu
+Pārvieto, paplašini vai paslēp jebkuru daļu. Ctrl Z atsauc.
+Atskaņošanas josla
+Vadīklas centrā
+Vadīklas pa kreisi
+Jaukšana un atkārtošana
+Kolonnas
+Rinda
+Samainīt puses
+Slīpas
+Taisnas
+Bez fona
+Slīpums
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Sarakstu plaukts
+Stūris
+Darbība
+Paslēpt visu, ja nekustinu peli
+Mazāk kustību
+Atvērt mini atskaņotāju
+Forma
+Josla
+Kapsula
+Kartīte
+Kvadrāts
+Tikai disks
+Mazs
+Vidējs
+Liels
+Tumšs
+Caurspīdīgs
+Mana krāsa
+Noapaļojums
+Mākslinieks
+Progress
+Animēti stabiņi
+Kur skan
+Atjaunināt sarakstu
+Tavā kontā
+Skaļums
+Neatkārtot
+Atkārtot dziesmu
+Atver Spotifast vismaz vienreiz, lai mainītu kvalitāti un ekvalaizeru.
+Kvalitāte
+Zema
+Parasta
+Ļoti augsta
+Vienāds skaļums visām dziesmām
+Dziesmas bez pauzēm
+Beigās turpināt ar līdzīgām dziesmām
+Mono skaņa
+Balanss
+Ekvalaizers
+Ieslēgts
+Priekšpastiprinājums
+Restartēju Spotifast…
+Lietot
+Mūzika uz dažām sekundēm apstāsies: Spotifast restartēsies pats.
+Valoda
+Kā Windows
+Atstarpe
+atskaņot un pauzēt
+mini atskaņotājs
+pilnekrāns
+rediģēt ekrānu
+paslēpt visu
+nejaušs stils
+Vispārīgi
+Priekšskatījums ar izdomātām dziesmām
+Spotifast savienots: tieša vadība no datora
+Spotifast neatbild: izmantoju lēnākos Spotify serverus
+Atjaunot sākotnējo stilu
+Savienot Spotify
+Iziet no Spotify
+Foto, GIF un video
+Šis fails neder: izmanto JPG, PNG, GIF vai MP4
+Oriģināls
+Kino
+Nakts
+Melnbalts
+Spilgts
+Izbalējis
+Sapnis
+Dziesmas krāsas
+Velc, lai pārvietotu, ritenītis palielina
+Gatavs
+Atcelt
+Gaisma
+Kontrasts
+Krāsa
+Dziesmas tonis
+Izpludināt
+Tumšas malas
+Apspoguļot
+Sākt no jauna
+Fons saglabāts
+Spotify pašlaik neatbild
+Mēģināt vēlreiz
+Pievienot sarakstam
+Saglabāt sadaļā Dziesmas, kas patīk
+Atskaņot nākamo
+Pievienot rindai
+Miega taimeris ieslēgts
+Miega taimeris
+Noņemt no dziesmām, kas patīk
+Doties uz dziesmas radio
+Doties uz mākslinieku
+Doties uz albumu
+Kopēt informāciju
+Atvērt Spotify
+Saite nokopēta
+5 minūtes
+15 minūtes
+30 minūtes
+45 minūtes
+1 stunda
+2 stundas
+Dziesmas beigās
+Izslēgt taimeri
+Dziesmas nosaukums
+Mākslinieks un nosaukums
+Nokopēts
+Meklē vai izveido sarakstu
+Izveidot "{}"
+Forma un izmērs
+Atjaunot izmēru
+Nevar atvērt šo failu: mēģini ar JPG, PNG, GIF vai MP4
+Atver Spotifast: mūzika skan no turienes
+Savienot
+Skatīt priekšskatījumu
+Centrs
+Meklēšana
+Skata izvēle
+{}: paslēpta
+Atsaukt (Ctrl Z)
+Atatsaukt (Ctrl Y)
+Atjaunot
+Redzams
+Rindu izmērs
+Platums
+Stūri
+Izkārtojums
+Minūtes
+Atjaunot šo
+Velc, lai pārvietotu, klikšķini, lai atvērtu iespējas
+Nesen meklētais
+Dziesmas
+Albumi
+{} · {} dziesmas
+Atskaņot
+Albumi un singli
+Albumi un saraksti
+Ielādēju…
+{} bibliotēkā
+Rindā
+Tālāk: {}
+Rindā vairāk nekā nav
+Paplašināt
+Sašaurināt
+Lielāks (Ctrl un ritenītis)
+Mazāks
+Ielādēju sarakstus…
+Sesija beigusies: savieno Spotify vēlreiz.
+Neatrodu Spotifast starp ierīcēm: atver to un mēģini vēlreiz
+Spotify pašlaik neatļauj šo komandu
+Spotify lūdz mirkli uzgaidīt
+Nav savienojuma ar Spotify
+Komanda neizdevās, mēģini vēlreiz
+Istabā rindu izvēlas tās veidotājs
+Meklēju vārdus…
+Dziesmu vārdu pakalpojums neatbild
+Šai dziesmai nav sinhronizētu vārdu
+Pieprasīts istabai: {}
+Istabā vari pievienot atsevišķas dziesmas
+Tev vēl nav saglabātu dziesmu
+{} pievienoja {}
+Pievienots rindai: {}
+Dziesmas, kas patīk
+Tavas iecienītās
+Neizdodas nolasīt sarakstus
+Priekšskatījumā ir tikai izdomātas dziesmas: pamēģini "neve"
+Nav rezultātu
+Spotify nerāda šī saraksta dziesmas, bet vari nospiest Atskaņot.
+Neizdodas ielādēt, mēģini vēlreiz
+Apstiprini pārlūkā jauno atļauju un mēģini vēlreiz
+Tā ir nākamā
+Rindā, pēc vēl {} dziesmām
+Saglabāts sadaļā Dziesmas, kas patīk
+Noņemts no dziesmām, kas patīk
+Pievienots: {}
+Neatrodu šo mākslinieku
+Gatavoju radio…
+Neatrodu līdzīgas dziesmas
+Taimeris ieslēgts
+Taimeris izslēgts
+Skaņa atjaunināta
+Neizdodas mainīt Spotifast iestatījumus
+Tavi mākslinieki
+Jaunumi
+Žanri un noskaņas
+Populāri
+Nesen klausītie
+No taviem māksliniekiem
+Saglabātie albumi
+Istabā secību nosaka tās veidotājs
+Pēc kārtas no nākamā palaistā saraksta
+Viedā jaukšana: meklēju jaunas dziesmas, līdzīgas tavējām…
+Neizdodas nolasīt sarakstu: izmantoju parasto jaukšanu
+Vispirms palaid sarakstu
+Spotify nepieņēma izlasi: izmantoju parasto jaukšanu
+Viedā jaukšana: starp tavējām pievienoju jaunas dziesmas
+Jaukšana: neatradu jaunas dziesmas, ko pievienot
+DJ sācies: vari to vadīt arī šeit
+Apstiprini piekļuvi pārlūkā…
+Ieraksti istabas kodu
+{} ir istabā
+{} izgāja no istabas
+Istaba ir aizvērta
+Istabā mūziku vada tās veidotājs
+tavi šī brīža favorīti
+ieskats pagātnē
+tavas mūžīgās klasikas
+kaut kas, ko biji saglabājis
+ko pēdējā laikā klausies
+DJ nepietiek klausījumu: saglabā dažas dziesmas iecienītajās
+Singls
+Izlase
+Itāļu reps
+Latīņu
+2000. gadi
+Treniņš
+Chill
+Spēles
+Mašīnā
+Ballīte
+Mācības
+Lai rīkotu Jam, pieslēdz datoru mājas Wi-Fi
+Neizdodas atvērt Jam
+Client ID sastāv no 32 burtiem un cipariem: nokopē to vēlreiz no dashboard.
+Ports 8990 ir aizņemts: aizver veco Nexsfly un mēģini vēlreiz.
+Pieteikšanās atcelta, mēģini vēlreiz.
+Spotify nepieņēma pieteikšanos: pārbaudi Client ID un Redirect URI.
+Gatavs! Vari aizvērt šo cilni un atgriezties Nexsfly.
+Pieteikšanās neizdevās: atgriezies Nexsfly un mēģini vēlreiz.
+Laiks beidzies: vēlreiz nospied Savienot.
+Plakans
+Vairāk basu
+Vairāk balss
+Vairāk augšu
+Elektroniska
+Pilnīgs
+Viegls
+Šaurs
+Masīvs
+Elegants
+Kods
+Maigs
+Klasisks
+Tīrs
+Melns
+Komikss
+Rokraksts
+Slīpraksts
+Pildspalva
+Grāmata
+Avīze
+Ziemeļblāzma
+Lava
+Zīds
+Tunelis
+Hipertelpa
+Neona režģis
+Viļņi
+Galaktika
+Kaleidoskops
+Miglājs
+Tinte
+Sešstūri
+Bloki
+Pilieni
+Lietus
+Sniegs
+Jāņtārpiņi
+Ogles
+Krītošas zvaigznes
+Burbuļi
+Konfeti
+Migla
+Ziedlapiņas
+Gaismas stari
+Stabiņi
+Nakts jūra
+Mākoņu jūra
+Kalni un migla
+Kamīns
+Jūras dzīle
+Tuksneša kāpas
+Mežs
+Rāms ezers
+Negaiss
+Pļava vējā
+Krasts no augšas
+Ledus
+Magma
+Zvaigžņota nakts
+Planēta un gredzeni
+Melnais caurums
+Aptumsums
+Orbītas
+Zvaigžņu kopa
+Gāzu milzis
+Telpas izliekums
+Komēta
+Rītausma orbītā
+Tīkla gradients
+Zīda lentes
+Šķidrais stikls
+Sakusušas sfēras
+Satīns
+Eļļa uz ūdens
+Gaismas pavedieni
+Kāpas
+Vainadziņš
+Prizmas gaisma
+Izometriski kubi
+Trīsstūru tunelis
+Stikla mozaīka
+Augstumlīknes
+Punktu vilnis
+Neona gaitenis
+Synth saulriets
+Osciloskops
+Pikseļu pilsēta
+Kineskops
+LED izkārtne
+Arkāžu kosmoss
+Skatuves prožektori
+3D skaņas vilnis
+EQ gredzens
+Stabiņu jūra
+Vinila rievas
+Maigi lāzeri
+Spoguļbumba
+Skaļrunis
+Koncerta pūlis
+Gaismas lente
+Filmas graudi
+Silti atspīdumi
+Objektīva atspīdumi
+Putekļi gaismā
+Pilieni uz stikla
+Rudens lapas
+Spalvas
+Dzirksteles
+Augšup kūpoši dūmi
+Lidojošas notis
+Maigas sirdis
+Zvaigžņu putekļi
+VHS lente
+Viļņi malās
+Koncerts
+Neona pilsēta
+Vētra
+Ziema
+Ķiršu ziedi
+meklēt
+Daba
+Abstrakts
+Ģeometrisks
+Retro
+Mūzika
+Efekti
+Lejupielādēt Spotifast
+Spotifast ir gatavs
+Der arī Spotify lietotne, bet vadība ir lēnāka.
+Tālāk
+Atpakaļ
+Palaist kopā ar datoru
+Taustiņi
+Ierīces
+Pozīcija
+Pa kreisi
+Pa labi
+Redzamās rindas
+Atiestatīt
+Atiestatīt: {}
+Tikai šī sadaļa kļūs kā sākumā.
+Viss kļūs kā sākumā. Foto, video un saglabātie stili paliks.
+Pēc tam būs jāpiesakās vēlreiz.
+Nākamā dziesma
+Iepriekšējā dziesma
+10 sekundes uz priekšu
+10 sekundes atpakaļ
+Skaļāk
+Klusāk
+Izslēgt skaņu
+Skaļums ar grozāmpogu
+Sākums
+Nospied…
+Noklikšķini uz lauciņa un nospied taustiņu. Esc atceļ.
+Pievieno kontrolieri vai MIDI tastatūru: tā šeit parādīsies pati.
+Arī tad, kad lietoju citu programmu
+Fonā vajadzīgas kombinācijas ar Ctrl vai Alt, F vai multivides taustiņi.
+Iepriekš bija: {}
+Tie tiek pievienoti virs izvēlētā fona.
+Animācijas un efekti arī sākumā
+Īstie laiki, vārdu pa vārdam
+Aptuveni laiki: ir tikai rindas
+Stikla fons
+Dziesma
+Vadība
+Windows audio izvade
+Kā tas darbojas
+Ritini, lai pārlapotu vākus, klikšķini, lai atvērtu.
+Tavi izpildītāji, jaunumi un žanri.
+Raksti augšā. Labais klikšķis uz dziesmas parāda iespējas.
+Mājiņa augšā atver un aizver šo ekrānu.
+Nospied Izveidot istabu: citi redzēs tavu Spotify vārdu.
+Nosūti kodu draugiem: viņi to ielīmē šeit un pievienojas.
+Jūs dzirdat to pašu dziesmu tajā pašā brīdī, katrs no sava Spotify.
+Visi var mainīt dziesmas, papildināt rindu un atskaņot savus sarakstus. Istabas izveidotājs Iestatījumos izlemj, kas ir atļauts.
+Ja izveidotājs iziet, istaba tiek slēgta.
+Aizvērt visu
+Mūzika apstājas, un Nexsfly un Spotifast tiek aizvērti.
+Spotify lūdz pagaidīt vēl {}. Mēģināšu pats vēlreiz.
+Spotify lūdz pagaidīt vēl {}. Tikmēr vari nospiest Atskaņot.
+Spotify atskaņošanas saraksts
+Pauze
+Pārdēvēt
+Sāksies ar nākamo dziesmu
+Statistika
+Nedēļa
+Mēnesis
+Gads
+Kopā
+Šī nedēļa
+Pagājušā nedēļa
+Šis gads
+Visu laiku
+Noklausītās minūtes
+Izceltais
+Tavas dziesmas
+Rādīt vairāk
+Latīņu burti
+Zem vārdiem
+Noņemt no rindas
+Versija
+Šī saraksta stils
+Nav
+Meklēt atjauninājumus
+Atjaunināt uz {}
+{} dienas pēc kārtas
+Ielādēt failu
+dziesmas
+izpildītāji
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+pēdējās 4 nedēļas
+pēdējais gads
+Žanrs, ko klausies visvairāk
+Opcijas
+Gatavi izkārtojumi
+Animation
+One word at a time
+One phrase at a time
+Pick the color
+For songs in other alphabets. Not available for Arabic, Hebrew, Thai and Japanese kanji.
+Mine
+Welcome to Nexsfly
+Create your Spotify app
+Install Spotifast
+Connect Nexsfly
+Controls
+Your data
+Your Spotify, the way you like it
+Control the music, follow the lyrics and change every part of the screen.
+You need Spotify Premium
+Spotify lets other apps control music only for people with Premium.
+An independent project
+Nexsfly is free and is not affiliated with or endorsed by Spotify.
+You connect only once
+Create your Spotify app, install Spotifast and paste a code.
+Sign in with your account and press Create app.
+Open the dashboard
+Write any name and description.
+In Redirect URI add both of these addresses:
+Tick Web API, accept the terms and press Save.
+Copy the Client ID. You don't need the Client secret: don't give it to anyone.
+The music plays from here
+Spotifast is a separate program, free and open (MIT license). It isn't made by Spotify either.
+Download it and install it.
+Paste the same Client ID and press Sign in with Spotify.
+In the devices menu, at the bottom, press Set up playback here.
+Waiting for Spotifast…
+Paste the Client ID
+It's 32 letters and numbers: you find it on the dashboard, in your app.
+Connected to Spotify
+Not connected yet
+You typed {} of 32 characters.
+Right-click a song
+Queue, playlists, radio and all the other options.
+Backgrounds, text, colors and keys. Reopen this guide from More.
+They stay on your PC
+Settings, listening history and your Spotify login, which is saved encrypted.
+They leave only to make it work
+Spotify gets the commands. LRCLIB gets title, artist, album and length to find the lyrics.
+Rooms and Jam
+They start only if you open them. Room messages are encrypted.
+No ads
+No Nexsfly account and no data collected by us.
+Start
+Reopen the guide
+The room's creator isn't responding: waiting for them to come back
+Istabas izveidotājs to neatļauj
+Istabas izveidotājs tevi izņēma
+Istaba ir pilna (ne vairāk kā 8 cilvēki)
+Mūziku izvēlējās {}
+Citi tevi redz kā {}
+Cilvēki
+Iestatījumi
+{} (tu)
+Izveidoja istabu
+Var tikai klausīties
+Var vadīt
+Izmest
+Nosūti kodu draugiem: tiklīdz viņi pievienosies, redzēsi viņus šeit.
+Ko var darīt citi
+Ko tu vari darīt šajā istabā
+Atskaņot savus sarakstus
+Pievienot dziesmas rindai
+Atskaņot dziesmas no rindas
+Mainīt dziesmu
+Pārtīt dziesmu
+Pauzēt un turpināt
+Kā vēlies redzēt vārdus?
+Pa vienam vārdam, milzīgi
+Visas rindas, kas ritinās

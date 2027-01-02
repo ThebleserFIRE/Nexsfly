@@ -1,0 +1,12 @@
+target/
+*.bin
+stile.json
+accesso.bin
+# the installer goes in Releases, not in the code
+*.exe
+*.zip
+# personal data
+instance.key
+ascolti/
+.env*
+.claude/

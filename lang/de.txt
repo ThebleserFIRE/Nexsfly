@@ -1,0 +1,720 @@
+Playlists
+Suchen
+Songs, Alben, Playlists suchen
+Keine Wiedergabe
+Wähle eine Playlist
+Anpassen
+Entdecken
+Wort
+Songtext
+Vollbild
+Miniplayer (M)
+Der Reihe nach
+Zufall
+Smart Shuffle
+Wiederholen: aus
+Alle wiederholen
+Diesen Song wiederholen
+Alles
+Nur Songtext
+Nur Wort
+Cover
+Vinyl
+Story
+Ring
+Nur Hintergrund
+Im Vollbild
+So ist die Playlist gemacht
+Nur die Songs der Playlist, gemischt
+Smart
+Mischt und fügt ähnliche neue Songs hinzu
+Läuft in der Spotify-App. Play, Weiter, Lautstärke und Songtext gehen von hier.
+Spotify öffnen
+Zurück zu Spotifast
+Ich habe Spotify beim DJ geöffnet. Startet er nicht von selbst, drück dort auf Play: Sobald er läuft, siehst du ihn hier.
+Spotify neu öffnen
+Lass gut sein
+Der Spotify-DJ läuft nur in der eigenen App. Öffne sie: Der DJ startet dort und du steuerst ihn von hier.
+Spotify öffnen und DJ starten
+Oder der DJ von Nexsfly
+Set wird vorbereitet…
+Hier starten, ohne Spotify zu öffnen
+Jetzt: {}
+Was anderes
+Neu mischen
+Ausschalten
+Redet zwischen den Blöcken
+Hier bei mir
+Aus der Ferne
+Freunde im selben Wi-Fi scannen einen Code und fügen Songs zur Warteschlange hinzu. Die Musik kommt aus deinem PC, sie brauchen kein Spotify.
+Jam starten
+Scannt den Code mit dem Handy, im selben Wi-Fi.
+Link kopieren
+Jam beenden
+Hört zusammen, jeder am eigenen PC. Alle brauchen Premium und Nexsfly.
+Dein Name
+Gast
+Raum erstellen
+Oder mit Code beitreten
+Beitreten
+Verbunden
+Verbinde…
+Verbindung verloren, neuer Versuch…
+der Raum folgt deiner Musik
+der Musik des Raums folgen
+Code kopieren
+Code kopiert: Schick ihn deinen Freunden
+Im Raum
+Raum schließen
+Raum verlassen
+Nichts
+Kleiner (Mausrad)
+Größer (Mausrad)
+Was anzeigen
+Beenden (Esc)
+Themes
+Hintergrund
+Schrift
+Bildschirm
+Sound
+Mehr
+Überrasch mich
+Fertige
+Deine
+Löschen
+Aktuellen Stil speichern
+Meins {}
+Farben
+Farben vom Cover übernehmen
+Deine Farbe
+Glas
+Transparenz
+Unschärfe
+Bild
+Künstlerfoto
+Eigenes Foto oder Video
+Bearbeiten
+Nutzen
+Entfernen
+Foto, GIF oder Video laden
+Abdunkeln
+Animationen
+Tempo
+Menge
+Alle
+Favoriten
+Tipp auf den Stern einer Animation, um sie hier zu finden.
+Leistung
+Maximal flüssig
+Drosseln, wenn ich andere Programme nutze
+Anhalten, wenn die Musik pausiert
+Leicht
+Mittel
+Scharf
+Stil
+Wie Spotify
+Volle Songfarbe als Hintergrund und große Zeilen, wie in der Spotify-App.
+Größe
+Schriftart
+Eigene Schriftart nutzen (.ttf, .otf)
+Meine: {}
+Schriftarten
+Aussehen
+Weiß
+Vom Cover
+Leuchten
+Alles groß
+Blasse Zeilen
+Zentriert
+Ganze Zeile
+Wort für Wort
+Ferne Zeilen ausblenden
+Chöre und Geräusche in Klammern auslassen
+Einblendung
+Aufsteigen
+Einblenden
+Hüpfen
+Buchstaben
+Welle
+Fallen
+Tippen
+Keine
+Timing
+Synchronisiert sich selbst. Liegt ein Song daneben, korrigier es hier.
+Früher
+Später
+Zurücksetzen
+Bildschirm bearbeiten
+Verschiebe, vergrößere oder verstecke jedes Teil. Ctrl Z macht rückgängig.
+Wiedergabeleiste
+Steuerung mittig
+Steuerung links
+Zufall und Wiederholen
+Spalten
+Warteschlange
+Seiten tauschen
+Schräg
+Gerade
+Ohne Hintergrund
+Neigung
+Die Breite änderst du unter Bildschirm bearbeiten. Strg und Mausrad vergrößern die Zeilen.
+Playlist-Regal
+Ecke
+Verhalten
+Alles ausblenden, wenn die Maus ruht
+Bewegung reduzieren
+Miniplayer öffnen
+Form
+Leiste
+Pille
+Karte
+Quadrat
+Nur Platte
+Klein
+Mittel
+Groß
+Dunkel
+Transparent
+Eigene Farbe
+Rundung
+Künstler
+Fortschritt
+Animierte Balken
+Wiedergabe auf
+Liste aktualisieren
+In deinem Konto
+Lautstärke
+Nicht wiederholen
+Song wiederholen
+Öffne Spotifast mindestens einmal, um Qualität und Equalizer zu ändern.
+Qualität
+Niedrig
+Normal
+Sehr hoch
+Gleiche Lautstärke für alle Songs
+Lückenlose Wiedergabe
+Am Ende ähnliche Songs abspielen
+Mono-Audio
+Balance
+Equalizer
+An
+Vorverstärker
+Spotifast startet neu…
+Anwenden
+Die Musik stoppt kurz: Spotifast startet von selbst neu.
+Sprache
+Wie Windows
+Leertaste
+Play und Pause
+Miniplayer
+Vollbild
+Bildschirm bearbeiten
+alles ausblenden
+Zufallsstil
+Allgemein
+Vorschau mit erfundenen Songs
+Spotifast verbunden: direkte Steuerung vom PC
+Spotifast antwortet nicht: nutze Spotify-Server, langsamer
+Zurück zum Startstil
+Spotify verbinden
+Von Spotify abmelden
+Fotos, GIFs und Videos
+Diese Datei geht nicht: nutze JPG, PNG, GIF oder MP4
+Original
+Kino
+Nacht
+Schwarzweiß
+Lebhaft
+Verblasst
+Traum
+Songfarben
+Ziehen zum Verschieben, Mausrad zum Zoomen
+Fertig
+Abbrechen
+Helligkeit
+Kontrast
+Farbe
+Songton
+Weichzeichnen
+Dunkle Ränder
+Spiegeln
+Neu beginnen
+Hintergrund gespeichert
+Spotify antwortet gerade nicht
+Erneut versuchen
+Zu Playlist hinzufügen
+In Lieblingssongs speichern
+Als Nächstes abspielen
+Zur Warteschlange
+Sleeptimer aktiv
+Sleeptimer
+Aus Lieblingssongs entfernen
+Zum Songradio
+Zum Künstler
+Zum Album
+Details kopieren
+In Spotify öffnen
+Link kopiert
+5 Minuten
+15 Minuten
+30 Minuten
+45 Minuten
+1 Stunde
+2 Stunden
+Ende des Songs
+Timer ausschalten
+Songtitel
+Künstler und Titel
+Kopiert
+Playlist suchen oder erstellen
+"{}" erstellen
+Form und Größe
+Wieder groß
+Datei lässt sich nicht öffnen: versuch JPG, PNG, GIF oder MP4
+Öffne Spotifast: Die Musik kommt von dort
+Verbinden
+Vorschau ansehen
+Mitte
+Suche
+Ansichtswahl
+{}: ausgeblendet
+Rückgängig (Ctrl Z)
+Wiederholen (Ctrl Y)
+Layout zurücksetzen
+Sichtbar
+Zeilengröße
+Breite
+Ecken
+Anordnung
+Minuten
+Dieses zurücksetzen
+Ziehen zum Verschieben, Klick für Optionen
+Zuletzt gesucht
+Songs
+Alben
+{} · {} Songs
+Abspielen
+Alben und Singles
+Alben und Playlists
+Lädt…
+{} in der Bibliothek
+In Warteschlange
+Als Nächstes: {}
+Sonst nichts in der Warteschlange
+Breiter
+Schmaler
+Größer (Ctrl und Mausrad)
+Kleiner
+Playlists laden…
+Sitzung abgelaufen: Verbinde Spotify erneut.
+Spotifast nicht bei den Geräten: öffne es und versuch's nochmal
+Spotify erlaubt das gerade nicht
+Spotify bittet um einen Moment Geduld
+Keine Verbindung zu Spotify
+Befehl fehlgeschlagen, nochmal versuchen
+Im Raum bestimmt der Ersteller die Warteschlange
+Suche Songtext…
+Der Songtext-Dienst antwortet nicht
+Kein synchronisierter Songtext für diesen Song
+Im Raum gewünscht: {}
+Im Raum kannst du einzelne Songs hinzufügen
+Du hast noch keine gespeicherten Songs
+{} hat {} hinzugefügt
+Zur Warteschlange hinzugefügt: {}
+Lieblingssongs
+Deine Favoriten
+Playlists können nicht geladen werden
+Die Vorschau hat nur Fake-Songs: versuch "neve"
+Keine Ergebnisse
+Spotify zeigt die Songs dieser Playlist nicht, aber du kannst auf Abspielen drücken.
+Laden fehlgeschlagen, nochmal versuchen
+Bestätige die neue Berechtigung im Browser, dann erneut versuchen
+Kommt als Nächstes
+In der Warteschlange, nach {} weiteren Songs
+In Lieblingssongs gespeichert
+Aus Lieblingssongs entfernt
+Zu {} hinzugefügt
+Künstler nicht gefunden
+Radio startet…
+Keine ähnlichen Songs gefunden
+Timer aktiv
+Timer aus
+Sound aktualisiert
+Spotifast-Einstellungen lassen sich nicht ändern
+Deine Künstler
+Neuerscheinungen
+Genres und Stimmungen
+Angesagt
+Zuletzt gehört
+Von deinen Künstlern
+Gespeicherte Alben
+Im Raum bestimmt der Ersteller die Reihenfolge
+Der Reihe nach ab der nächsten Playlist
+Smart Shuffle: suche neue Songs wie deine…
+Playlist nicht lesbar: normaler Zufall
+Starte zuerst eine Playlist
+Spotify hat das Set abgelehnt: normaler Zufall
+Smart Shuffle: neue Songs zwischen deine gemischt
+Zufall: keine neuen Songs gefunden
+DJ gestartet: du steuerst ihn auch von hier
+Bestätige die Anmeldung im Browser…
+Raumcode eingeben
+{} ist im Raum
+{} hat den Raum verlassen
+Der Raum wurde geschlossen
+Im Raum steuert der Ersteller die Musik
+deine aktuellen Favoriten
+eine Reise in die Vergangenheit
+deine ewigen Klassiker
+etwas, das du gespeichert hattest
+was bei dir gerade läuft
+Nicht genug gehört für den DJ: speichere ein paar Lieblingssongs
+Single
+Compilation
+Italienischer Rap
+Latin
+2000er
+Workout
+Chill
+Gaming
+Im Auto
+Party
+Lernen
+Verbinde den PC mit dem Heim-Wi-Fi für eine Jam
+Jam lässt sich nicht starten
+Die Client ID hat 32 Buchstaben und Zahlen: kopier sie nochmal aus dem Dashboard.
+Port 8990 ist belegt: schließ das alte Nexsfly und versuch's nochmal.
+Anmeldung abgebrochen, versuch's nochmal.
+Spotify hat die Anmeldung abgelehnt: prüf Client ID und Redirect URI.
+Fertig! Du kannst diesen Tab schließen und zu Nexsfly zurückgehen.
+Anmeldung fehlgeschlagen: geh zu Nexsfly zurück und versuch's nochmal.
+Zeit abgelaufen: drück nochmal auf Verbinden.
+Neutral
+Mehr Bass
+Mehr Stimme
+Mehr Höhen
+Elektronisch
+Voll
+Fein
+Schmal
+Wuchtig
+Elegant
+Code
+Weich
+Klassisch
+Klar
+Schwarz
+Comic
+Handschrift
+Schreibschrift
+Stift
+Buch
+Zeitung
+Aurora
+Lava
+Seide
+Tunnel
+Hyperraum
+Neonraster
+Wellen
+Galaxie
+Kaleidoskop
+Nebel im All
+Tinte
+Sechsecke
+Blöcke
+Tropfen
+Regen
+Schnee
+Glühwürmchen
+Glut
+Sternschnuppen
+Blasen
+Konfetti
+Nebel
+Blütenblätter
+Lichtstrahlen
+Balken
+Nachtmeer
+Wolkenmeer
+Berge im Nebel
+Kamin
+Meeresgrund
+Wüstendünen
+Wald
+Stiller See
+Gewitter
+Wiese im Wind
+Küste von oben
+Eis
+Magma
+Sternennacht
+Planet mit Ringen
+Schwarzes Loch
+Finsternis
+Umlaufbahnen
+Sternhaufen
+Gasriese
+Warp
+Komet
+Orbitaler Sonnenaufgang
+Mesh-Verlauf
+Seidenbänder
+Flüssiges Glas
+Verschmolzene Kugeln
+Satin
+Öl auf Wasser
+Lichtfäden
+Dünen
+Blütenkrone
+Prismenlicht
+Isometrische Würfel
+Dreieckstunnel
+Glasmosaik
+Höhenlinien
+Punktwelle
+Neonkorridor
+Synth-Sonnenuntergang
+Oszilloskop
+Pixelstadt
+Röhrenbildschirm
+LED-Schild
+Arcade-Weltraum
+Bühnenlichter
+3D-Schallwelle
+EQ-Ring
+Balkenmeer
+Vinylrillen
+Sanfte Laser
+Discokugel
+Lautsprecher
+Live-Publikum
+Lichtband
+Filmkorn
+Warmes Leuchten
+Linsenreflexe
+Staub im Licht
+Tropfen am Glas
+Herbstlaub
+Federn
+Funken
+Aufsteigender Rauch
+Fliegende Noten
+Sanfte Herzen
+Sternenstaub
+VHS-Band
+Randwellen
+Konzert
+Neonstadt
+Sturm
+Winter
+Kirschblüten
+suchen
+Natur
+Abstrakt
+Geometrisch
+Retro
+Musik
+Effekte
+Spotifast laden
+Spotifast ist bereit
+Die Spotify-App geht auch, reagiert aber langsamer.
+Weiter
+Zurück
+Mit dem PC starten
+Tasten
+Geräte
+Position
+Links
+Rechts
+Sichtbare Zeilen
+Zurücksetzen
+{} zurücksetzen
+Nur dieser Bereich wird wie am Anfang.
+Alles wird wie am Anfang. Fotos, Videos und gespeicherte Stile bleiben.
+Danach musst du dich neu anmelden.
+Nächster Song
+Vorheriger Song
+10 Sekunden vor
+10 Sekunden zurück
+Lauter
+Leiser
+Stumm
+Lautstärke mit Drehregler
+Start
+Drücken…
+Klick auf ein Feld und drück eine Taste. Esc bricht ab.
+Schließ einen Controller oder ein MIDI-Keyboard an: Es erscheint hier von selbst.
+Auch wenn ich ein anderes Programm nutze
+Im Hintergrund brauchst du Kombinationen mit Strg oder Alt, F-Tasten oder Medientasten.
+War vorher für: {}
+Sie liegen über dem gewählten Hintergrund.
+Animationen und Effekte auch auf der Startseite
+Echte Zeiten, Wort für Wort
+Geschätzte Zeiten: Es gibt nur die Zeilen
+Glashintergrund
+Song
+Steuerung
+Windows-Audioausgabe
+So funktioniert's
+Scrollen dreht die Cover, Klick öffnet sie.
+Deine Künstler, Neuheiten und Genres.
+Schreib oben. Rechtsklick auf einen Song zeigt die Optionen.
+Das Haus oben öffnet und schließt diese Ansicht.
+Drück auf Raum erstellen: Andere sehen deinen Spotify-Namen.
+Schick den Code deinen Freunden: Sie fügen ihn hier ein und treten bei.
+Ihr hört denselben Song im selben Moment, jeder aus seinem Spotify.
+Alle können Songs überspringen, die Warteschlange füllen und eigene Playlists abspielen. Was erlaubt ist, legt in den Einstellungen fest, wer den Raum erstellt hat.
+Geht der Ersteller, schließt der Raum.
+Alles beenden
+Die Musik stoppt, Nexsfly und Spotifast werden beendet.
+Spotify bittet, noch {} zu warten. Ich versuche es von selbst erneut.
+Spotify bittet, noch {} zu warten. Solange kannst du auf Abspielen drücken.
+Spotify-Playlist
+Pause
+Umbenennen
+Gilt ab dem nächsten Song
+Statistik
+Woche
+Monat
+Jahr
+Gesamt
+Diese Woche
+Letzte Woche
+Dieses Jahr
+Insgesamt
+Gehörte Minuten
+Highlight
+Deine Songs
+Mehr anzeigen
+Lateinische Schrift
+Unter dem Text
+Aus der Warteschlange entfernen
+Version
+Stil dieser Playlist
+Keiner
+Nach Updates suchen
+Auf {} aktualisieren
+{} Tage in Folge
+Datei laden
+Songs
+Künstler
+Version {} ist da: aktualisiere sie unter Anpassen
+Du hast schon die neueste Version
+Prüfung nicht möglich: versuch es gleich noch mal
+Dieser Song lässt sich hier nicht starten
+Aus der Warteschlange entfernt: {}
+Seit {}
+Als Bild kopieren
+Füge deine ganze Vergangenheit hinzu
+Nexsfly zählt, seit du es nutzt. Fordere bei Spotify deinen ganzen Verlauf an (kommt in ein paar Tagen per E-Mail) und lade die ZIP-Datei hier.
+Bei Spotify anfordern
+Wiedergaben hinzugefügt: {}
+In dieser Datei ist kein Spotify-Verlauf
+gegenüber vorher
+{} Min.
+Deine Entdeckung: gleich {} Wiedergaben
+In Dauerschleife: {} Mal an einem Tag
+Echter Fan: {}% deiner Zeit
+Kein Tag ohne Musik
+Spotify-Rangliste
+Spotify sortiert Künstler und Songs; die Minuten zähle ich, seit du Nexsfly nutzt.
+Los geht's
+Hör ein paar Songs: Entdeckungen und Rekorde erscheinen hier.
+Noch nichts hier
+Bild kopiert und unter Bilder gespeichert: füge es überall ein
+Bild kopiert: füge es überall ein
+Wird beim Start gesetzt; danach kommt deiner zurück.
+Der aktuelle
+Fertig: Diese Playlist hat ihren Stil
+Stil hinzugefügt: {}
+Kein Nexsfly-Code in der Zwischenablage: kopiere ihn und versuch es erneut
+Akkubetrieb: Hintergrund und Effekte leichter
+Lädt… {}%
+Download fehlgeschlagen: versuch es gleich noch mal
+Schließt sich, aktualisiert sich und startet neu.
+Code zum Verschicken kopieren
+Stil-Code kopiert: füge ihn in eine Nachricht ein
+Code eines Freundes einfügen
+Im Akkubetrieb sparen
+Wähle, wie die App bei dieser Playlist aussieht
+letzte 4 Wochen
+letztes Jahr
+Dein meistgehörtes Genre
+Optionen
+Fertige Layouts
+Animation
+Ein Wort nach dem anderen
+Eine Zeile nach der anderen
+Farbe wählen
+Für Songs in anderen Schriften. Nicht verfügbar für Arabisch, Hebräisch, Thai und japanische Kanji.
+Eigenes
+Willkommen bei Nexsfly
+Erstelle deine Spotify-App
+Installiere Spotifast
+Verbinde Nexsfly
+Die Steuerung
+Deine Daten
+Dein Spotify, wie du es magst
+Steuere die Musik, folge dem Songtext und ändere jeden Teil der Oberfläche.
+Du brauchst Spotify Premium
+Spotify lässt andere Apps die Musik nur mit Premium steuern.
+Ein unabhängiges Projekt
+Nexsfly ist kostenlos und weder mit Spotify verbunden noch von Spotify geprüft.
+Nur einmal verbinden
+Du erstellst deine Spotify-App, installierst Spotifast und fügst einen Code ein.
+Melde dich an und klicke auf Create app.
+Dashboard öffnen
+Gib einen beliebigen Namen und eine Beschreibung ein.
+Füge bei Redirect URI diese beiden Adressen hinzu:
+Wähle Web API, akzeptiere die Bedingungen und klicke auf Save.
+Kopiere die Client ID. Das Client secret brauchst du nicht: Gib es niemandem.
+Die Musik kommt von hier
+Spotifast ist ein eigenes Programm, kostenlos und offen (MIT-Lizenz). Auch das ist nicht von Spotify.
+Lade es herunter und installiere es.
+Füge dieselbe Client ID ein und klicke auf Sign in with Spotify.
+Klicke unten im Gerätemenü auf Set up playback here.
+Warte auf Spotifast…
+Client ID einfügen
+Es sind 32 Buchstaben und Zahlen: Du findest sie im Dashboard, in deiner App.
+Mit Spotify verbunden
+Noch nicht verbunden
+Du hast {} von 32 Zeichen eingegeben.
+Rechtsklick auf einen Song
+Warteschlange, Playlists, Radio und alle anderen Optionen.
+Hintergründe, Schrift, Farben und Tasten. Diese Anleitung findest du unter Mehr.
+Bleibt auf deinem PC
+Einstellungen, Hörverlauf und dein Spotify-Zugang, verschlüsselt gespeichert.
+Geht nur raus, wenn nötig
+Spotify bekommt die Befehle. LRCLIB bekommt Titel, Künstler, Album und Länge, um den Songtext zu finden.
+Räume und Jam
+Sie starten nur, wenn du sie öffnest. Nachrichten in Räumen sind verschlüsselt.
+Keine Werbung
+Kein Nexsfly-Konto und keine Daten, die wir sammeln.
+Los geht's
+Anleitung wieder öffnen
+Der Ersteller des Raums antwortet nicht: Ich warte, bis er zurückkommt
+Wer den Raum erstellt hat, erlaubt das nicht
+Du wurdest aus dem Raum entfernt
+Der Raum ist voll (höchstens 8 Personen)
+{} hat die Musik ausgesucht
+Andere sehen dich als {}
+Personen
+Einstellungen
+{} (du)
+Hat den Raum erstellt
+Kann nur zuhören
+Kann steuern
+Rauswerfen
+Schick den Code an Freunde: Sobald sie beitreten, siehst du sie hier.
+Was andere dürfen
+Was du in diesem Raum darfst
+Eigene Playlists abspielen
+Songs zur Warteschlange hinzufügen
+Songs aus der Warteschlange abspielen
+Songs überspringen
+Im Song springen
+Pausieren und fortsetzen
+Wie willst du den Songtext sehen?
+Ein Wort nach dem anderen, riesig
+Alle Zeilen, mitlaufend

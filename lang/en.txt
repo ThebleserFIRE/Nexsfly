@@ -1,0 +1,720 @@
+Playlists
+Search
+Search songs, albums, playlists
+Nothing playing
+Pick a playlist
+Customize
+Explore
+Word
+Lyrics
+Full screen
+Mini player (M)
+In order
+Shuffle
+Smart Shuffle
+Repeat: off
+Repeat all
+Repeat this song
+All
+Lyrics only
+Word only
+Cover
+Vinyl
+Story
+Ring
+Background only
+Full screen
+How the playlist is made
+Just the playlist's songs, shuffled
+Smart
+Shuffles and adds similar new songs
+Playing in the Spotify app. Play, skip, volume and lyrics work from here.
+Open Spotify
+Back to Spotifast
+I opened Spotify on the DJ. If it doesn't start by itself, press play there: once it plays you'll see it here.
+Reopen Spotify
+Never mind
+Spotify's DJ only works in its own app. Open it: the DJ starts there and you control it from here.
+Open Spotify and start the DJ
+Or Nexsfly's DJ
+Building your set…
+Start here, without opening Spotify
+Now: {}
+Switch it up
+Redo
+Turn off
+Talks between sets
+Here with me
+Remotely
+Friends on your Wi-Fi scan a code and add songs to the queue. Music plays from your PC, they don't need Spotify.
+Start the Jam
+Scan the code with your phone, on the same Wi-Fi.
+Copy link
+End the Jam
+Listen together, each on your own PC. Everyone needs Premium and Nexsfly.
+Your name
+Guest
+Create a room
+Or join with a code
+Join
+Connected
+Connecting…
+Connection lost, retrying…
+the room follows what you play
+follow the room's music
+Copy code
+Code copied: send it to your friends
+In the room
+Close the room
+Leave the room
+Nothing
+Smaller (wheel)
+Bigger (wheel)
+What to show
+Exit (Esc)
+Themes
+Background
+Text
+Screen
+Sound
+More
+Surprise me
+Presets
+Yours
+Delete
+Save current style
+My {}
+Colors
+Take colors from the cover
+Color you chose
+Glass
+Transparency
+Blur
+Image
+Artist photo
+My photo or video
+Edit
+Use
+Remove
+Upload photo, GIF or video
+Darken
+Animations
+Speed
+Amount
+All
+Favorites
+Tap the star on an animation to find it here.
+Performance
+Max smoothness
+Slow down when I use another app
+Stop when music is paused
+Light
+Medium
+Sharp
+Style
+Like Spotify
+Solid background in the song's color and big lines, like in the Spotify app.
+Size
+Font
+Use my own font (.ttf, .otf)
+Mine: {}
+Fonts
+Look
+White
+From cover
+Glow
+All caps
+Dimmed lines
+Centered
+Whole line
+Word by word
+Fade far lines
+Skip backing vocals and sounds in brackets
+Entrance
+Rise
+Fade
+Bounce
+Letters
+Wave
+Fall
+Type
+None
+Timing
+Syncs by itself. If a song is off, fix it here.
+Earlier
+Later
+Reset
+Edit the screen
+Move, resize or hide every piece. Ctrl Z undoes.
+Playback bar
+Controls in the middle
+Controls on the left
+Shuffle and repeat
+Columns
+Queue
+Swap sides
+Slanted
+Straight
+No background
+Tilt
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Playlist shelf
+Corner
+Behavior
+Hide everything when the mouse is idle
+Reduce motion
+Open mini player
+Shape
+Bar
+Pill
+Card
+Square
+Disc only
+Small
+Medium
+Large
+Dark
+Transparent
+My color
+Roundness
+Artist
+Progress
+Animated bars
+Playing on
+Refresh list
+On your account
+Volume
+Don't repeat
+Repeat song
+Open Spotifast at least once to change quality and equalizer.
+Quality
+Low
+Normal
+Very high
+Same volume for all songs
+Gapless playback
+Autoplay similar songs at the end
+Mono audio
+Balance
+Equalizer
+On
+Preamp
+Restarting Spotifast…
+Apply
+Music stops for a few seconds: Spotifast restarts by itself.
+Language
+Same as Windows
+Space
+play and pause
+mini player
+full screen
+edit the screen
+hide everything
+random style
+General
+Preview with made-up songs
+Spotifast connected: direct control from PC
+Spotifast not responding: using Spotify's servers, slower
+Back to starting style
+Connect Spotify
+Log out of Spotify
+Photos, GIFs and videos
+This file won't work: use JPG, PNG, GIF or MP4
+Original
+Cinema
+Night
+Black and white
+Vivid
+Faded
+Dream
+Song colors
+Drag to move, wheel to zoom
+Done
+Cancel
+Brightness
+Contrast
+Color
+Song tint
+Blur
+Dark edges
+Mirror
+Start over
+Background saved
+Spotify isn't responding right now
+Try again
+Add to playlist
+Save to Liked Songs
+Play next
+Add to queue
+Sleep timer on
+Sleep timer
+Remove from Liked Songs
+Go to song radio
+Go to artist
+Go to album
+Copy details
+Open in Spotify
+Link copied
+5 minutes
+15 minutes
+30 minutes
+45 minutes
+1 hour
+2 hours
+End of track
+Turn off timer
+Song title
+Artist and title
+Copied
+Find or create a playlist
+Create "{}"
+Shape and size
+Back to big
+I can't open this file: try JPG, PNG, GIF or MP4
+Open Spotifast: music plays from there
+Connect
+See the preview
+Center
+Search
+View picker
+{}: hidden
+Undo (Ctrl Z)
+Redo (Ctrl Y)
+Reset layout
+Visible
+Line size
+Width
+Corners
+Layout
+Minutes
+Reset this one
+Drag to move, click for options
+Recent searches
+Songs
+Albums
+{} · {} songs
+Play
+Albums and singles
+Albums and playlists
+Loading…
+{} in your library
+In queue
+Next: {}
+Nothing else in queue
+Widen
+Narrow
+Bigger (Ctrl and wheel)
+Smaller
+Loading playlists…
+Session expired: connect Spotify again.
+Can't find Spotifast among devices: open it and retry
+Spotify doesn't allow this right now
+Spotify asks you to wait a moment
+No connection to Spotify
+Command failed, try again
+In the room, the creator picks the queue
+Looking for lyrics…
+The lyrics service isn't responding
+No synced lyrics for this song
+Asked the room: {}
+In the room you can add single songs
+You have no saved songs yet
+{} added {}
+Added to queue: {}
+Liked Songs
+Your favorites
+Can't read your playlists
+The preview only has fake songs: try "neve"
+No results
+Spotify doesn't show this playlist's songs, but you can press Play.
+Couldn't load, try again
+Confirm the new permission in the browser, then retry
+It's up next
+In queue, after {} more songs
+Saved to Liked Songs
+Removed from Liked Songs
+Added to {}
+Can't find this artist
+Starting radio…
+Can't find similar songs
+Timer on
+Timer off
+Sound updated
+Can't change Spotifast's settings
+Your artists
+New releases
+Genres and moods
+Trending
+Recently played
+From your artists
+Saved albums
+In the room, the creator sets the order
+In order from the next playlist you play
+Smart Shuffle: finding new songs like yours…
+Can't read the playlist: using regular shuffle
+Play a playlist first
+Spotify rejected the set: using regular shuffle
+Smart Shuffle: added new songs among yours
+Shuffle: found no new songs to add
+DJ started: you can control it here too
+Confirm sign-in in the browser…
+Enter the room code
+{} is in the room
+{} left the room
+The room was closed
+In the room, the creator runs the music
+your current favorites
+a blast from the past
+your all-time classics
+something you had saved
+what you've been playing lately
+Not enough listening for the DJ: like a few songs first
+Single
+Compilation
+Italian rap
+Latin
+2000s
+Workout
+Chill
+Gaming
+In the car
+Party
+Focus
+Connect the PC to home Wi-Fi to start a Jam
+Can't start the Jam
+The Client ID is 32 letters and numbers: copy it again from the dashboard.
+Port 8990 is busy: close the old Nexsfly and retry.
+Sign-in cancelled, try again.
+Spotify rejected the sign-in: check Client ID and Redirect URI.
+Done! You can close this tab and go back to Nexsfly.
+Sign-in failed: go back to Nexsfly and retry.
+Time's up: press Connect again.
+Flat
+Bass boost
+Vocal boost
+Treble boost
+Electronic
+Solid
+Light
+Narrow
+Heavy
+Elegant
+Code
+Soft
+Classic
+Clean
+Black
+Comic
+Handwritten
+Cursive
+Pen
+Book
+Newspaper
+Aurora
+Lava
+Silk
+Tunnel
+Hyperspace
+Neon grid
+Waves
+Galaxy
+Kaleidoscope
+Nebula
+Ink
+Hexagons
+Blocks
+Drops
+Rain
+Snow
+Fireflies
+Embers
+Shooting stars
+Bubbles
+Confetti
+Fog
+Petals
+Light rays
+Bars
+Night sea
+Sea of clouds
+Misty mountains
+Fireplace
+Seabed
+Desert dunes
+Forest
+Calm lake
+Thunderstorm
+Windy meadow
+Shore from above
+Ice
+Magma
+Starry night
+Ringed planet
+Black hole
+Eclipse
+Orbits
+Star cluster
+Gas giant
+Warp
+Comet
+Orbital sunrise
+Mesh gradient
+Silk ribbons
+Liquid glass
+Merging spheres
+Satin
+Oil on water
+Light threads
+Dunes
+Corolla
+Prism light
+Isometric cubes
+Triangle tunnel
+Glass mosaic
+Contour lines
+Dot wave
+Neon corridor
+Synth sunset
+Oscilloscope
+Pixel city
+CRT
+LED sign
+Arcade space
+Stage lights
+3D sound wave
+EQ ring
+Sea of bars
+Vinyl grooves
+Soft lasers
+Mirror ball
+Speaker
+Live crowd
+Light ribbon
+Film grain
+Warm glows
+Lens flares
+Dust in light
+Drops on glass
+Autumn leaves
+Feathers
+Sparks
+Rising smoke
+Flying notes
+Soft hearts
+Stardust
+VHS tape
+Edge waves
+Concert
+Neon city
+Storm
+Winter
+Cherry blossoms
+search
+Nature
+Abstract
+Geometric
+Retro
+Music
+Effects
+Download Spotifast
+Spotifast is ready
+The Spotify app works too, but controls are slower.
+Next
+Back
+Start with the PC
+Keys
+Devices
+Position
+Left
+Right
+Visible lines
+Reset
+Reset {}
+Only this section goes back to how it started.
+Everything goes back to how it started. Photos, videos and saved styles stay.
+You'll need to log in again.
+Next song
+Previous song
+Forward 10 seconds
+Back 10 seconds
+Volume up
+Volume down
+Mute
+Volume with a knob
+Home
+Press…
+Click a box and press a key. Esc cancels.
+Connect a controller or a MIDI keyboard: it shows up here by itself.
+Also while I use another program
+In the background you need combinations with Ctrl or Alt, F keys or media keys.
+It was used for: {}
+They go on top of the background you chose.
+Animations and effects on the home too
+Real timing, word by word
+Estimated timing: only the lines are known
+Glass background
+Song
+Controls
+Windows audio output
+How it works
+Scroll to move through the covers, click to open.
+Your artists, new releases and genres.
+Type at the top. Right-click a song for its options.
+The house at the top opens and closes this screen.
+Press Create a room: others will see your Spotify name.
+Send the code to your friends: they paste it here and press Join.
+You hear the same song at the same moment, each from your own Spotify.
+Everyone can skip songs, fill the queue and play their own playlists. The room's creator decides what's allowed, in Settings.
+If the person who created it leaves, the room closes.
+Quit everything
+The music stops, and Nexsfly and Spotifast both close.
+Spotify asks to wait another {}. I'll retry on my own.
+Spotify asks to wait another {}. Meanwhile you can press Play.
+Spotify playlist
+Pause
+Rename
+Starts with the next song
+Stats
+Week
+Month
+Year
+Total
+This week
+Last week
+This year
+All time
+Minutes listened
+Highlight
+Your songs
+Show more
+Latin letters
+Under the lyrics
+Remove from queue
+Version
+Style for this playlist
+None
+Check for updates
+Update to {}
+{} days in a row
+Load the file
+songs
+artists
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+last 4 weeks
+last year
+The genre you play most
+Options
+Ready layouts
+Animation
+One word at a time
+One phrase at a time
+Pick the color
+For songs in other alphabets. Not available for Arabic, Hebrew, Thai and Japanese kanji.
+Mine
+Welcome to Nexsfly
+Create your Spotify app
+Install Spotifast
+Connect Nexsfly
+Controls
+Your data
+Your Spotify, the way you like it
+Control the music, follow the lyrics and change every part of the screen.
+You need Spotify Premium
+Spotify lets other apps control music only for people with Premium.
+An independent project
+Nexsfly is free and is not affiliated with or endorsed by Spotify.
+You connect only once
+Create your Spotify app, install Spotifast and paste a code.
+Sign in with your account and press Create app.
+Open the dashboard
+Write any name and description.
+In Redirect URI add both of these addresses:
+Tick Web API, accept the terms and press Save.
+Copy the Client ID. You don't need the Client secret: don't give it to anyone.
+The music plays from here
+Spotifast is a separate program, free and open (MIT license). It isn't made by Spotify either.
+Download it and install it.
+Paste the same Client ID and press Sign in with Spotify.
+In the devices menu, at the bottom, press Set up playback here.
+Waiting for Spotifast…
+Paste the Client ID
+It's 32 letters and numbers: you find it on the dashboard, in your app.
+Connected to Spotify
+Not connected yet
+You typed {} of 32 characters.
+Right-click a song
+Queue, playlists, radio and all the other options.
+Backgrounds, text, colors and keys. Reopen this guide from More.
+They stay on your PC
+Settings, listening history and your Spotify login, which is saved encrypted.
+They leave only to make it work
+Spotify gets the commands. LRCLIB gets title, artist, album and length to find the lyrics.
+Rooms and Jam
+They start only if you open them. Room messages are encrypted.
+No ads
+No Nexsfly account and no data collected by us.
+Start
+Reopen the guide
+The room's creator isn't responding: waiting for them to come back
+The room's creator doesn't allow this
+The room's creator removed you
+The room is full (8 people max)
+{} picked the music
+Others see you as {}
+People
+Settings
+{} (you)
+Created the room
+Can only listen
+Can use the controls
+Kick
+Send the code to your friends: they show up here as soon as they join.
+What others can do
+What you can do in this room
+Play their own playlists
+Add songs to the queue
+Play songs from the queue
+Skip songs
+Seek within the song
+Pause and resume
+How do you want to see the lyrics?
+One word at a time, huge
+All the lines, scrolling

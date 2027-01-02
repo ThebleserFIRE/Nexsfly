@@ -1,0 +1,720 @@
+Playlists
+Cerca
+Cerca cançons, àlbums, playlists
+No sona res
+Tria una playlist
+Personalitza
+Explora
+Paraula
+Lletra
+Pantalla completa
+Minireproductor (M)
+En ordre
+Aleatori
+Aleatori intel·ligent
+Repetir: no
+Repeteix-ho tot
+Repeteix aquesta cançó
+Tot
+Només lletra
+Només paraula
+Portada
+Vinil
+Història
+Anell
+Només fons
+A pantalla completa
+Com està feta la playlist
+Només les cançons de la playlist, barrejades
+Intel·ligent
+Barreja i afegeix cançons noves semblants
+Sona a l'app de Spotify. Play, següent, volum i lletra funcionen des d'aquí.
+Obre Spotify
+Torna a Spotifast
+He obert Spotify al DJ. Si no arrenca sol, prem play allà: quan soni el veuràs aquí.
+Reobre Spotify
+Deixa-ho estar
+El DJ de Spotify només funciona a la seva app. Obre-la: el DJ arrenca allà i el controles des d'aquí.
+Obre Spotify i engega el DJ
+O el DJ de Nexsfly
+Preparant la sessió…
+Engega aquí, sense obrir Spotify
+Ara: {}
+Canvia d'aires
+Refés
+Apaga
+Parla entre blocs
+Aquí amb mi
+A distància
+Els amics al mateix Wi-Fi escanegen un codi i afegeixen cançons a la cua. La música surt del teu PC, no els cal Spotify.
+Obre la Jam
+Escanegeu el codi amb el mòbil, al mateix Wi-Fi.
+Copia l'enllaç
+Tanca la Jam
+Escolteu junts, cadascú des del seu PC. Tothom necessita Premium i Nexsfly.
+El teu nom
+Convidat
+Crea una sala
+O entra amb un codi
+Entra
+Connectat
+Connectant…
+Connexió perduda, reintentant…
+la sala segueix el que escoltes
+segueix la música de la sala
+Copia el codi
+Codi copiat: envia'l als amics
+A la sala
+Tanca la sala
+Surt de la sala
+Res
+Més petit (rodeta)
+Més gran (rodeta)
+Què mostrar
+Surt (Esc)
+Temes
+Fons
+Textos
+Pantalla
+So
+Més
+Sorprèn-me
+A punt
+Els teus
+Elimina
+Desa l'estil actual
+Meu {}
+Colors
+Agafa els colors de la portada
+Color triat per tu
+Vidre
+Transparència
+Desenfocament
+Imatge
+Foto de l'artista
+Foto o vídeo meu
+Edita
+Fes servir
+Treu
+Puja foto, GIF o vídeo
+Enfosqueix
+Animacions
+Velocitat
+Quantitat
+Totes
+Preferides
+Toca l'estrella d'una animació per trobar-la aquí.
+Rendiment
+Màxima fluïdesa
+Alenteix quan faig servir un altre programa
+Atura quan la música està en pausa
+Lleugera
+Mitjana
+Nítida
+Estil
+Com Spotify
+Fons llis amb el color de la cançó i línies grans, com a l'app de Spotify.
+Mida
+Tipus de lletra
+Fes servir el meu tipus de lletra (.ttf, .otf)
+Meu: {}
+Tipografies
+Aspecte
+Blanc
+De la portada
+Resplendor
+Tot en majúscules
+Línies apagades
+Al centre
+Línia sencera
+Paraula per paraula
+Difumina lluny
+Salta cors i sons entre parèntesis
+Entrada
+Puja
+Fosa
+Rebota
+Lletres
+Onada
+Cauen
+Escriu
+Cap
+Temps
+Se sincronitza sol. Si una cançó va desfasada, corregeix-la aquí.
+Abans
+Després
+Restableix
+Edita la pantalla
+Mou, eixampla o amaga cada peça. Ctrl Z desfà.
+Barra de reproducció
+Controls al centre
+Controls a l'esquerra
+Aleatori i repetició
+Columnes
+Cua
+Intercanvia els costats
+Inclinades
+Rectes
+Sense fons
+Inclinació
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Prestatge de playlists
+Cantonada
+Comportament
+Amaga-ho tot si no moc el ratolí
+Redueix el moviment
+Obre el minireproductor
+Forma
+Barra
+Píndola
+Targeta
+Quadrat
+Només disc
+Petit
+Mitjà
+Gran
+Fosc
+Transparent
+Color meu
+Arrodoniment
+Artista
+Progrés
+Barretes animades
+On sona
+Actualitza la llista
+Al teu compte
+Volum
+No repeteixis
+Repeteix la cançó
+Obre Spotifast almenys un cop per canviar qualitat i equalitzador.
+Qualitat
+Baixa
+Normal
+Molt alta
+El mateix volum a totes les cançons
+Cançons sense pauses
+Continua amb cançons semblants al final
+Àudio mono
+Balanç
+Equalitzador
+Activat
+Guany
+Reiniciant Spotifast…
+Aplica
+La música s'atura uns segons: Spotifast es reinicia sol.
+Idioma
+Com Windows
+Espai
+play i pausa
+minireproductor
+pantalla completa
+edita la pantalla
+amaga-ho tot
+estil a l'atzar
+General
+Vista prèvia amb cançons inventades
+Spotifast connectat: control directe des del PC
+Spotifast no respon: faig servir els servidors de Spotify, més lents
+Torna a l'estil inicial
+Connecta Spotify
+Tanca la sessió de Spotify
+Fotos, GIF i vídeos
+Aquest fitxer no va bé: fes servir JPG, PNG, GIF o MP4
+Original
+Cinema
+Nit
+Blanc i negre
+Viu
+Esvaït
+Somni
+Colors de la cançó
+Arrossega per moure, rodeta per ampliar
+Fet
+Cancel·la
+Llum
+Contrast
+Color
+To de la cançó
+Desenfoca
+Vores fosques
+Emmiralla
+Torna a començar
+Fons desat
+Spotify ara no respon
+Torna-ho a provar
+Afegeix a una playlist
+Desa a Cançons que t'agraden
+Reprodueix a continuació
+Afegeix a la cua
+Temporitzador d'apagada actiu
+Temporitzador d'apagada
+Treu de Cançons que t'agraden
+Ves a la ràdio de la cançó
+Ves a l'artista
+Ves a l'àlbum
+Copia els detalls
+Obre a Spotify
+Enllaç copiat
+5 minuts
+15 minuts
+30 minuts
+45 minuts
+1 hora
+2 hores
+Al final de la cançó
+Apaga el temporitzador
+Títol de la cançó
+Artista i títol
+Copiat
+Cerca o crea una playlist
+Crea "{}"
+Forma i mida
+Torna a gran
+No puc obrir aquest fitxer: prova amb JPG, PNG, GIF o MP4
+Obre Spotifast: la música surt d'allà
+Connecta
+Mira la vista prèvia
+Centre
+Cercador
+Selector de vista
+{}: amagat
+Desfés (Ctrl Z)
+Refés (Ctrl Y)
+Restaura-ho tot
+Visible
+Mida de les línies
+Amplada
+Cantonades
+Disposició
+Minuts
+Restaura això
+Arrossega per moure, fes clic per a les opcions
+Cerques recents
+Cançons
+Àlbums
+{} · {} cançons
+Reprodueix
+Àlbums i senzills
+Àlbums i playlists
+Carregant…
+{} a la biblioteca
+A la cua
+Després: {}
+Res més a la cua
+Eixampla
+Estreny
+Més gran (Ctrl i rodeta)
+Més petit
+Carregant playlists…
+Sessió caducada: torna a connectar Spotify.
+No trobo Spotifast entre els dispositius: obre'l i torna-ho a provar
+Spotify ara no permet això
+Spotify demana que esperis un moment
+Sense connexió amb Spotify
+L'ordre ha fallat, torna-ho a provar
+A la sala la cua la tria qui l'ha creada
+Buscant la lletra…
+El servei de lletres no respon
+No hi ha lletra sincronitzada per a aquesta cançó
+Demanat a la sala: {}
+A la sala pots afegir cançons soltes
+Encara no tens cançons desades
+{} ha afegit {}
+Afegida a la cua: {}
+Cançons que t'agraden
+Les teves preferides
+No puc llegir les playlists
+La vista prèvia només té cançons falses: prova "neve"
+Cap resultat
+Spotify no mostra les cançons d'aquesta playlist, però pots prémer Reprodueix.
+No es pot carregar, torna-ho a provar
+Confirma el nou permís al navegador i torna-ho a provar
+És la següent
+A la cua, després de {} cançons més
+Desada a Cançons que t'agraden
+Treta de Cançons que t'agraden
+Afegida a {}
+No trobo aquest artista
+Preparant la ràdio…
+No trobo cançons semblants
+Temporitzador actiu
+Temporitzador apagat
+So actualitzat
+No puc canviar la configuració de Spotifast
+Els teus artistes
+Novetats
+Gèneres i moments
+Tendències
+Escoltat fa poc
+Dels teus artistes
+Àlbums desats
+A la sala l'ordre el decideix qui l'ha creada
+En ordre des de la pròxima playlist que posis
+Aleatori intel·ligent: busco cançons noves com les teves…
+No puc llegir la playlist: faig servir l'aleatori normal
+Posa primer una playlist
+Spotify ha rebutjat la sessió: faig servir l'aleatori normal
+Aleatori intel·ligent: he afegit cançons noves entre les teves
+Aleatori: no he trobat cançons noves per afegir
+DJ en marxa: també el controles des d'aquí
+Confirma l'accés al navegador…
+Escriu el codi de la sala
+{} és a la sala
+{} ha sortit de la sala
+La sala s'ha tancat
+A la sala la música la porta qui l'ha creada
+les teves preferides del moment
+un salt al passat
+els teus clàssics de sempre
+alguna cosa que havies desat
+el que més poses últimament
+No tinc prou escoltes per al DJ: desa algunes cançons que t'agradin
+Senzill
+Recopilatori
+Rap italià
+Llatina
+Anys 2000
+Entrenament
+Chill
+Gaming
+Al cotxe
+Festa
+Estudi
+Connecta el PC al Wi-Fi de casa per fer una Jam
+No puc obrir la Jam
+El Client ID té 32 lletres i números: torna'l a copiar del dashboard.
+El port 8990 està ocupat: tanca l'Nexsfly antiga i torna-ho a provar.
+Accés cancel·lat, torna-ho a provar.
+Spotify ha rebutjat l'accés: revisa el Client ID i el Redirect URI.
+Fet! Pots tancar aquesta pestanya i tornar a Nexsfly.
+L'accés ha fallat: torna a Nexsfly i torna-ho a provar.
+Temps esgotat: torna a prémer Connecta.
+Pla
+Més greus
+Més veu
+Més aguts
+Electrònica
+Ple
+Lleuger
+Estret
+Massís
+Elegant
+Codi
+Suau
+Clàssic
+Net
+Negre
+Còmic
+A mà
+Cursiva
+Bolígraf
+Llibre
+Diari
+Aurora
+Lava
+Seda
+Túnel
+Hiperespai
+Graella neó
+Onades
+Galàxia
+Calidoscopi
+Nebulosa
+Tinta
+Hexàgons
+Blocs
+Gotes
+Pluja
+Neu
+Cuques de llum
+Brases
+Estrelles fugaces
+Bombolles
+Confeti
+Boira
+Pètals
+Raigs de llum
+Barres
+Mar de nit
+Mar de núvols
+Muntanyes i boira
+Llar de foc
+Fons marí
+Dunes del desert
+Bosc
+Llac en calma
+Tempesta elèctrica
+Prat al vent
+Riba des de dalt
+Gel
+Magma
+Nit estrellada
+Planeta i anells
+Forat negre
+Eclipsi
+Òrbites
+Cúmul estel·lar
+Gegant gasós
+Curvatura
+Cometa
+Alba orbital
+Degradat mesh
+Cintes de seda
+Vidre líquid
+Esferes foses
+Setí
+Oli sobre aigua
+Fils de llum
+Dunes
+Corol·la
+Llum de prisma
+Cubs isomètrics
+Túnel de triangles
+Mosaic de vidre
+Corbes de nivell
+Onada de punts
+Passadís neó
+Posta de sol synth
+Oscil·loscopi
+Ciutat píxel
+Tub catòdic
+Rètol de LED
+Espai arcade
+Focus d'escenari
+Ona sonora 3D
+Anell EQ
+Mar de barres
+Solcs de vinil
+Làsers suaus
+Bola de miralls
+Altaveu
+Públic en directe
+Cinta de llum
+Gra de pel·lícula
+Resplendors càlides
+Reflexos de lent
+Pols a la llum
+Gotes al vidre
+Fulles de tardor
+Plomes
+Espurnes
+Fum que puja
+Notes al vol
+Cors suaus
+Pols d'estels
+Cinta VHS
+Onades a les vores
+Concert
+Ciutat neó
+Temporal
+Hivern
+Cirerers
+cerca
+Natura
+Abstracte
+Geomètric
+Retro
+Música
+Efectes
+Baixa Spotifast
+Spotifast està a punt
+També serveix l'app de Spotify, però els controls són més lents.
+Següent
+Enrere
+Inicia amb el PC
+Tecles
+Dispositius
+Posició
+Esquerra
+Dreta
+Línies visibles
+Restableix
+Restableix {}
+Només aquesta secció torna a com era al principi.
+Tot torna a com era al principi. Fotos, vídeos i estils desats es queden.
+Després hauràs de tornar a iniciar sessió.
+Cançó següent
+Cançó anterior
+Avança 10 segons
+Retrocedeix 10 segons
+Apuja el volum
+Abaixa el volum
+Silenci
+Volum amb una roda
+Inici
+Prem…
+Fes clic en una casella i prem una tecla. Esc cancel·la.
+Connecta un comandament o un teclat MIDI: apareix aquí tot sol.
+També quan faig servir un altre programa
+En segon pla calen combinacions amb Ctrl o Alt, tecles F o multimèdia.
+Abans era de: {}
+S'afegeixen damunt del fons triat.
+Animacions i efectes també a l'inici
+Temps reals, paraula per paraula
+Temps estimats: només hi ha les línies
+Fons de vidre
+Cançó
+Controls
+Sortida d'àudio de Windows
+Com funciona
+Roda per girar les portades, clic per obrir.
+Els teus artistes, les novetats i els gèneres.
+Escriu a dalt. Clic dret en una cançó per a les opcions.
+La casa de dalt obre i tanca aquesta pantalla.
+Prem Crea una sala: els altres veuran el teu nom de Spotify.
+Envia el codi als amics: l'enganxen aquí i entren.
+Sentiu la mateixa cançó al mateix moment, cadascú des del seu Spotify.
+Tothom pot canviar de cançó, omplir la cua i reproduir les seves llistes. Qui ha creat la sala decideix què es permet, a Configuració.
+Si surt qui l'ha creada, la sala es tanca.
+Tanca-ho tot
+La música s'atura i es tanquen Nexsfly i Spotifast.
+Spotify demana esperar {} més. Ho tornaré a provar sol.
+Spotify demana esperar {} més. Mentrestant pots prémer Reprodueix.
+Playlist de Spotify
+Pausa
+Canvia el nom
+Actiu a partir de la pròxima cançó
+Estadístiques
+Setmana
+Mes
+Any
+Total
+Aquesta setmana
+Setmana passada
+Aquest any
+Des de sempre
+Minuts escoltats
+Destacat
+Les teves cançons
+Mostra'n més
+Lletres llatines
+Sota la lletra
+Treu de la cua
+Versió
+Estil d'aquesta playlist
+Cap
+Cerca actualitzacions
+Actualitza a {}
+{} dies seguits
+Carrega el fitxer
+cançons
+artistes
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+últimes 4 setmanes
+últim any
+El gènere que més escoltes
+Opcions
+Disposicions a punt
+Animation
+One word at a time
+One phrase at a time
+Pick the color
+For songs in other alphabets. Not available for Arabic, Hebrew, Thai and Japanese kanji.
+Mine
+Welcome to Nexsfly
+Create your Spotify app
+Install Spotifast
+Connect Nexsfly
+Controls
+Your data
+Your Spotify, the way you like it
+Control the music, follow the lyrics and change every part of the screen.
+You need Spotify Premium
+Spotify lets other apps control music only for people with Premium.
+An independent project
+Nexsfly is free and is not affiliated with or endorsed by Spotify.
+You connect only once
+Create your Spotify app, install Spotifast and paste a code.
+Sign in with your account and press Create app.
+Open the dashboard
+Write any name and description.
+In Redirect URI add both of these addresses:
+Tick Web API, accept the terms and press Save.
+Copy the Client ID. You don't need the Client secret: don't give it to anyone.
+The music plays from here
+Spotifast is a separate program, free and open (MIT license). It isn't made by Spotify either.
+Download it and install it.
+Paste the same Client ID and press Sign in with Spotify.
+In the devices menu, at the bottom, press Set up playback here.
+Waiting for Spotifast…
+Paste the Client ID
+It's 32 letters and numbers: you find it on the dashboard, in your app.
+Connected to Spotify
+Not connected yet
+You typed {} of 32 characters.
+Right-click a song
+Queue, playlists, radio and all the other options.
+Backgrounds, text, colors and keys. Reopen this guide from More.
+They stay on your PC
+Settings, listening history and your Spotify login, which is saved encrypted.
+They leave only to make it work
+Spotify gets the commands. LRCLIB gets title, artist, album and length to find the lyrics.
+Rooms and Jam
+They start only if you open them. Room messages are encrypted.
+No ads
+No Nexsfly account and no data collected by us.
+Start
+Reopen the guide
+The room's creator isn't responding: waiting for them to come back
+Qui ha creat la sala no ho permet
+Qui ha creat la sala t'ha expulsat
+La sala és plena (màxim 8 persones)
+{} ha triat la música
+Els altres et veuen com a {}
+Persones
+Configuració
+{} (tu)
+Ha creat la sala
+Només pot escoltar
+Pot fer servir els controls
+Expulsa
+Envia el codi als amics: quan entrin els veuràs aquí.
+Què poden fer els altres
+Què pots fer en aquesta sala
+Reproduir les seves llistes
+Afegir cançons a la cua
+Reproduir cançons de la cua
+Canviar de cançó
+Moure's dins la cançó
+Pausar i reprendre
+Com vols veure la lletra?
+Una paraula cada cop, enorme
+Totes les línies, desplaçant-se

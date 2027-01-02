@@ -1,0 +1,720 @@
+Senarai main
+Cari
+Cari lagu, album, senarai main
+Tiada apa dimainkan
+Pilih senarai main
+Peribadikan
+Teroka
+Perkataan
+Lirik
+Skrin penuh
+Pemain mini (M)
+Ikut turutan
+Rombak
+Rombak pintar
+Ulang: mati
+Ulang semua
+Ulang lagu ini
+Semua
+Lirik sahaja
+Perkataan sahaja
+Kulit album
+Piring hitam
+Cerita
+Gelang
+Latar sahaja
+Skrin penuh
+Cara senarai main dimainkan
+Hanya lagu dalam senarai main, dirombak
+Pintar
+Rombak dan tambah lagu baharu yang serupa
+Sedang dimainkan dalam aplikasi Spotify. Main, seterusnya, kelantangan dan lirik boleh dari sini.
+Buka Spotify
+Balik ke Spotifast
+Saya dah buka Spotify pada DJ. Kalau tak mula sendiri, tekan main di sana: sebaik berbunyi, ia muncul di sini.
+Buka semula Spotify
+Biarkan
+DJ Spotify hanya berfungsi dalam aplikasinya. Buka: DJ mula di sana dan kamu kawal dari sini.
+Buka Spotify dan mulakan DJ
+Atau DJ Nexsfly
+Menyediakan senarai lagu…
+Mula di sini, tanpa buka Spotify
+Sekarang: {}
+Tukar angin
+Buat semula
+Matikan
+Bercakap antara blok
+Dekat dengan saya
+Jarak jauh
+Kawan pada Wi-Fi yang sama imbas kod dan tambah lagu ke baris gilir. Muzik keluar dari PC kamu, mereka tak perlu Spotify.
+Buka Jam
+Imbas kod dengan telefon pada Wi-Fi yang sama.
+Salin pautan
+Tutup Jam
+Dengar bersama, masing-masing di PC sendiri. Semua perlukan Premium dan Nexsfly.
+Nama kamu
+Tetamu
+Cipta bilik
+Atau sertai dengan kod
+Sertai
+Disambungkan
+Menyambung…
+Sambungan terputus, mencuba lagi…
+bilik ikut apa yang kamu dengar
+ikut muzik bilik
+Salin kod
+Kod disalin: hantar kepada kawan
+Dalam bilik
+Tutup bilik
+Keluar bilik
+Tiada
+Kecilkan (roda)
+Besarkan (roda)
+Apa dipaparkan
+Keluar (Esc)
+Tema
+Latar
+Teks
+Skrin
+Bunyi
+Lagi
+Kejutkan saya
+Sedia ada
+Milik kamu
+Padam
+Simpan gaya sekarang
+Saya punya {}
+Warna
+Ambil warna dari kulit album
+Warna pilihan kamu
+Kaca
+Ketelusan
+Kekaburan
+Imej
+Foto artis
+Foto atau video saya
+Edit
+Guna
+Buang
+Muat naik foto, GIF atau video
+Gelapkan
+Animasi
+Kelajuan
+Kuantiti
+Semua
+Kegemaran
+Tekan bintang pada animasi untuk jumpa semula di sini.
+Prestasi
+Paling lancar
+Perlahankan bila saya guna program lain
+Berhenti bila muzik dijeda
+Ringan
+Sederhana
+Tajam
+Gaya
+Macam Spotify
+Latar penuh warna lagu dan baris besar, seperti dalam aplikasi Spotify.
+Saiz
+Fon
+Guna fon saya (.ttf, .otf)
+Saya punya: {}
+Senarai fon
+Rupa
+Putih
+Dari kulit album
+Cahaya
+Huruf besar semua
+Baris tak aktif
+Di tengah
+Seluruh baris
+Perkataan demi perkataan
+Pudar di kejauhan
+Langkau vokal latar dan bunyi dalam kurungan
+Animasi masuk
+Naik
+Pudar masuk
+Lantun
+Huruf
+Gelombang
+Jatuh
+Taip
+Tiada
+Masa
+Disegerakkan sendiri. Kalau lagu tersasar, betulkan di sini.
+Awalkan
+Lewatkan
+Set semula
+Edit paparan skrin
+Alih, lebarkan atau sembunyikan setiap bahagian. Ctrl Z untuk buat asal.
+Bar main balik
+Kawalan di tengah
+Kawalan di kiri
+Rombak dan ulang
+Lajur
+Baris gilir
+Tukar sisi
+Serong
+Lurus
+Tanpa latar
+Kecondongan
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Rak senarai main
+Sudut
+Kelakuan
+Sembunyikan semua bila tetikus tak bergerak
+Kurangkan pergerakan
+Buka pemain mini
+Bentuk
+Bar
+Pil
+Kad
+Segi empat sama
+Cakera sahaja
+Kecil
+Sederhana
+Besar
+Gelap
+Lutsinar
+Warna saya
+Kebulatan
+Artis
+Kemajuan
+Bar beranimasi
+Dimainkan di
+Kemas kini senarai
+Pada akaun kamu
+Kelantangan
+Jangan ulang
+Ulang lagu
+Buka Spotifast sekurang-kurangnya sekali untuk ubah kualiti dan penyama.
+Kualiti
+Rendah
+Biasa
+Sangat tinggi
+Kelantangan sama untuk semua lagu
+Lagu bersambung tanpa jeda
+Sambung dengan lagu serupa di hujung
+Audio mono
+Imbangan
+Penyama
+Hidup
+Preamp
+Memulakan semula Spotifast…
+Guna
+Muzik berhenti beberapa saat: Spotifast mula semula sendiri.
+Bahasa
+Ikut Windows
+Ruang
+main dan jeda
+pemain mini
+skrin penuh
+edit paparan skrin
+sembunyikan semua
+gaya rawak
+Umum
+Pratonton dengan lagu rekaan
+Spotifast disambungkan: kawalan terus dari PC
+Spotifast tak bertindak balas: guna pelayan Spotify, lebih perlahan
+Balik ke gaya asal
+Sambung Spotify
+Log keluar Spotify
+Foto, GIF dan video
+Fail ini tak sesuai: guna JPG, PNG, GIF atau MP4
+Asal
+Sinema
+Malam
+Hitam putih
+Terang
+Lusuh
+Mimpi
+Warna lagu
+Seret untuk alih, roda untuk besarkan
+Selesai
+Batal
+Kecerahan
+Kontras
+Warna
+Ton warna lagu
+Kaburkan
+Tepi gelap
+Cerminkan
+Mula semula
+Latar disimpan
+Spotify tak bertindak balas sekarang
+Cuba lagi
+Tambah ke senarai main
+Simpan ke Lagu Disukai
+Main seterusnya
+Tambah ke baris gilir
+Pemasa tidur aktif
+Pemasa tidur
+Buang daripada Lagu Disukai
+Pergi ke radio lagu
+Pergi ke artis
+Pergi ke album
+Salin butiran
+Buka dalam Spotify
+Pautan disalin
+5 minit
+15 minit
+30 minit
+45 minit
+1 jam
+2 jam
+Di hujung lagu
+Matikan pemasa
+Tajuk lagu
+Artis dan tajuk
+Disalin
+Cari atau cipta senarai main
+Cipta "{}"
+Bentuk dan saiz
+Besarkan semula
+Fail ini tak boleh dibuka: cuba JPG, PNG, GIF atau MP4
+Buka Spotifast: muzik keluar dari situ
+Sambung
+Lihat pratonton
+Tengah
+Kotak carian
+Pilihan paparan
+{}: tersembunyi
+Buat asal (Ctrl Z)
+Buat semula (Ctrl Y)
+Kembalikan ke asal
+Kelihatan
+Saiz baris
+Lebar
+Bucu
+Susun atur
+Minit
+Kembalikan yang ini
+Seret untuk alih, klik untuk pilihan
+Carian terkini
+Lagu
+Album
+{} · {} lagu
+Main
+Album dan single
+Album dan senarai main
+Memuatkan…
+{} dalam pustaka
+Dalam baris gilir
+Seterusnya: {}
+Baris gilir dah habis
+Lebarkan
+Sempitkan
+Besarkan (Ctrl dan roda)
+Kecilkan
+Memuatkan senarai main…
+Akses tamat tempoh: sambung Spotify semula.
+Spotifast tiada dalam senarai peranti: buka dan cuba lagi
+Spotify tak benarkan arahan ini sekarang
+Spotify minta tunggu sekejap
+Tiada sambungan ke Spotify
+Arahan gagal, cuba lagi
+Dalam bilik, pencipta yang pilih baris gilir
+Mencari lirik…
+Perkhidmatan lirik tak bertindak balas
+Lagu ini tiada lirik segerak
+Diminta kepada bilik: {}
+Dalam bilik kamu boleh tambah lagu satu demi satu
+Kamu belum simpan sebarang lagu
+{} menambah {}
+Ditambah ke baris gilir: {}
+Lagu Disukai
+Kegemaran kamu
+Senarai main tak dapat dibaca
+Pratonton hanya ada lagu rekaan: cuba "neve"
+Tiada hasil
+Spotify tak tunjuk lagu senarai main ini, tapi kamu boleh tekan Main.
+Gagal dimuatkan, cuba lagi
+Sahkan kebenaran baharu dalam pelayar, kemudian cuba lagi
+Ini lagu seterusnya
+Dalam baris gilir, selepas {} lagu lagi
+Disimpan ke Lagu Disukai
+Dibuang daripada Lagu Disukai
+Ditambah ke {}
+Artis ini tak dijumpai
+Menyediakan radio…
+Lagu serupa tak dijumpai
+Pemasa aktif
+Pemasa mati
+Bunyi dikemas kini
+Tetapan Spotifast tak dapat diubah
+Artis kamu
+Keluaran baharu
+Genre dan suasana
+Sedang trending
+Baru dimainkan
+Daripada artis kamu
+Album disimpan
+Dalam bilik, pencipta yang tentukan turutan
+Ikut turutan mulai senarai main seterusnya
+Rombak pintar: mencari lagu baharu yang serupa citarasa kamu…
+Senarai main tak dapat dibaca: guna rombak biasa
+Mainkan senarai main dahulu
+Spotify tak terima senarai itu: guna rombak biasa
+Rombak pintar: lagu baharu dah diselitkan
+Rombak: tiada lagu baharu untuk ditambah
+DJ dah mula: boleh kawal dari sini juga
+Sahkan log masuk dalam pelayar…
+Taip kod bilik
+{} ada dalam bilik
+{} keluar dari bilik
+Bilik sudah ditutup
+Dalam bilik, pencipta yang kawal muzik
+kegemaran kamu masa ini
+imbauan masa lalu
+lagu klasik kamu
+sesuatu yang pernah kamu simpan
+yang kamu ulang-ulang sejak kebelakangan ini
+Rekod dengar belum cukup untuk DJ: simpan beberapa lagu dalam kegemaran
+Single
+Kompilasi
+Rap Itali
+Latin
+Tahun 2000-an
+Senaman
+Santai
+Gaming
+Dalam kereta
+Parti
+Belajar
+Sambung PC ke Wi-Fi rumah untuk buat Jam
+Jam tak dapat dibuka
+Client ID terdiri daripada 32 huruf dan nombor: salin semula dari dashboard.
+Port 8990 sedang digunakan: tutup Nexsfly lama dan cuba lagi.
+Log masuk dibatalkan, cuba lagi.
+Spotify tak terima log masuk: semak Client ID dan Redirect URI.
+Siap! Kamu boleh tutup tab ini dan balik ke Nexsfly.
+Log masuk gagal: balik ke Nexsfly dan cuba lagi.
+Masa tamat: tekan Sambung sekali lagi.
+Rata
+Bass lebih kuat
+Vokal lebih jelas
+Trebel lebih kuat
+Elektronik
+Tebal
+Nipis
+Rapat
+Gergasi
+Elegan
+Kod
+Lembut
+Klasik
+Kemas
+Hitam
+Komik
+Tulisan tangan
+Kursif
+Pen
+Buku
+Surat khabar
+Aurora
+Lava
+Sutera
+Terowong
+Hiperruang
+Grid neon
+Ombak
+Galaksi
+Kaleidoskop
+Nebula
+Dakwat
+Heksagon
+Blok
+Titisan
+Hujan
+Salji
+Kelip-kelip
+Bara
+Tahi bintang
+Buih
+Konfeti
+Kabus
+Kelopak
+Sinar cahaya
+Bar
+Laut malam
+Lautan awan
+Gunung dan kabus
+Pendiang api
+Dasar laut
+Bukit pasir gurun
+Hutan
+Tasik tenang
+Ribut petir
+Padang berangin
+Pantai dari atas
+Ais
+Magma
+Malam berbintang
+Planet dan gelang
+Lohong hitam
+Gerhana
+Orbit
+Gugusan bintang
+Gergasi gas
+Lengkungan ruang
+Komet
+Subuh orbit
+Gradien mesh
+Reben sutera
+Kaca cecair
+Sfera bercantum
+Satin
+Minyak atas air
+Benang cahaya
+Gumuk
+Mahkota bunga
+Cahaya prisma
+Kiub isometrik
+Terowong segi tiga
+Mozek kaca
+Garis kontur
+Gelombang titik
+Koridor neon
+Senja synth
+Osiloskop
+Bandar piksel
+Tiub katod
+Papan tanda LED
+Angkasa arked
+Lampu pentas
+Gelombang bunyi 3D
+Gelang EQ
+Lautan bar
+Alur piring hitam
+Laser lembut
+Bola cermin
+Pembesar suara
+Orang ramai konsert
+Reben cahaya
+Butiran filem
+Cahaya hangat
+Pantulan lensa
+Debu dalam cahaya
+Titisan pada kaca
+Daun luruh
+Bulu pelepah
+Percikan api
+Asap naik
+Not berterbangan
+Hati lembut
+Debu bintang
+Pita VHS
+Ombak di tepi
+Konsert
+Bandar neon
+Ribut
+Musim sejuk
+Bunga sakura
+cari
+Alam
+Abstrak
+Geometri
+Retro
+Muzik
+Kesan
+Muat turun Spotifast
+Spotifast sudah sedia
+Apl Spotify pun boleh, tetapi kawalannya lebih perlahan.
+Seterusnya
+Kembali
+Mula bersama PC
+Kekunci
+Peranti
+Kedudukan
+Kiri
+Kanan
+Baris yang kelihatan
+Set semula
+Set semula {}
+Hanya bahagian ini kembali seperti asal.
+Semuanya kembali seperti asal. Foto, video dan gaya tersimpan kekal.
+Anda perlu log masuk semula.
+Lagu seterusnya
+Lagu sebelumnya
+Maju 10 saat
+Undur 10 saat
+Kuatkan suara
+Perlahankan suara
+Senyap
+Kelantangan dengan tombol putar
+Laman Utama
+Tekan…
+Klik kotak dan tekan kekunci. Esc untuk batal.
+Sambungkan alat kawalan atau papan kekunci MIDI: ia muncul sendiri di sini.
+Juga semasa guna program lain
+Di latar belakang perlu gabungan Ctrl atau Alt, kekunci F atau kekunci media.
+Sebelum ini untuk: {}
+Ditambah di atas latar yang dipilih.
+Animasi dan kesan di laman utama juga
+Masa sebenar, perkataan demi perkataan
+Masa anggaran: hanya ada baris
+Latar kaca
+Lagu
+Kawalan
+Output audio Windows
+Cara ia berfungsi
+Tatal untuk pusing kulit album, klik untuk buka.
+Artis anda, keluaran baharu dan genre.
+Taip di atas. Klik kanan lagu untuk pilihan.
+Rumah di atas membuka dan menutup skrin ini.
+Tekan Cipta bilik: orang lain akan nampak nama Spotify anda.
+Hantar kod kepada rakan: mereka tampal di sini dan sertai.
+Anda semua mendengar lagu yang sama serentak, masing-masing dari Spotify sendiri.
+Semua boleh menukar lagu, mengisi baris gilir dan memainkan senarai main sendiri. Pencipta bilik menentukan apa yang dibenarkan, dalam Tetapan.
+Jika penciptanya keluar, bilik ditutup.
+Tutup semua
+Muzik berhenti, Nexsfly dan Spotifast ditutup.
+Spotify minta tunggu {} lagi. Saya akan cuba semula sendiri.
+Spotify minta tunggu {} lagi. Sementara itu anda boleh tekan Main.
+Senarai main Spotify
+Jeda
+Namakan semula
+Bermula dari lagu seterusnya
+Statistik
+Minggu
+Bulan
+Tahun
+Jumlah
+Minggu ini
+Minggu lepas
+Tahun ini
+Sepanjang masa
+Minit didengar
+Sorotan
+Lagu anda
+Tunjuk lagi
+Huruf Latin
+Di bawah lirik
+Buang dari baris gilir
+Versi
+Gaya senarai main ini
+Tiada
+Semak kemas kini
+Kemas kini ke {}
+{} hari berturut-turut
+Muat fail
+lagu
+artis
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+4 minggu terakhir
+setahun terakhir
+Genre yang paling kerap anda mainkan
+Pilihan
+Susun atur sedia
+Animation
+One word at a time
+One phrase at a time
+Pick the color
+For songs in other alphabets. Not available for Arabic, Hebrew, Thai and Japanese kanji.
+Mine
+Welcome to Nexsfly
+Create your Spotify app
+Install Spotifast
+Connect Nexsfly
+Controls
+Your data
+Your Spotify, the way you like it
+Control the music, follow the lyrics and change every part of the screen.
+You need Spotify Premium
+Spotify lets other apps control music only for people with Premium.
+An independent project
+Nexsfly is free and is not affiliated with or endorsed by Spotify.
+You connect only once
+Create your Spotify app, install Spotifast and paste a code.
+Sign in with your account and press Create app.
+Open the dashboard
+Write any name and description.
+In Redirect URI add both of these addresses:
+Tick Web API, accept the terms and press Save.
+Copy the Client ID. You don't need the Client secret: don't give it to anyone.
+The music plays from here
+Spotifast is a separate program, free and open (MIT license). It isn't made by Spotify either.
+Download it and install it.
+Paste the same Client ID and press Sign in with Spotify.
+In the devices menu, at the bottom, press Set up playback here.
+Waiting for Spotifast…
+Paste the Client ID
+It's 32 letters and numbers: you find it on the dashboard, in your app.
+Connected to Spotify
+Not connected yet
+You typed {} of 32 characters.
+Right-click a song
+Queue, playlists, radio and all the other options.
+Backgrounds, text, colors and keys. Reopen this guide from More.
+They stay on your PC
+Settings, listening history and your Spotify login, which is saved encrypted.
+They leave only to make it work
+Spotify gets the commands. LRCLIB gets title, artist, album and length to find the lyrics.
+Rooms and Jam
+They start only if you open them. Room messages are encrypted.
+No ads
+No Nexsfly account and no data collected by us.
+Start
+Reopen the guide
+The room's creator isn't responding: waiting for them to come back
+Pencipta bilik tidak membenarkannya
+Pencipta bilik telah mengeluarkan anda
+Bilik penuh (maksimum 8 orang)
+{} memilih muzik
+Orang lain melihat anda sebagai {}
+Orang
+Tetapan
+{} (anda)
+Mencipta bilik
+Hanya boleh mendengar
+Boleh guna kawalan
+Keluarkan
+Hantar kod kepada rakan: sebaik sahaja masuk, mereka muncul di sini.
+Apa yang orang lain boleh buat
+Apa yang anda boleh buat di bilik ini
+Mainkan senarai main sendiri
+Tambah lagu ke baris gilir
+Mainkan lagu dari baris gilir
+Tukar lagu
+Bergerak dalam lagu
+Jeda dan sambung
+Bagaimana anda mahu lihat lirik?
+Satu perkataan pada satu masa, besar
+Semua baris, bergerak

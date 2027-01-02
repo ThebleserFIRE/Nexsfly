@@ -1,0 +1,720 @@
+Lagalistar
+Leita
+Leita að lögum, plötum, lagalistum
+Ekkert í spilun
+Veldu lagalista
+Sérsníða
+Uppgötva
+Orð
+Texti
+Allur skjárinn
+Smáspilari (M)
+Í röð
+Stokka
+Snjallstokkun
+Endurtaka: slökkt
+Endurtaka allt
+Endurtaka þetta lag
+Allt
+Bara texti
+Bara orð
+Umslag
+Vínyll
+Saga
+Hringur
+Bara bakgrunnur
+Á öllum skjánum
+Hvernig lagalistinn er settur saman
+Bara lögin á listanum, stokkuð
+Snjöll
+Stokkar og bætir við nýjum svipuðum lögum
+Spilunin er í Spotify-appinu. Spila, næsta, hljóðstyrkur og texti virka héðan.
+Opna Spotify
+Til baka í Spotifast
+Ég opnaði Spotify á DJ. Ef hann byrjar ekki sjálfur, ýttu á spila þar: um leið og það spilar sérðu það hér.
+Opna Spotify aftur
+Sleppa þessu
+DJ hjá Spotify virkar bara í þeirra appi. Opnaðu það: DJ byrjar þar og þú stýrir héðan.
+Opna Spotify og ræsa DJ
+Eða DJ í Nexsfly
+Undirbý lagaröðina…
+Byrja hér, án þess að opna Spotify
+Núna: {}
+Skipta um stíl
+Gera aftur
+Slökkva
+Tala á milli kafla
+Hér hjá mér
+Úr fjarlægð
+Vinir á sama Wi-Fi skanna kóða og bæta lögum í röðina. Tónlistin kemur úr þinni PC, þeir þurfa ekki Spotify.
+Opna Jam
+Skannið kóðann með símanum, á sama Wi-Fi.
+Afrita tengil
+Loka Jam
+Hlustið saman, hvert á sinni PC. Öll þurfa Premium og Nexsfly.
+Nafnið þitt
+Gestur
+Búa til herbergi
+Eða komdu inn með kóða
+Vera með
+Tengt
+Tengist…
+Sambandið rofnaði, reyni aftur…
+herbergið eltir það sem þú hlustar á
+elta tónlistina í herberginu
+Afrita kóðann
+Kóðinn afritaður: sendu hann á vinina
+Í herberginu
+Loka herberginu
+Fara úr herberginu
+Ekkert
+Minna (skrunhjól)
+Stærra (skrunhjól)
+Hvað á að sýna
+Hætta (Esc)
+Þemu
+Bakgrunnur
+Letur
+Skjár
+Hljóð
+Annað
+Komdu mér á óvart
+Tilbúin
+Þín
+Eyða
+Vista núverandi stíl
+Minn {}
+Litir
+Taka litina af umslaginu
+Litur sem þú valdir
+Gler
+Gegnsæi
+Móða
+Mynd
+Mynd af flytjanda
+Mín mynd eða myndband
+Breyta
+Nota
+Fjarlægja
+Hlaða upp mynd, GIF eða myndbandi
+Dekkja
+Hreyfimyndir
+Hraði
+Magn
+Allar
+Uppáhalds
+Ýttu á stjörnuna á hreyfimynd til að finna hana hér.
+Afköst
+Hámarksmýkt
+Hægja á þegar ég nota annað forrit
+Stöðva þegar tónlistin er á bið
+Létt
+Miðlungs
+Skörp
+Stíll
+Eins og Spotify
+Einlitur bakgrunnur í lit lagsins og stórar línur, eins og í Spotify-appinu.
+Stærð
+Leturgerð
+Nota eigin leturgerð (.ttf, .otf)
+Mín: {}
+Leturgerðir
+Útlit
+Hvítt
+Af umslaginu
+Ljómi
+Allt í hástöfum
+Daufar línur
+Fyrir miðju
+Öll línan
+Orð fyrir orð
+Dofnar í fjarska
+Sleppa bakröddum og hljóðum í svigum
+Innkoma
+Rísa
+Dofna inn
+Skoppa
+Stafir
+Bylgja
+Falla
+Skrifa
+Engin
+Tímasetning
+Samstillist sjálfkrafa. Ef lag er úr takti geturðu lagað það hér.
+Fyrr
+Seinna
+Núllstilla
+Breyta skjánum
+Færðu, breikkaðu eða feldu hvern hluta. Ctrl Z afturkallar.
+Spilunarstika
+Stýringar í miðju
+Stýringar til vinstri
+Stokka og endurtaka
+Dálkar
+Röð
+Víxla hliðum
+Skáhallir
+Beinir
+Án bakgrunns
+Halli
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Lagalistahilla
+Horn
+Hegðun
+Fela allt þegar músin er kyrr
+Minnka hreyfingar
+Opna smáspilarann
+Lögun
+Stika
+Pilla
+Spjald
+Ferningur
+Bara platan
+Lítið
+Miðlungs
+Stórt
+Dökkt
+Gegnsætt
+Eigin litur
+Rúnnun
+Flytjandi
+Framvinda
+Hreyfanlegar súlur
+Hvar spilast
+Uppfæra listann
+Á reikningnum þínum
+Hljóðstyrkur
+Ekki endurtaka
+Endurtaka lagið
+Opnaðu Spotifast að minnsta kosti einu sinni til að breyta gæðum og tónjafnara.
+Gæði
+Lág
+Venjuleg
+Mjög há
+Sami hljóðstyrkur á öllum lögum
+Samfelld spilun, án hléa
+Halda áfram með svipuðum lögum í lokin
+Einóma hljóð
+Jafnvægi
+Tónjafnari
+Kveikt
+Mögnun
+Endurræsi Spotifast…
+Virkja
+Tónlistin stöðvast í nokkrar sekúndur: Spotifast endurræsir sig sjálft.
+Tungumál
+Eins og Windows
+Bilstöng
+spila og hlé
+smáspilari
+allur skjárinn
+breyta skjánum
+fela allt
+stíll af handahófi
+Almennt
+Forskoðun með tilbúnum lögum
+Spotifast tengt: bein stjórn úr PC
+Spotifast svarar ekki: nota netþjóna Spotify, hægara
+Aftur í upphaflegan stíl
+Tengja Spotify
+Skrá út úr Spotify
+Myndir, GIF og myndbönd
+Þessi skrá gengur ekki: notaðu JPG, PNG, GIF eða MP4
+Upprunalegt
+Kvikmynd
+Nótt
+Svarthvítt
+Líflegt
+Upplitað
+Draumur
+Litir lagsins
+Dragðu til að færa, skrunhjól til að stækka
+Lokið
+Hætta við
+Birta
+Birtuskil
+Litur
+Litblær lagsins
+Móða
+Dökkir jaðrar
+Spegla
+Byrja upp á nýtt
+Bakgrunnur vistaður
+Spotify svarar ekki núna
+Reyna aftur
+Bæta á lagalista
+Vista í Lög sem þér líkar við
+Spila næst
+Bæta í röðina
+Svefntímamælir í gangi
+Svefntímamælir
+Fjarlægja úr Lög sem þér líkar við
+Fara í útvarp lagsins
+Fara til flytjanda
+Fara á plötu
+Afrita upplýsingar
+Opna í Spotify
+Tengill afritaður
+5 mínútur
+15 mínútur
+30 mínútur
+45 mínútur
+1 klukkustund
+2 klukkustundir
+Þegar laginu lýkur
+Slökkva á tímamæli
+Heiti lags
+Flytjandi og heiti
+Afritað
+Leitaðu að eða búðu til lagalista
+Búa til „{}“
+Lögun og stærð
+Stækka aftur
+Næ ekki að opna skrána: prófaðu JPG, PNG, GIF eða MP4
+Opnaðu Spotifast: tónlistin kemur þaðan
+Tengja
+Skoða forskoðun
+Miðja
+Leit
+Val á sýn
+{}: falið
+Afturkalla (Ctrl Z)
+Endurgera (Ctrl Y)
+Setja aftur á sinn stað
+Sýnilegt
+Línustærð
+Breidd
+Horn
+Uppsetning
+Mínútur
+Setja þetta á sinn stað
+Dragðu til að færa, smelltu fyrir valkosti
+Nýlegar leitir
+Lög
+Plötur
+{} · {} lög
+Spila
+Plötur og smáskífur
+Plötur og lagalistar
+Hleð…
+{} í safninu
+Í röðinni
+Næst {}
+Ekkert fleira í röðinni
+Breikka
+Mjókka
+Stærra (Ctrl og skrunhjól)
+Minna
+Hleð lagalistunum…
+Aðgangurinn rann út: tengdu Spotify aftur.
+Finn ekki Spotifast meðal tækjanna: opnaðu það og reyndu aftur
+Spotify leyfir þetta ekki núna
+Spotify biður um smá bið
+Ekkert samband við Spotify
+Aðgerðin mistókst, reyndu aftur
+Í herberginu velur sá sem bjó það til röðina
+Leita að textanum…
+Textaþjónustan svarar ekki
+Þetta lag er ekki með tímasettan texta
+Beðið um í herberginu: {}
+Í herberginu geturðu bætt við stökum lögum
+Þú átt engin vistuð lög enn
+{} bætti við {}
+Bætt í röðina: {}
+Lög sem þér líkar við
+Uppáhaldið þitt
+Næ ekki að lesa lagalistana
+Í forskoðuninni eru bara gervilög: prófaðu „neve“
+Engar niðurstöður
+Spotify sýnir ekki lögin á þessum lista, en þú getur ýtt á Spila.
+Næ ekki að hlaða, reyndu aftur
+Staðfestu nýju heimildina í vafranum og reyndu svo aftur
+Það er næst
+Í röðinni, á eftir {} öðrum lögum
+Vistað í Lög sem þér líkar við
+Fjarlægt úr Lög sem þér líkar við
+Bætt á {}
+Finn ekki þennan flytjanda
+Undirbý útvarpið…
+Finn engin svipuð lög
+Tímamælir í gangi
+Slökkt á tímamæli
+Hljóðið uppfært
+Næ ekki að breyta stillingum Spotifast
+Flytjendurnir þínir
+Nýútgefið
+Stefnur og stemning
+Vinsælt núna
+Nýlega spilað
+Frá flytjendunum þínum
+Vistaðar plötur
+Í herberginu ræður stofnandinn röðinni
+Í röð frá næsta lagalista sem þú ræsir
+Snjallstokkun: leita að nýjum lögum sem líkjast þínum…
+Næ ekki að lesa lagalistann: nota venjulega stokkun
+Ræstu fyrst lagalista
+Spotify samþykkti ekki lagaröðina: nota venjulega stokkun
+Snjallstokkun: ég bætti nýjum lögum inn á milli þinna
+Stokkun: fann engin ný lög til að bæta við
+DJ kominn af stað: þú getur líka stýrt héðan
+Staðfestu innskráninguna í vafranum…
+Sláðu inn kóða herbergisins
+{} er í herberginu
+{} fór úr herberginu
+Herberginu var lokað
+Í herberginu stýrir stofnandinn tónlistinni
+uppáhaldið þitt þessa dagana
+stökk aftur í tímann
+sígildu lögin þín
+eitthvað sem þú hafðir vistað
+það sem þú spilar upp á síðkastið
+Ég hef ekki næga hlustun fyrir DJ: vistaðu nokkur lög í uppáhald
+Smáskífa
+Safnplata
+Ítalskt rapp
+Latíntónlist
+2000-2009
+Æfing
+Chill
+Tölvuleikir
+Í bílnum
+Partí
+Lærdómur
+Tengdu PC við Wi-Fi heima til að halda Jam
+Næ ekki að opna Jam
+Client ID er 32 bókstafir og tölustafir: afritaðu það aftur af dashboard.
+Gátt 8990 er upptekin: lokaðu gamla Nexsfly og reyndu aftur.
+Hætt við innskráningu, reyndu aftur.
+Spotify samþykkti ekki innskráninguna: athugaðu Client ID og Redirect URI.
+Klárt! Þú getur lokað þessum flipa og farið aftur í Nexsfly.
+Innskráning mistókst: farðu aftur í Nexsfly og reyndu aftur.
+Tíminn rann út: ýttu aftur á Tengja.
+Flatt
+Meiri bassi
+Meiri söngur
+Meiri diskant
+Raftónlist
+Þykkt
+Þunnt
+Mjótt
+Massíft
+Fágað
+Kóði
+Mjúkt
+Klassískt
+Hreint
+Svart
+Teiknimynd
+Handskrifað
+Skrifstafir
+Penni
+Bók
+Dagblað
+Norðurljós
+Hraun
+Silki
+Göng
+Ofurgeimur
+Neonnet
+Öldur
+Vetrarbraut
+Kviksjá
+Geimþoka
+Blek
+Sexhyrningar
+Kubbar
+Dropar
+Rigning
+Snjór
+Eldflugur
+Glóð
+Stjörnuhröp
+Loftbólur
+Skraut
+Þoka
+Krónublöð
+Ljósgeislar
+Súlur
+Haf að nóttu
+Skýjahaf
+Fjöll og þoka
+Arinn
+Hafsbotn
+Sandöldur eyðimerkur
+Skógur
+Lygnt vatn
+Þrumuveður
+Engi í vindi
+Fjara séð ofan frá
+Ís
+Kvika
+Stjörnubjört nótt
+Reikistjarna og hringir
+Svarthol
+Myrkvi
+Sporbrautir
+Stjörnuþyrping
+Gasrisi
+Bjögun
+Halastjarna
+Dögun af sporbraut
+Möskvastigull
+Silkiborðar
+Fljótandi gler
+Samrunnar kúlur
+Satín
+Olía á vatni
+Ljósþræðir
+Öldur í sandi
+Blómkróna
+Ljós úr strendingi
+Þrívíðir teningar
+Þríhyrningagöng
+Glermósaík
+Hæðarlínur
+Punktabylgja
+Neongangur
+Synth-sólarlag
+Sveiflusjá
+Pixlaborg
+Myndlampi
+LED-skilti
+Spilakassageimur
+Sviðsljós
+3D-hljóðbylgja
+EQ-hringur
+Súlnahaf
+Vínylrákir
+Mjúkir leysigeislar
+Speglakúla
+Hátalari
+Tónleikagestir
+Ljósborði
+Filmukorn
+Hlýir bjarmar
+Linsuglampar
+Ryk í ljósi
+Dropar á rúðu
+Haustlauf
+Fjaðrir
+Neistar
+Stígandi reykur
+Nótur á flugi
+Mjúk hjörtu
+Stjörnuryk
+VHS-spóla
+Öldur á jöðrum
+Tónleikar
+Neonborg
+Stormur
+Vetur
+Kirsuberjablóm
+leita
+Náttúra
+Óhlutbundið
+Rúmfræði
+Retró
+Tónlist
+Brellur
+Sækja Spotifast
+Spotifast er tilbúið
+Spotify-forritið virkar líka, en stýringarnar eru hægari.
+Áfram
+Til baka
+Ræsa með tölvunni
+Lyklar
+Tæki
+Staðsetning
+Vinstri
+Hægri
+Sýnilegar línur
+Endurstilla
+Endurstilla: {}
+Aðeins þessi hluti fer aftur í upphaflegt horf.
+Allt fer aftur í upphaflegt horf. Myndir, myndbönd og vistaðir stílar haldast.
+Þú þarft svo að skrá þig aftur inn.
+Næsta lag
+Fyrra lag
+Áfram um 10 sekúndur
+Til baka um 10 sekúndur
+Hækka
+Lækka
+Þagga
+Hljóðstyrkur með snúningstakka
+Heim
+Ýttu…
+Smelltu á reit og ýttu á lykil. Esc hættir við.
+Tengdu fjarstýringu eða MIDI-hljómborð: það birtist hér sjálfkrafa.
+Líka þegar ég nota annað forrit
+Í bakgrunni þarf samsetningar með Ctrl eða Alt, F-lykla eða miðlunarlykla.
+Áður var hann fyrir: {}
+Þeir leggjast ofan á valinn bakgrunn.
+Hreyfimyndir og brellur líka á heimaskjá
+Raunverulegir tímar, orð fyrir orð
+Áætlaðir tímar: aðeins línurnar eru til
+Glerbakgrunnur
+Lag
+Stýringar
+Hljóðúttak Windows
+Svona virkar þetta
+Skrunaðu til að fletta umslögum, smelltu til að opna.
+Listamennirnir þínir, nýjungar og tegundir.
+Skrifaðu efst. Hægrismelltu á lag fyrir valkosti.
+Húsið efst opnar og lokar þessum skjá.
+Ýttu á Búa til herbergi: aðrir sjá Spotify-nafnið þitt.
+Sendu vinum kóðann: þeir líma hann hér og koma inn.
+Þið heyrið sama lagið á sama augnabliki, hver úr sínu Spotify.
+Allir geta skipt um lag, fyllt röðina og spilað eigin lagalista. Sá sem bjó til herbergið ákveður hvað er leyft, í Stillingar.
+Ef sá sem bjó það til fer, lokast herbergið.
+Loka öllu
+Tónlistin stoppar og Nexsfly og Spotifast lokast.
+Spotify biður um að bíða í {} í viðbót. Ég reyni sjálfkrafa aftur.
+Spotify biður um að bíða í {} í viðbót. Á meðan geturðu ýtt á Spila.
+Spotify-spilunarlisti
+Hlé
+Endurnefna
+Byrjar í næsta lagi
+Tölfræði
+Vika
+Mánuður
+Ár
+Samtals
+Þessi vika
+Síðasta vika
+Þetta ár
+Frá upphafi
+Mínútur hlustaðar
+Hápunktur
+Lögin þín
+Sýna meira
+Latneskir stafir
+Undir textanum
+Fjarlægja úr röð
+Útgáfa
+Stíll þessa lista
+Enginn
+Leita að uppfærslum
+Uppfæra í {}
+{} dagar í röð
+Hlaða inn skránni
+lög
+flytjendur
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+síðustu 4 vikur
+síðasta ár
+Stefnan sem þú hlustar mest á
+Valkostir
+Tilbúin útlit
+Animation
+One word at a time
+One phrase at a time
+Pick the color
+For songs in other alphabets. Not available for Arabic, Hebrew, Thai and Japanese kanji.
+Mine
+Welcome to Nexsfly
+Create your Spotify app
+Install Spotifast
+Connect Nexsfly
+Controls
+Your data
+Your Spotify, the way you like it
+Control the music, follow the lyrics and change every part of the screen.
+You need Spotify Premium
+Spotify lets other apps control music only for people with Premium.
+An independent project
+Nexsfly is free and is not affiliated with or endorsed by Spotify.
+You connect only once
+Create your Spotify app, install Spotifast and paste a code.
+Sign in with your account and press Create app.
+Open the dashboard
+Write any name and description.
+In Redirect URI add both of these addresses:
+Tick Web API, accept the terms and press Save.
+Copy the Client ID. You don't need the Client secret: don't give it to anyone.
+The music plays from here
+Spotifast is a separate program, free and open (MIT license). It isn't made by Spotify either.
+Download it and install it.
+Paste the same Client ID and press Sign in with Spotify.
+In the devices menu, at the bottom, press Set up playback here.
+Waiting for Spotifast…
+Paste the Client ID
+It's 32 letters and numbers: you find it on the dashboard, in your app.
+Connected to Spotify
+Not connected yet
+You typed {} of 32 characters.
+Right-click a song
+Queue, playlists, radio and all the other options.
+Backgrounds, text, colors and keys. Reopen this guide from More.
+They stay on your PC
+Settings, listening history and your Spotify login, which is saved encrypted.
+They leave only to make it work
+Spotify gets the commands. LRCLIB gets title, artist, album and length to find the lyrics.
+Rooms and Jam
+They start only if you open them. Room messages are encrypted.
+No ads
+No Nexsfly account and no data collected by us.
+Start
+Reopen the guide
+The room's creator isn't responding: waiting for them to come back
+Sá sem bjó til herbergið leyfir þetta ekki
+Sá sem bjó til herbergið fjarlægði þig
+Herbergið er fullt (mest 8 manns)
+{} valdi tónlistina
+Aðrir sjá þig sem {}
+Fólk
+Stillingar
+{} (þú)
+Bjó til herbergið
+Getur aðeins hlustað
+Getur stjórnað
+Henda út
+Sendu vinum kóðann: þú sérð þá hér um leið og þeir koma inn.
+Hvað aðrir mega gera
+Hvað þú mátt gera í þessu herbergi
+Spila eigin lagalista
+Bæta lögum í röðina
+Spila lög úr röðinni
+Skipta um lag
+Færa sig til í laginu
+Gera hlé og halda áfram
+Hvernig viltu sjá textann?
+Eitt orð í einu, risastórt
+Allar línurnar, sem rúlla

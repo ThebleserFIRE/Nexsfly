@@ -1,0 +1,720 @@
+Playlist
+Tìm kiếm
+Tìm bài hát, album, playlist
+Chưa phát gì
+Chọn một playlist
+Tùy chỉnh
+Khám phá
+Từng từ
+Lời bài hát
+Toàn màn hình
+Trình phát mini (M)
+Theo thứ tự
+Trộn bài
+Trộn bài thông minh
+Lặp lại: tắt
+Lặp lại tất cả
+Lặp lại bài này
+Tất cả
+Chỉ lời
+Chỉ từng từ
+Ảnh bìa
+Đĩa than
+Tin
+Vòng tròn
+Chỉ hình nền
+Toàn màn hình
+Cách phát playlist
+Chỉ bài trong playlist, trộn ngẫu nhiên
+Thông minh
+Trộn và thêm bài mới tương tự
+Đang phát trong ứng dụng Spotify. Phát, chuyển bài, âm lượng và lời vẫn dùng được ở đây.
+Mở Spotify
+Quay lại Spotifast
+Mình đã mở DJ trên Spotify. Nếu không tự chạy, hãy bấm phát ở đó: có nhạc là bạn thấy ngay ở đây.
+Mở lại Spotify
+Thôi bỏ
+DJ của Spotify chỉ chạy trong ứng dụng của nó. Hãy mở lên: DJ chạy ở đó, bạn điều khiển từ đây.
+Mở Spotify và chạy DJ
+Hoặc DJ của Nexsfly
+Đang chuẩn bị danh sách…
+Chạy ngay đây, không mở Spotify
+Đang phát: {}
+Đổi gió
+Làm lại
+Tắt
+Nói giữa các đoạn
+Ở cạnh mình
+Từ xa
+Bạn bè cùng Wi-Fi quét mã rồi thêm bài vào hàng chờ. Nhạc phát từ PC của bạn, họ không cần Spotify.
+Mở Jam
+Quét mã bằng điện thoại cùng mạng Wi-Fi.
+Sao chép link
+Đóng Jam
+Nghe cùng nhau, mỗi người trên PC riêng. Ai cũng cần Premium và Nexsfly.
+Tên của bạn
+Khách
+Tạo phòng
+Hoặc vào bằng mã
+Tham gia
+Đã kết nối
+Đang kết nối…
+Mất kết nối, đang thử lại…
+phòng nghe theo bạn
+nghe theo nhạc của phòng
+Sao chép mã
+Đã chép mã: gửi cho bạn bè nhé
+Trong phòng
+Đóng phòng
+Rời phòng
+Không có
+Nhỏ hơn (con lăn)
+Lớn hơn (con lăn)
+Hiển thị gì
+Thoát (Esc)
+Giao diện
+Hình nền
+Chữ
+Màn hình
+Âm thanh
+Khác
+Bất ngờ đi
+Có sẵn
+Của bạn
+Xóa
+Lưu kiểu hiện tại
+Của tôi {}
+Màu sắc
+Lấy màu từ ảnh bìa
+Màu bạn chọn
+Kính
+Độ trong suốt
+Độ nhòe
+Hình ảnh
+Ảnh nghệ sĩ
+Ảnh hoặc video của tôi
+Sửa
+Dùng
+Gỡ
+Tải ảnh, GIF hoặc video
+Làm tối
+Hiệu ứng động
+Tốc độ
+Số lượng
+Tất cả
+Yêu thích
+Bấm sao trên một hiệu ứng để thấy lại ở đây.
+Hiệu năng
+Mượt tối đa
+Chậm lại khi tôi dùng app khác
+Dừng khi nhạc tạm dừng
+Nhẹ
+Vừa
+Sắc nét
+Kiểu
+Giống Spotify
+Nền phủ màu bài hát với dòng chữ lớn, như trong ứng dụng Spotify.
+Cỡ
+Phông chữ
+Dùng phông của tôi (.ttf, .otf)
+Của tôi: {}
+Bộ phông
+Diện mạo
+Trắng
+Theo ảnh bìa
+Phát sáng
+Viết hoa hết
+Độ mờ dòng khác
+Ở giữa
+Cả dòng
+Từng từ một
+Mờ dần phía xa
+Bỏ bè và âm thanh trong ngoặc
+Hiệu ứng vào
+Trồi lên
+Hiện dần
+Nảy
+Từng chữ
+Sóng
+Rơi
+Gõ chữ
+Không
+Thời gian
+Tự đồng bộ. Bài nào bị lệch thì chỉnh ở đây.
+Sớm hơn
+Trễ hơn
+Đặt lại
+Sửa màn hình
+Di chuyển, kéo rộng hoặc ẩn từng phần. Ctrl Z để hoàn tác.
+Thanh phát
+Nút điều khiển ở giữa
+Nút điều khiển bên trái
+Trộn và lặp
+Cột
+Hàng chờ
+Đổi bên
+Nghiêng
+Thẳng
+Không nền
+Độ nghiêng
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Kệ playlist
+Góc
+Hành vi
+Ẩn hết khi tôi không di chuột
+Giảm chuyển động
+Mở trình phát mini
+Hình dạng
+Thanh
+Viên thuốc
+Thẻ
+Vuông
+Chỉ đĩa
+Nhỏ
+Trung bình
+Lớn
+Tối
+Trong suốt
+Màu của tôi
+Độ bo tròn
+Nghệ sĩ
+Tiến độ
+Cột sóng động
+Phát trên
+Cập nhật danh sách
+Trên tài khoản của bạn
+Âm lượng
+Không lặp
+Lặp bài hát
+Mở Spotifast ít nhất một lần để đổi chất lượng và equalizer.
+Chất lượng
+Thấp
+Thường
+Rất cao
+Âm lượng đều cho mọi bài
+Nối liền bài, không ngắt
+Hết thì phát tiếp bài tương tự
+Âm thanh mono
+Cân bằng trái phải
+Equalizer
+Đang bật
+Khuếch đại
+Đang khởi động lại Spotifast…
+Áp dụng
+Nhạc ngừng vài giây: Spotifast tự khởi động lại.
+Ngôn ngữ
+Theo Windows
+Phím cách
+phát và tạm dừng
+trình phát mini
+toàn màn hình
+sửa màn hình
+ẩn hết
+kiểu ngẫu nhiên
+Chung
+Xem trước với bài hát giả
+Đã nối Spotifast: điều khiển thẳng từ PC
+Spotifast không phản hồi: dùng máy chủ Spotify, chậm hơn
+Về kiểu ban đầu
+Kết nối Spotify
+Đăng xuất Spotify
+Ảnh, GIF và video
+Tệp này không dùng được: hãy dùng JPG, PNG, GIF hoặc MP4
+Gốc
+Điện ảnh
+Đêm
+Đen trắng
+Rực rỡ
+Phai màu
+Mộng mơ
+Màu bài hát
+Kéo để di chuyển, lăn để phóng to
+Xong
+Hủy
+Độ sáng
+Tương phản
+Màu
+Ám màu bài hát
+Làm nhòe
+Viền tối
+Lật gương
+Làm lại từ đầu
+Đã lưu hình nền
+Spotify đang không phản hồi
+Thử lại
+Thêm vào playlist
+Lưu vào Bài hát đã thích
+Phát tiếp theo
+Thêm vào hàng chờ
+Đang hẹn giờ ngủ
+Hẹn giờ ngủ
+Xóa khỏi Bài hát đã thích
+Đến radio theo bài hát
+Đến nghệ sĩ
+Đến album
+Sao chép thông tin
+Mở trong Spotify
+Đã sao chép link
+5 phút
+15 phút
+30 phút
+45 phút
+1 giờ
+2 giờ
+Hết bài này
+Tắt hẹn giờ
+Tên bài hát
+Nghệ sĩ và tên bài
+Đã sao chép
+Tìm hoặc tạo playlist
+Tạo "{}"
+Hình dạng và kích cỡ
+Phóng to lại
+Không mở được tệp này: thử JPG, PNG, GIF hoặc MP4
+Mở Spotifast: nhạc phát ra từ đó
+Kết nối
+Xem bản thử
+Giữa
+Ô tìm kiếm
+Chọn chế độ xem
+{}: đã ẩn
+Hoàn tác (Ctrl Z)
+Làm lại (Ctrl Y)
+Trả về chỗ cũ
+Hiển thị
+Cỡ dòng chữ
+Chiều rộng
+Bo góc
+Bố cục
+Phút
+Trả mục này về chỗ cũ
+Kéo để di chuyển, bấm để xem tùy chọn
+Tìm kiếm gần đây
+Bài hát
+Album
+{} · {} bài hát
+Phát
+Album và đĩa đơn
+Album và playlist
+Đang tải…
+{} trong thư viện
+Trong hàng chờ
+Tiếp: {}
+Hàng chờ hết bài
+Nới rộng
+Thu hẹp
+Lớn hơn (Ctrl và con lăn)
+Nhỏ hơn
+Đang tải playlist…
+Phiên đã hết hạn: kết nối lại Spotify.
+Không thấy Spotifast trong thiết bị: mở nó rồi thử lại
+Spotify hiện không cho phép lệnh này
+Spotify yêu cầu chờ một chút
+Không có kết nối tới Spotify
+Lệnh thất bại, thử lại
+Trong phòng, người tạo chọn hàng chờ
+Đang tìm lời…
+Dịch vụ lời bài hát không phản hồi
+Bài này không có lời chạy theo nhạc
+Đã gửi yêu cầu cho phòng: {}
+Trong phòng bạn thêm được từng bài một
+Bạn chưa lưu bài nào
+{} đã thêm {}
+Đã thêm vào hàng chờ: {}
+Bài hát đã thích
+Bài bạn yêu thích
+Không đọc được playlist
+Bản thử chỉ có bài hát giả: thử "neve"
+Không có kết quả
+Spotify không hiện bài của playlist này, nhưng bạn vẫn bấm Phát được.
+Không tải được, thử lại
+Xác nhận quyền mới trên trình duyệt rồi thử lại
+Là bài kế tiếp
+Đã xếp hàng, sau {} bài nữa
+Đã lưu vào Bài hát đã thích
+Đã xóa khỏi Bài hát đã thích
+Đã thêm vào {}
+Không tìm thấy nghệ sĩ này
+Đang chuẩn bị radio…
+Không tìm thấy bài tương tự
+Đã bật hẹn giờ
+Đã tắt hẹn giờ
+Đã cập nhật âm thanh
+Không đổi được cài đặt Spotifast
+Nghệ sĩ của bạn
+Mới phát hành
+Thể loại và tâm trạng
+Thịnh hành
+Nghe gần đây
+Từ nghệ sĩ của bạn
+Album đã lưu
+Trong phòng, người tạo quyết định thứ tự
+Phát theo thứ tự từ playlist tiếp theo bạn mở
+Trộn thông minh: đang tìm bài mới hợp gu bạn…
+Không đọc được playlist: dùng trộn thường
+Hãy phát một playlist trước
+Spotify không nhận danh sách: dùng trộn thường
+Trộn thông minh: đã xen thêm bài mới
+Trộn bài: không tìm được bài mới để thêm
+DJ đã chạy: bạn điều khiển được cả ở đây
+Xác nhận đăng nhập trên trình duyệt…
+Nhập mã phòng
+{} đã vào phòng
+{} đã rời phòng
+Phòng đã đóng
+Trong phòng, người tạo điều khiển nhạc
+bài bạn mê dạo này
+một chuyến về quá khứ
+những bài tủ của bạn
+thứ bạn từng lưu
+bài bạn nghe nhiều gần đây
+Chưa đủ lượt nghe cho DJ: hãy lưu vài bài yêu thích
+Đĩa đơn
+Tuyển tập
+Rap Ý
+Latin
+Thập niên 2000
+Tập luyện
+Chill
+Chơi game
+Lái xe
+Tiệc tùng
+Học bài
+Nối PC vào Wi-Fi nhà để mở Jam
+Không mở được Jam
+Client ID gồm 32 chữ và số: sao chép lại từ dashboard.
+Cổng 8990 đang bận: đóng Nexsfly cũ rồi thử lại.
+Đã hủy đăng nhập, thử lại.
+Spotify không chấp nhận đăng nhập: kiểm tra Client ID và Redirect URI.
+Xong! Bạn có thể đóng tab này và quay lại Nexsfly.
+Đăng nhập thất bại: quay lại Nexsfly và thử lại.
+Hết giờ: bấm Kết nối lần nữa.
+Phẳng
+Tăng bass
+Tăng giọng hát
+Tăng treble
+Điện tử
+Đậm
+Mảnh
+Hẹp
+Đồ sộ
+Thanh lịch
+Mã
+Mềm mại
+Cổ điển
+Gọn gàng
+Đen đậm
+Truyện tranh
+Viết tay
+Chữ thảo
+Bút mực
+Sách
+Báo
+Cực quang
+Dung nham
+Lụa
+Đường hầm
+Siêu không gian
+Lưới neon
+Sóng
+Thiên hà
+Kính vạn hoa
+Tinh vân
+Mực
+Lục giác
+Khối
+Giọt nước
+Mưa
+Tuyết
+Đom đóm
+Than hồng
+Sao băng
+Bong bóng
+Hoa giấy
+Sương mù
+Cánh hoa
+Tia sáng
+Cột
+Biển đêm
+Biển mây
+Núi và sương
+Lò sưởi
+Đáy biển
+Đồi cát sa mạc
+Rừng
+Hồ yên ả
+Giông bão
+Đồng cỏ lộng gió
+Bờ biển từ trên cao
+Băng
+Macma
+Đêm đầy sao
+Hành tinh và vành đai
+Hố đen
+Nhật thực
+Quỹ đạo
+Cụm sao
+Hành tinh khí khổng lồ
+Bẻ cong không gian
+Sao chổi
+Bình minh quỹ đạo
+Gradient lưới
+Dải lụa
+Kính lỏng
+Quả cầu hòa quyện
+Sa tanh
+Dầu trên nước
+Sợi sáng
+Cồn cát
+Tràng hoa
+Ánh lăng kính
+Khối lập phương isometric
+Hầm tam giác
+Khảm kính
+Đường đồng mức
+Sóng chấm
+Hành lang neon
+Hoàng hôn synth
+Máy hiện sóng
+Thành phố pixel
+Đèn hình
+Bảng hiệu LED
+Vũ trụ arcade
+Đèn sân khấu
+Sóng âm 3D
+Vòng EQ
+Biển cột sóng
+Rãnh đĩa than
+Laser dịu
+Quả cầu gương
+Loa
+Đám đông nhạc sống
+Dải ánh sáng
+Hạt phim
+Ánh ấm
+Lóa ống kính
+Bụi trong nắng
+Giọt trên kính
+Lá mùa thu
+Lông vũ
+Tia lửa
+Khói bay lên
+Nốt nhạc bay
+Tim mềm mại
+Bụi sao
+Băng VHS
+Sóng viền
+Buổi hòa nhạc
+Thành phố neon
+Bão tố
+Mùa đông
+Hoa anh đào
+tìm kiếm
+Thiên nhiên
+Trừu tượng
+Hình học
+Hoài cổ
+Âm nhạc
+Hiệu ứng
+Tải Spotifast
+Spotifast đã sẵn sàng
+Dùng ứng dụng Spotify cũng được, nhưng điều khiển chậm hơn.
+Tiếp
+Quay lại
+Khởi động cùng máy tính
+Phím
+Thiết bị
+Vị trí
+Trái
+Phải
+Số dòng hiển thị
+Đặt lại
+Đặt lại {}
+Chỉ phần này trở về như ban đầu.
+Mọi thứ trở về như ban đầu. Ảnh, video và kiểu đã lưu vẫn còn.
+Sau đó bạn sẽ phải đăng nhập lại.
+Bài tiếp theo
+Bài trước
+Tới 10 giây
+Lùi 10 giây
+Tăng âm lượng
+Giảm âm lượng
+Tắt tiếng
+Âm lượng bằng núm xoay
+Trang chủ
+Nhấn…
+Bấm vào một ô rồi nhấn phím. Esc để hủy.
+Kết nối tay cầm hoặc đàn MIDI: nó tự hiện ở đây.
+Cả khi tôi dùng chương trình khác
+Khi chạy nền cần tổ hợp với Ctrl hoặc Alt, phím F hoặc phím đa phương tiện.
+Trước đây dùng cho: {}
+Chúng nằm trên nền đã chọn.
+Hoạt ảnh và hiệu ứng cả ở trang chủ
+Thời gian thật, từng từ
+Thời gian ước tính: chỉ có từng dòng
+Nền kính
+Bài hát
+Điều khiển
+Đầu ra âm thanh Windows
+Cách hoạt động
+Cuộn để lướt bìa, bấm để mở.
+Nghệ sĩ của bạn, nhạc mới và thể loại.
+Gõ ở trên cùng. Bấm chuột phải vào bài hát để xem tùy chọn.
+Ngôi nhà ở trên mở và đóng màn hình này.
+Nhấn Tạo phòng: người khác sẽ thấy tên Spotify của bạn.
+Gửi mã cho bạn bè: họ dán vào đây rồi tham gia.
+Mọi người nghe cùng một bài vào cùng một lúc, mỗi người từ Spotify của mình.
+Ai cũng có thể chuyển bài, thêm vào hàng chờ và phát playlist của mình. Người tạo phòng quyết định điều gì được phép, trong Cài đặt.
+Nếu người tạo rời đi, phòng sẽ đóng.
+Đóng tất cả
+Nhạc dừng lại, Nexsfly và Spotifast đều đóng.
+Spotify yêu cầu đợi thêm {}. Mình sẽ tự thử lại.
+Spotify yêu cầu đợi thêm {}. Trong lúc đó bạn có thể nhấn Phát.
+Playlist của Spotify
+Tạm dừng
+Đổi tên
+Bắt đầu từ bài tiếp theo
+Thống kê
+Tuần
+Tháng
+Năm
+Tổng
+Tuần này
+Tuần trước
+Năm nay
+Từ trước đến nay
+Phút đã nghe
+Nổi bật
+Bài hát của bạn
+Xem thêm
+Chữ Latinh
+Dưới lời bài hát
+Xóa khỏi hàng đợi
+Phiên bản
+Kiểu của playlist này
+Không có
+Kiểm tra cập nhật
+Cập nhật lên {}
+{} ngày liên tiếp
+Tải tệp lên
+bài hát
+nghệ sĩ
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+4 tuần qua
+năm qua
+Thể loại bạn nghe nhiều nhất
+Tùy chọn
+Bố cục có sẵn
+Animation
+One word at a time
+One phrase at a time
+Pick the color
+For songs in other alphabets. Not available for Arabic, Hebrew, Thai and Japanese kanji.
+Mine
+Welcome to Nexsfly
+Create your Spotify app
+Install Spotifast
+Connect Nexsfly
+Controls
+Your data
+Your Spotify, the way you like it
+Control the music, follow the lyrics and change every part of the screen.
+You need Spotify Premium
+Spotify lets other apps control music only for people with Premium.
+An independent project
+Nexsfly is free and is not affiliated with or endorsed by Spotify.
+You connect only once
+Create your Spotify app, install Spotifast and paste a code.
+Sign in with your account and press Create app.
+Open the dashboard
+Write any name and description.
+In Redirect URI add both of these addresses:
+Tick Web API, accept the terms and press Save.
+Copy the Client ID. You don't need the Client secret: don't give it to anyone.
+The music plays from here
+Spotifast is a separate program, free and open (MIT license). It isn't made by Spotify either.
+Download it and install it.
+Paste the same Client ID and press Sign in with Spotify.
+In the devices menu, at the bottom, press Set up playback here.
+Waiting for Spotifast…
+Paste the Client ID
+It's 32 letters and numbers: you find it on the dashboard, in your app.
+Connected to Spotify
+Not connected yet
+You typed {} of 32 characters.
+Right-click a song
+Queue, playlists, radio and all the other options.
+Backgrounds, text, colors and keys. Reopen this guide from More.
+They stay on your PC
+Settings, listening history and your Spotify login, which is saved encrypted.
+They leave only to make it work
+Spotify gets the commands. LRCLIB gets title, artist, album and length to find the lyrics.
+Rooms and Jam
+They start only if you open them. Room messages are encrypted.
+No ads
+No Nexsfly account and no data collected by us.
+Start
+Reopen the guide
+The room's creator isn't responding: waiting for them to come back
+Người tạo phòng không cho phép
+Người tạo phòng đã xóa bạn khỏi phòng
+Phòng đã đầy (tối đa 8 người)
+{} đã chọn nhạc
+Người khác thấy bạn là {}
+Mọi người
+Cài đặt
+{} (bạn)
+Đã tạo phòng
+Chỉ có thể nghe
+Có thể điều khiển
+Mời ra
+Gửi mã cho bạn bè: họ hiện ở đây ngay khi vào phòng.
+Người khác có thể làm gì
+Bạn có thể làm gì trong phòng này
+Phát playlist của mình
+Thêm bài hát vào hàng chờ
+Phát bài hát trong hàng chờ
+Chuyển bài
+Tua trong bài hát
+Tạm dừng và phát tiếp
+Bạn muốn xem lời bài hát thế nào?
+Mỗi lần một từ, thật lớn
+Tất cả các dòng, cuộn theo nhạc

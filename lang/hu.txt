@@ -1,0 +1,720 @@
+Lejátszási listák
+Keresés
+Keress dalt, albumot, listát
+Most semmi sem szól
+Válassz listát
+Testreszabás
+Felfedezés
+Szó
+Dalszöveg
+Teljes képernyő
+Minilejátszó (M)
+Sorban
+Keverés
+Okoskeverés
+Ismétlés: ki
+Összes ismétlése
+Dal ismétlése
+Minden
+Csak dalszöveg
+Csak szó
+Borító
+Bakelit
+Történet
+Gyűrű
+Csak háttér
+Teljes képernyőn
+Ahogy a listában van
+Csak a lista dalai, keverve
+Okos
+Kever és hasonló új dalokat ad hozzá
+A Spotify appban szól. Lejátszás, léptetés, hangerő és dalszöveg innen is megy.
+Spotify megnyitása
+Vissza a Spotifasthoz
+Megnyitottam a Spotify-t a DJ-nél. Ha nem indul el magától, nyomj ott lejátszást: ha szól, itt látod.
+Spotify újranyitása
+Hagyjuk
+A Spotify DJ csak a saját appjukban működik. Nyisd meg: a DJ ott indul, te pedig innen irányítod.
+Spotify megnyitása, DJ indítása
+Vagy a Nexsfly DJ
+Készül a lista…
+Indítás itt, Spotify megnyitása nélkül
+Most: {}
+Más hangulat
+Újra
+Kikapcsolás
+Beszél a blokkok között
+Itt velem
+Távolról
+Az ugyanazon a Wi-Fi-n lévő barátok beolvasnak egy kódot, és dalokat tesznek a sorba. A zene a te PC-dről szól, nekik nem kell Spotify.
+Jam indítása
+Olvassátok be a kódot telefonnal, ugyanazon a Wi-Fi-n.
+Link másolása
+Jam bezárása
+Hallgassátok együtt, mindenki a saját PC-jéről. Mindenkinek kell Premium és Nexsfly.
+A neved
+Vendég
+Szoba létrehozása
+Vagy lépj be kóddal
+Belépés
+Csatlakozva
+Csatlakozás…
+Megszakadt a kapcsolat, újrapróbálom…
+a szoba azt követi, amit te hallgatsz
+a szoba zenéjét követed
+Kód másolása
+Kód másolva: küldd el a barátaidnak
+A szobában
+Szoba bezárása
+Kilépés a szobából
+Semmi
+Kisebb (görgő)
+Nagyobb (görgő)
+Mit mutasson
+Kilépés (Esc)
+Témák
+Háttér
+Feliratok
+Képernyő
+Hang
+Egyéb
+Lepj meg
+Kész stílusok
+Sajátjaid
+Törlés
+Mostani stílus mentése
+Sajátom {}
+Színek
+Színek a borítóról
+Általad választott szín
+Üveg
+Átlátszóság
+Elmosás
+Kép
+Előadó fotója
+Saját fotó vagy videó
+Szerkesztés
+Használat
+Eltávolítás
+Fotó, GIF vagy videó feltöltése
+Sötétítés
+Animációk
+Sebesség
+Mennyiség
+Összes
+Kedvencek
+Nyomd meg a csillagot egy animáción, és itt megtalálod.
+Teljesítmény
+Maximális simaság
+Lassítson, ha más programot használok
+Álljon meg, ha a zene szünetel
+Könnyű
+Közepes
+Éles
+Stílus
+Mint a Spotify
+Telt háttér a dal színével és nagy sorok, mint a Spotify appban.
+Méret
+Betűtípus
+Saját betűtípus (.ttf, .otf)
+Sajátom: {}
+Betűtípusok
+Megjelenés
+Fehér
+A borítóról
+Ragyogás
+Csupa nagybetű
+Inaktív sorok
+Középen
+Egész sor
+Szóról szóra
+Távolban elhalványul
+Háttérvokál és zárójeles hangok kihagyása
+Belépő
+Emelkedés
+Előtűnés
+Pattanás
+Betűk
+Hullám
+Hullás
+Gépelés
+Nincs
+Időzítés
+Magától szinkronizál. Ha egy dal elcsúszott, itt javíthatod.
+Korábban
+Később
+Nullázás
+Képernyő szerkesztése
+Mozgass, szélesíts vagy rejts el bármit. A Ctrl Z visszavonja.
+Lejátszósáv
+Vezérlők középen
+Vezérlők balra
+Keverés és ismétlés
+Oszlopok
+Sor
+Oldalak cseréje
+Ferdék
+Egyenesek
+Háttér nélkül
+Dőlés
+Change the width in Edit the screen. Ctrl and wheel to enlarge the rows.
+Lejátszási listák polca
+Sarok
+Viselkedés
+Mindent elrejt, ha nem mozog az egér
+Kevesebb mozgás
+Minilejátszó megnyitása
+Forma
+Sáv
+Pirula
+Kártya
+Négyzet
+Csak lemez
+Kicsi
+Közepes
+Nagy
+Sötét
+Átlátszó
+Saját szín
+Lekerekítés
+Előadó
+Előrehaladás
+Mozgó oszlopok
+Hol szól
+Lista frissítése
+A fiókodban
+Hangerő
+Nincs ismétlés
+Dal ismétlése
+Nyisd meg legalább egyszer a Spotifastot a minőség és a hangszínszabályzó állításához.
+Minőség
+Alacsony
+Normál
+Nagyon magas
+Egyforma hangerő minden dalnál
+Dalok szünet nélkül
+Hasonló dalok a végén
+Monó hang
+Egyensúly
+Hangszínszabályzó
+Bekapcsolva
+Előerősítés
+Spotifast újraindítása…
+Alkalmaz
+A zene pár másodpercre megáll: a Spotifast magától újraindul.
+Nyelv
+Mint a Windows
+Szóköz
+lejátszás és szünet
+minilejátszó
+teljes képernyő
+képernyő szerkesztése
+minden elrejtése
+véletlen stílus
+Általános
+Előnézet kitalált dalokkal
+Spotifast csatlakoztatva: közvetlen vezérlés a PC-ről
+A Spotifast nem válaszol: a Spotify szervereit használom, lassabbak
+Vissza a kezdő stílushoz
+Spotify csatlakoztatása
+Kijelentkezés a Spotifyból
+Fotó, GIF és videó
+Ez a fájl nem jó: használj JPG, PNG, GIF vagy MP4 fájlt
+Eredeti
+Mozi
+Éjszaka
+Fekete-fehér
+Élénk
+Fakó
+Álom
+A dal színei
+Húzd a mozgatáshoz, görgő a nagyításhoz
+Kész
+Mégse
+Fény
+Kontraszt
+Szín
+A dal árnyalata
+Elmos
+Sötét szélek
+Tükrözés
+Elölről
+Háttér mentve
+A Spotify most nem válaszol
+Újra
+Hozzáadás listához
+Mentés a Kedvelt dalok közé
+Lejátszás következőként
+Hozzáadás a sorhoz
+Elalvásidőzítő aktív
+Elalvásidőzítő
+Törlés a Kedvelt dalok közül
+Ugrás a dalrádióhoz
+Ugrás az előadóhoz
+Ugrás az albumhoz
+Adatok másolása
+Megnyitás Spotifyban
+Link másolva
+5 perc
+15 perc
+30 perc
+45 perc
+1 óra
+2 óra
+A dal végén
+Időzítő kikapcsolása
+Dal címe
+Előadó és cím
+Másolva
+Keress vagy hozz létre listát
+„{}” létrehozása
+Forma és méret
+Vissza a nagyhoz
+Nem tudom megnyitni a fájlt: próbáld JPG, PNG, GIF vagy MP4 formátummal
+Nyisd meg a Spotifastot: onnan szól a zene
+Csatlakozás
+Előnézet megtekintése
+Közép
+Keresés
+Nézetválasztó
+{}: rejtve
+Visszavonás (Ctrl Z)
+Mégis (Ctrl Y)
+Minden a helyére
+Látható
+Sorok mérete
+Szélesség
+Sarkok
+Elrendezés
+Perc
+Ezt a helyére
+Húzd a mozgatáshoz, kattints a beállításokhoz
+Legutóbbi keresések
+Dalok
+Albumok
+{} · {} dal
+Lejátszás
+Albumok és kislemezek
+Albumok és listák
+Betöltés…
+{} a könyvtárban
+Sorban áll
+Következik: {}
+Nincs más a sorban
+Szélesítés
+Szűkítés
+Nagyobb (Ctrl és görgő)
+Kisebb
+Listák betöltése…
+Lejárt a hozzáférés: csatlakoztasd újra a Spotify-t.
+Nem találom a Spotifastot az eszközök közt: nyisd meg, és próbáld újra
+A Spotify most nem engedi ezt a parancsot
+A Spotify kéri, hogy várj egy kicsit
+Nincs kapcsolat a Spotifyjal
+Nem sikerült, próbáld újra
+A szobában a sort a létrehozója választja
+Dalszöveg keresése…
+A dalszöveg-szolgáltatás nem válaszol
+Ehhez a dalhoz nincs időzített dalszöveg
+Kérés a szobának: {}
+A szobában egyes dalokat adhatsz hozzá
+Még nincsenek mentett dalaid
+{} hozzáadta: {}
+Sorhoz adva: {}
+Kedvelt dalok
+A kedvenceid
+Nem tudom beolvasni a listákat
+Az előnézetben csak kamu dalok vannak: próbáld ezt: „neve”
+Nincs találat
+A Spotify nem mutatja a lista dalait, de megnyomhatod a Lejátszást.
+Nem tudom betölteni, próbáld újra
+Erősítsd meg a böngészőben az új engedélyt, majd próbáld újra
+Ez a következő
+Sorban áll, még {} dal van előtte
+Mentve a Kedvelt dalok közé
+Törölve a Kedvelt dalok közül
+Hozzáadva ide: {}
+Nem találom ezt az előadót
+Készül a rádió…
+Nem találok hasonló dalokat
+Időzítő bekapcsolva
+Időzítő kikapcsolva
+Hang frissítve
+Nem tudom módosítani a Spotifast beállításait
+Előadóid
+Új megjelenések
+Műfajok és pillanatok
+Felkapott
+Nemrég hallgatott
+Az előadóidtól
+Mentett albumok
+A szobában a sorrendet a létrehozója dönti el
+Sorban a következő elindított listától
+Okoskeverés: a tieidhez hasonló új dalokat keresek…
+Nem tudom beolvasni a listát: sima keverést használok
+Előbb indíts el egy listát
+A Spotify nem fogadta el a listát: sima keverést használok
+Okoskeverés: új dalokat tettem a tieid közé
+Keverés: nem találtam új dalt
+A DJ elindult: innen is irányíthatod
+Erősítsd meg a belépést a böngészőben…
+Írd be a szoba kódját
+{} belépett a szobába
+{} kilépett a szobából
+A szobát bezárták
+A szobában a zenét a létrehozója vezérli
+a mostani kedvenceid
+egy ugrás a múltba
+az örök klasszikusaid
+valami, amit elmentettél
+amit mostanában pörgetsz
+Nincs elég hallgatás a DJ-hez: ments pár dalt a kedvencek közé
+Kislemez
+Válogatás
+Olasz rap
+Latin
+2000-es évek
+Edzés
+Chill
+Gaming
+A kocsiban
+Buli
+Tanulás
+Csatlakoztasd a PC-t az otthoni Wi-Fi-hez a Jamhez
+Nem tudom megnyitni a Jamet
+A Client ID 32 betűből és számból áll: másold ki újra a dashboard oldalról.
+A 8990-es port foglalt: zárd be a régi Nexsflyet, és próbáld újra.
+Belépés megszakítva, próbáld újra.
+A Spotify nem fogadta el a belépést: ellenőrizd a Client ID-t és a Redirect URI-t.
+Kész! Bezárhatod ezt a lapot, és visszatérhetsz a Nexsflyhez.
+Sikertelen belépés: menj vissza a Nexsflyhez, és próbáld újra.
+Lejárt az idő: nyomd meg újra a Csatlakozást.
+Lapos
+Több basszus
+Több ének
+Több magas
+Elektronikus
+Telt
+Vékony
+Keskeny
+Vaskos
+Elegáns
+Kód
+Lágy
+Klasszikus
+Tiszta
+Fekete
+Képregény
+Kézírás
+Dőlt
+Toll
+Könyv
+Újság
+Sarki fény
+Láva
+Selyem
+Alagút
+Hipertér
+Neonrács
+Hullámok
+Galaxis
+Kaleidoszkóp
+Köd az űrben
+Tinta
+Hatszögek
+Kockák
+Cseppek
+Eső
+Hó
+Szentjánosbogarak
+Parázs
+Hullócsillagok
+Buborékok
+Konfetti
+Pára
+Szirmok
+Fénysugarak
+Sávok
+Éjszakai tenger
+Felhőtenger
+Hegyek és köd
+Kandalló
+Tengerfenék
+Sivatagi dűnék
+Erdő
+Csendes tó
+Zivatar
+Rét a szélben
+Part felülről
+Jég
+Magma
+Csillagos éj
+Bolygó és gyűrűk
+Fekete lyuk
+Fogyatkozás
+Pályák
+Csillaghalmaz
+Gázóriás
+Térgörbület
+Üstökös
+Napkelte az űrből
+Mesh színátmenet
+Selyemszalagok
+Folyékony üveg
+Összeolvadó gömbök
+Szatén
+Olaj a vízen
+Fényszálak
+Dűnék
+Pártacsokor
+Prizmafény
+Izometrikus kockák
+Háromszög-alagút
+Üvegmozaik
+Szintvonalak
+Ponthullám
+Neonfolyosó
+Synth naplemente
+Oszcilloszkóp
+Pixelváros
+Képcső
+LED-reklám
+Árkád űr
+Színpadi reflektorok
+3D hanghullám
+EQ gyűrű
+Oszloptenger
+Bakelitbarázdák
+Lágy lézerek
+Diszkógömb
+Hangszóró
+Koncertközönség
+Fényszalag
+Filmszemcse
+Meleg fények
+Lencsecsillogás
+Por a fényben
+Cseppek az üvegen
+Őszi levelek
+Tollpihék
+Szikrák
+Felszálló füst
+Repülő hangjegyek
+Lágy szívek
+Csillagpor
+VHS-szalag
+Hullámok a széleken
+Koncert
+Neonváros
+Vihar
+Tél
+Cseresznyevirág
+keresés
+Természet
+Absztrakt
+Geometrikus
+Retró
+Zene
+Effektek
+Spotifast letöltése
+A Spotifast készen áll
+A Spotify alkalmazás is jó, de a vezérlés lassabb.
+Tovább
+Vissza
+Indítás a számítógéppel együtt
+Billentyűk
+Eszközök
+Pozíció
+Balra
+Jobbra
+Látható sorok
+Visszaállítás
+{} visszaállítása
+Csak ez a rész lesz olyan, mint az elején.
+Minden olyan lesz, mint az elején. A fotók, videók és mentett stílusok maradnak.
+Utána újra be kell jelentkezned.
+Következő dal
+Előző dal
+10 másodperc előre
+10 másodperc vissza
+Hangosabb
+Halkabb
+Némítás
+Hangerő tekerőgombbal
+Kezdőlap
+Nyomd meg…
+Kattints egy mezőre, és nyomj meg egy billentyűt. Esc: mégse.
+Csatlakoztass kontrollert vagy MIDI-billentyűzetet: magától megjelenik itt.
+Akkor is, ha másik programot használok
+A háttérben Ctrl vagy Alt kombináció, F vagy médiabillentyű kell.
+Eddig ezé volt: {}
+A választott háttér fölé kerülnek.
+Animációk és effektek a kezdőlapon is
+Valódi időzítés, szóról szóra
+Becsült időzítés: csak a sorok vannak meg
+Üveg háttér
+Dal
+Vezérlők
+Windows hangkimenet
+Hogyan működik
+Görgess a borítók között, kattints a megnyitáshoz.
+Az előadóid, az újdonságok és a műfajok.
+Írj felülre. Jobb klikk egy dalon a lehetőségekhez.
+A felső házikó nyitja és zárja ezt a képernyőt.
+Nyomd meg a Szoba létrehozása gombot: mások a Spotify-nevedet látják.
+Küldd el a kódot a barátaidnak: beillesztik ide, és belépnek.
+Ugyanazt a dalt halljátok ugyanabban a pillanatban, mindenki a saját Spotifyából.
+Mindenki válthat dalt, bővítheti a sort és elindíthatja a saját playlistjeit. A szoba létrehozója a Beállításokban dönti el, mi engedélyezett.
+Ha a létrehozó kilép, a szoba bezárul.
+Minden bezárása
+A zene leáll, a Nexsfly és a Spotifast bezárul.
+A Spotify még {} várakozást kér. Magamtól újrapróbálom.
+A Spotify még {} várakozást kér. Addig megnyomhatod: Lejátszás.
+Spotify-lista
+Szünet
+Átnevezés
+A következő daltól érvényes
+Statisztika
+Hét
+Hónap
+Év
+Összesen
+Ez a hét
+Múlt hét
+Idén
+Mindenkori
+Hallgatott percek
+Kiemelt
+A dalaid
+Több
+Latin betűk
+A dalszöveg alatt
+Törlés a sorból
+Verzió
+A lista stílusa
+Nincs
+Frissítések keresése
+Frissítés erre: {}
+{} egymást követő nap
+Fájl betöltése
+dal
+előadó
+Version {} is out: update it from Customize
+You already have the latest version
+I can't check right now: try again soon
+This song can't be started from here
+Removed from queue: {}
+Since {}
+Copy as image
+Add your whole past
+Nexsfly counts from the day you start using it. Ask Spotify for your full history (it arrives by email in a few days) and load the zip file here.
+Ask Spotify
+Plays added: {}
+I can't find Spotify history in this file
+vs. before
+{} min
+Your discovery: {} plays the first time you hear them
+On repeat: {} times in one day
+True fan: {}% of your time is theirs
+You didn't skip a day of music
+Spotify's ranking
+Spotify ranks artists and songs; I count the minutes since you started using Nexsfly.
+Here we go
+Play a few songs: discoveries and records show up here.
+Nothing here yet
+Image copied and saved in Pictures: paste it anywhere
+Image copied: paste it anywhere
+It turns on when the playlist starts; then yours comes back.
+What you see now
+Done: this playlist has its own style
+Style added: {}
+There's no Nexsfly code in the clipboard: copy it and try again
+On battery: lighter background and effects
+Downloading… {}%
+The download failed: try again soon
+It closes, updates and reopens by itself.
+Copy the code to send
+Style code copied: paste it in a message
+Paste a friend's code
+Save power on battery
+Choose how the app looks with this playlist
+utolsó 4 hét
+utolsó év
+A legtöbbet hallgatott műfajod
+Beállítások
+Kész elrendezések
+Animation
+One word at a time
+One phrase at a time
+Pick the color
+For songs in other alphabets. Not available for Arabic, Hebrew, Thai and Japanese kanji.
+Mine
+Welcome to Nexsfly
+Create your Spotify app
+Install Spotifast
+Connect Nexsfly
+Controls
+Your data
+Your Spotify, the way you like it
+Control the music, follow the lyrics and change every part of the screen.
+You need Spotify Premium
+Spotify lets other apps control music only for people with Premium.
+An independent project
+Nexsfly is free and is not affiliated with or endorsed by Spotify.
+You connect only once
+Create your Spotify app, install Spotifast and paste a code.
+Sign in with your account and press Create app.
+Open the dashboard
+Write any name and description.
+In Redirect URI add both of these addresses:
+Tick Web API, accept the terms and press Save.
+Copy the Client ID. You don't need the Client secret: don't give it to anyone.
+The music plays from here
+Spotifast is a separate program, free and open (MIT license). It isn't made by Spotify either.
+Download it and install it.
+Paste the same Client ID and press Sign in with Spotify.
+In the devices menu, at the bottom, press Set up playback here.
+Waiting for Spotifast…
+Paste the Client ID
+It's 32 letters and numbers: you find it on the dashboard, in your app.
+Connected to Spotify
+Not connected yet
+You typed {} of 32 characters.
+Right-click a song
+Queue, playlists, radio and all the other options.
+Backgrounds, text, colors and keys. Reopen this guide from More.
+They stay on your PC
+Settings, listening history and your Spotify login, which is saved encrypted.
+They leave only to make it work
+Spotify gets the commands. LRCLIB gets title, artist, album and length to find the lyrics.
+Rooms and Jam
+They start only if you open them. Room messages are encrypted.
+No ads
+No Nexsfly account and no data collected by us.
+Start
+Reopen the guide
+The room's creator isn't responding: waiting for them to come back
+A szoba létrehozója ezt nem engedi
+A szoba létrehozója eltávolított
+A szoba megtelt (legfeljebb 8 fő)
+{} választott zenét
+Mások így látnak: {}
+Résztvevők
+Beállítások
+{} (te)
+Ő hozta létre a szobát
+Csak hallgathatja
+Használhatja a vezérlőket
+Kirúgás
+Küldd el a kódot a barátaidnak: amint belépnek, itt látod őket.
+Mit tehetnek mások
+Mit tehetsz ebben a szobában
+Saját playlistek lejátszása
+Dalok hozzáadása a sorhoz
+Dalok lejátszása a sorból
+Dalok átugrása
+Ugrás a dalon belül
+Szüneteltetés és folytatás
+Hogyan szeretnéd látni a dalszöveget?
+Egyszerre egy szó, hatalmasban
+Az összes sor, görgetve
