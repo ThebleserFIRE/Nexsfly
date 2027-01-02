@@ -75,4 +75,6 @@ Lyrics from [LRCLIB](https://lrclib.net). Music playback by [Spotifast](https://
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). Nexsfly was created by **ThebleserFIRE**.
+
+You can copy, modify and republish it, but **please give credit**: keep the copyright and license notice (the license requires it), and mention in your README or app page that it is based on [Nexsfly by ThebleserFIRE](https://github.com/ThebleserFIRE/Nexsfly).
